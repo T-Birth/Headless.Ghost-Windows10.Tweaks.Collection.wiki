@@ -29,3 +29,8 @@ Case -> Soon replaced with Dan A4-SFX rev.?
 Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
 
 # Recommendations:
+Grab Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
+(LTSB Version recommended -> No Bloatware, just pure Windows)
+
+Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
+(Re-activate Windows)
