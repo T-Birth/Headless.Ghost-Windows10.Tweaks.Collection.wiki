@@ -3,7 +3,6 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 ***
 
-
 #1 My Build:
 
 * OS: Windows 10 (LSBT)
@@ -15,6 +14,8 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 * HDMI-DummyPlug : NewerTech HDMI Headless Video Accelerator
 
+***
+
 #2 Addtional:
 
 * SFX to ATX Case Adapter: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
@@ -22,11 +23,15 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * APC Surge Protector
 * Cable Clips
 
+***
+
 #3 Info for me:
 
 * Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile worked like a charm)
 * Case -> Soon replaced with Dan A4-SFX rev.?
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
+
+***
 
 #4 Recommendations:
 
@@ -35,8 +40,9 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
 
-#5 Tools:
-TIP: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
+***
+
+#5 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
 
 * 7-Zip
 * Acronis Ultimate Boot DVD (google for Iso)
