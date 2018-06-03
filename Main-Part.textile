@@ -4,7 +4,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 ***
 
 
-# My Build:
+#1 My Build:
 
 OS: Windows 10 (LSBT)
 CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
@@ -15,22 +15,22 @@ Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
 Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 HDMI-DummyPlug : NewerTech HDMI Headless Video Accelerator
 
-# Addtional:
+#2 Addtional:
 
 SFX to ATX Case Adapter: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
 Case Cooler: Noctua NF-A12x25 PWM leiser 120mm Premium-Lüfter
 APC Surge Protector
 Cable Clips
 
-# Info for me:
+#3 Info for me:
 
 Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile worked like a charm)
 Case -> Soon replaced with Dan A4-SFX rev.?
 Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
 
-# Recommendations:
-Grab Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
+#4 Recommendations:
+* Grab Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
 (LTSB Version recommended -> No Bloatware, just pure Windows)
 
-Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
-(Re-activate Windows)
+* Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
+(To re-activate Windows)
