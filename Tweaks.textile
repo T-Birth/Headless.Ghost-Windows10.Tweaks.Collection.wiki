@@ -106,3 +106,16 @@ powershell “Get-AppxPackage *XboxApp* | Remove-AppxPackage”
 powershell “Get-AppxPackage *ZuneMusic* | Remove-AppxPackage”
 powershell “Get-AppxPackage *ZuneVideo* | Remove-AppxPackage”
 powershell “Get-AppxPackage *3DBuilder* | Remove-AppxPackage”
+
+DDU Display Driver Update Trick (Nvidia)
+* Run it in safe mode and uninstall your drivers, then instead of reinstalling from the Nvidia installer package, extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder as you will have zero use for it and it WILL increase DPC latency by a small amount!
+
+CCleaner + CCenhancer
+* Ok, the next part is straight up cleaning. Go grab CCleaner portable BUT, use it with CCenhancer.
+Put them in the same folder, then click download on ccenhancer, then open ccleaner and the applications list will populate with a ton of stuff. It may take 30 seconds to a minute or more to populate. Hit trim winapi in CCenhancer before opening CCleaner to avoid that.
+
+In CCleaner, select everything except wipe free space for removal. The icons for the categories work as checkboxes, so click on those instead 500 boxes individually.
+Analyze and clean, you must close the browser to do so properly though, so make sure to bookmark this to get back quick.
+
+Now do the registry cleaning bit, do it three times in a row, don't make backups. They're pointless for that. (Really) After fixing all go to the startup thing and uncheck everything, scheduled tasks are also startup items. There can be two types in Windows 8+ AFAIK, but they both work the same. Disable all those. Don't delete the entries unless they're junk, you may want to re enable some.
+
