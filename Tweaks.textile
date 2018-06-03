@@ -1,13 +1,17 @@
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
 * Run regedit and find: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
-Create a new DWORD and name it to “SystemResponsiveness” set its hexadecimal value to 00000000 for pure gaming/streaming.
+Create a new DWORD and name it to “SystemResponsiveness” set its hexadecimal value to 00000000 for pure gaming/streaming. And NetworkThrottlingIndex=dword to ffffffff.
 
 * Find  HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games
 Change the following registry values:
 “GPU Priority” change its value to 8
 “Priority” set to 6
 “Scheduling Category” set to “High”
+"SFIO Priority to High"
+"Background Only to False"
+"Clock Rate to 00002710"
+"Affinity to 00000000"
 
 
 Power Options
@@ -197,3 +201,12 @@ Windows Search (Disabled in Services below, turning it off here is bad idea, it 
 
 DisablePagingExecutive
 * Regedit -> HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management-> set DisablePagingExecutive to 1
+
+Network
+* Disable unused network adapters and IPv6 related interfaces in Device Manager, tick "Show hidden device" in Device Manager View tab to show them all
+Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
+
+* Go to your network adapter properties, disable Flow Control and Interrupt Moderation
+* Latest Intel NIC drivers properties> Receive Side Scaling Queues: set to max
+* Realtek & Nvidia NIC drivers properties> Large Send Offload V2 (IPv4): Enable
+* Control Panel\Network and Internet\Network and Sharing Center> Connection> Properties: disable TCP/IPv6 to fix lag spikes, disable everything except TCP/IPv4 if you don't share with other LAN computers
