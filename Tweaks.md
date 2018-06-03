@@ -11,9 +11,48 @@ Change the following registry values:
 
 
 Power Options
-* Control Panel\All Control Panel Items\Power Options -> change to High Performance
+* Control Panel\All Control Panel Items\Power Options -> change to High Performance.
 
 Disable Mouse Acceleration
 * Control Panel -> Mouse -> Pointer Options
 Untick Enhance Pointer Precision (this is mouse acceleration)
-Also try adjusting the Pointer Speed slider here till you are happy
+Also try adjusting the Pointer Speed slider here.
+
+Unpark Your Core & Threads
+* Use The CPU Unparking Utility
+Run The EXE as an Administrator
+Change The Slider to 100%
+Apply & Close
+
+Disable Network Throttling
+* Regedit ->
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
+In SystemProfile, create a DWORD value and name it to “NetworkThrottlingIndex”
+Set it’s Hexadecimal value to ffffffff for gaming and max throughput.
+
+Use TCP Otimizer
+*Right Click TCPOptimizer & Run as Admin
+Set Your Connection Speed & choose Optimal -> Apply changes.
+
+Disable Windows Update Delivery Optimization
+*Go to Settings in the Start menu
+Search for Update & Security
+Under Windows Update, open Advanced Options
+Click Choose How Updates are Installed, select Choose how updates are delivered
+Disable the toggle under Updated from More than One Place
+
+Disable Hibernate
+*To do this, simply open your CMD command
+Search for CMD in the start menu search bar
+Right click CMD and Run as Admin & Type,
+powercfg -h off
+Press Enter
+
+Setting your Page File
+*Press Windows Key
+Click In the Search Box
+Search for “Control” then Click on it,
+Click System
+Click Advanced System Settings
+Click the Advanced Tab
+
