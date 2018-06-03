@@ -1,36 +1,47 @@
 Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
-(Some sort of Collection for my Windows improvements to reduce DPC Latency and enhance responsiveness)
+(Some sort of Collection for my Windows improvements to reduce DPC Latency and enhance responsiveness of my headless Ghost Windows)
 
 ***
 
 
 #1 My Build:
 
-OS: Windows 10 (LSBT)
-CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
-Cooler: Noctua NH-L12S Topblow Kühler
-Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
-Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit F4-3600C17D-32GTZ
-Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
-Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
-HDMI-DummyPlug : NewerTech HDMI Headless Video Accelerator
+* OS: Windows 10 (LSBT)
+* CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
+* Cooler: Noctua NH-L12S Topblow Kühler
+* Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
+* Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit F4-3600C17D-32GTZ
+* Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
+* Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
+* HDMI-DummyPlug : NewerTech HDMI Headless Video Accelerator
 
 #2 Addtional:
 
-SFX to ATX Case Adapter: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
-Case Cooler: Noctua NF-A12x25 PWM leiser 120mm Premium-Lüfter
-APC Surge Protector
-Cable Clips
+* SFX to ATX Case Adapter: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
+* Case Cooler: Noctua NF-A12x25 PWM leiser 120mm Premium-Lüfter
+* APC Surge Protector
+* Cable Clips
 
 #3 Info for me:
 
-Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile worked like a charm)
-Case -> Soon replaced with Dan A4-SFX rev.?
-Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
+* Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile worked like a charm)
+* Case -> Soon replaced with Dan A4-SFX rev.?
+* Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
 
 #4 Recommendations:
-* Grab Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
-(LTSB Version recommended -> No Bloatware, just pure Windows)
 
+* Grab latest Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
+(LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows)
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
+
+#5 Tools:
+
+* 7-Zip
+* Acronis Ultimate Boot DVD (google for Iso)
+* ADWCleaner
+* AIO Runtimes (Sereby)
+* AnyDesk
+* Autoruns (Sysinternals)
+* Custom Resolution Utility (CRU)
+* BlackViperScript "Script Source":https://github.com/madbomb122/BlackViperScript
