@@ -60,14 +60,12 @@ Under the Advanced tab Click Change
 Uncheck Auto manage
 Disable Page File (None)
 Set
-
 Visual Effects and Performance
 Control Panel
 System
 Advanced System Settings
 Performance Options
 Visual Effects
-
 -> uncheck everything but leave this enabled
 Show thumbnails instead of icons
 Show window contents while dragging
