@@ -7,7 +7,7 @@
 (Windows 10 Start Menu is just a pain in the ass)
 
 4. Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
-If you have an Nvidia Card (Use this trick)
+If you have an Nvidia Card (Use this trick) -->>
 
 Extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. 
 HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder too as you will have zero use for it and it WILL increase DPC latency by a small amount.
@@ -21,9 +21,9 @@ And run the Installer/Setup.
 
 8. Run WSUS Offline Update Tool and check for Updates
 
-9. Run O&O ShutUp10 and and Shut up EVERYTHING
+9. Run O&O ShutUp10 -> Shut up EVERYTHING AND use Spybot Anti-Beacon to immunize EVERYTHING
 
-10. Run BlackViperScript 
+10. Run BlackViperScript -> save source code zip, extract it, run Win10-BlackViper as administrator, agree, interface will open, select all services, service configuration - tweaked, select skip edition/version/build check, select skip xbox services (if you use xbox) and click run script. It will optimize windows services so un-needed ones. You can also use this tool to set services to default.
 
 11. Install AIO Runtimes (Sereby)
 
@@ -33,8 +33,10 @@ And run the Installer/Setup.
 
 13. Install 7-Zip
 
-14. Install ADWCleaner
-
-15. Install Autoruns (Sysinternals)
-
 16. Install CCleaner and CCenhancer
+
+17. Install Device Remover
+
+18. Install Firefox
+
+19. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
