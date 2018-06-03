@@ -167,3 +167,22 @@ Windows Registry Editor Version 5.00
 "EnableSuperfetch"=dword:00000003
 "EnablePrefetcher"=dword:00000003
 "SfTracingState"=dword:00000001
+
+Intel Chipset Installation Fix
+* Download the latest Intel Chipset
+"set the executable compatibility mode to "Vista SP2" (this is important) and run the exe file with the "-Overall" line, now the installer will properly update all the intel chipset devices in your system."
+
+eg. "allOS_9.1.2.1007_PV.exe -Overall"
+
+Windows System Assessment Tool (WinSAT)
+* Run Windows System Assessment Tool (WinSAT) after updating drivers, changing hardwares or overclocking
+Open a cmd as admin, type "winsat formal -restart clean"
+
+Ensure your system files aren't corrupt by using System File Checker
+* Open a cmd as admin, then type "sfc /scannow". Reboot when finished.
+
+Disable Windows Resource Exhaustion Detection and Resolution (RADAR)
+* Click Start, click in the Start Search box, type gpedit.msc, and then press ENTER.
+In the navigation tree, expand Computer Configuration, expand Administrative Templates, expand System, expand Troubleshooting and Diagnostics, and click Windows Resource Exhaustion Detection and Resolution.
+In the console pane, right-click Configure Scenario Execution Level, and then click Properties.
+On the Setting tab, select Disabled, and then click OK.
