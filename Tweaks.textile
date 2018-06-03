@@ -170,9 +170,7 @@ Windows Registry Editor Version 5.00
 
 Intel Chipset Installation Fix
 * Download the latest Intel Chipset
-"set the executable compatibility mode to "Vista SP2" (this is important) and run the exe file with the "-Overall" line, now the installer will properly update all the intel chipset devices in your system."
-
-eg. "allOS_9.1.2.1007_PV.exe -Overall"
+"set the executable compatibility mode to "Vista SP2" (this is important) and run the exe file with the "-Overall" line, now the installer will properly update all the intel chipset devices in your system." eg. "allOS_9.1.2.1007_PV.exe -Overall"
 
 Windows System Assessment Tool (WinSAT)
 * Run Windows System Assessment Tool (WinSAT) after updating drivers, changing hardwares or overclocking
