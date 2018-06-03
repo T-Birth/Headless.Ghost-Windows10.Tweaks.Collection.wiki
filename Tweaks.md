@@ -84,7 +84,9 @@ Removing the pre-installed apps
 Search for Powershell
 Right Click Run as Admin
 powershell “Get-AppxPackage *BingFinance* | Remove-AppxPackage”
+
 powershell “Get-AppxPackage *BingNews* | Remove-AppxPackage”
+
 powershell “Get-AppxPackage *BingSports* | Remove-AppxPackage”
 powershell “Get-AppxPackage *BingWeather* | Remove-AppxPackage”
 powershell “Get-AppxPackage *Getstarted* | Remove-AppxPackage”
