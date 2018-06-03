@@ -72,3 +72,9 @@ Uncheck everything but leave this enabled ->>
 Show thumbnails instead of icons,
 Show window contents while dragging,
 Smooth edges of screen fonts.
+
+Turning off Indexing on SSDs
+*Press Windows Key + E
+Click on your SSD and right click on it.
+Click properties then uncheck “Allow files on this drive to have contents indexed in addition to file properties“
+Click apply then click OK
