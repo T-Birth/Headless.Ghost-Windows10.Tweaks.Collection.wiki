@@ -44,4 +44,26 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * AnyDesk
 * Autoruns (Sysinternals)
 * Custom Resolution Utility (CRU)
-* BlackViperScript "Script Source":https://github.com/madbomb122/BlackViperScript
+* BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
+* CCleaner
+* CCenhancer
+* ClassicShell
+* CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
+* Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
+* DDU "(Source)":https://www.wagnardsoft.com
+* Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
+* Firefox
+* Geek Uninstaller "(Source)":https://geekuninstaller.com
+* HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
+* LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
+* Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
+* Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
+* MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
+* Visual C++ Redistributables AIO "(Source)":https://repacks.net/viewforum.php?f=6
+* .NET Framework "(Source)":https://repacks.net/viewforum.php?f=6
+* O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
+* Putty
+* SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
+* Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
+* SMART Utility 2.0 /Please use BlackViperScript for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
+* Shutter "(Source)":https://shutter.en.lo4d.com
