@@ -184,3 +184,16 @@ Disable Windows Resource Exhaustion Detection and Resolution (RADAR)
 In the navigation tree, expand Computer Configuration, expand Administrative Templates, expand System, expand Troubleshooting and Diagnostics, and click Windows Resource Exhaustion Detection and Resolution.
 In the console pane, right-click Configure Scenario Execution Level, and then click Properties.
 On the Setting tab, select Disabled, and then click OK.
+
+Turn off Remote Differential Compression
+* Start › Control panel › programs › turn windows features on or off › uncheck Remote Differential Compression › ok
+
+Windows Features
+* You can turn off everything EXCEPT:
+Windows Media Player/Center (if you use it)
+Microsoft .NET Framework 3.5.1 (even if you installed .Net 4, you still need it)
+Windows Fax and Scan (if you use it)
+Windows Search (Disabled in Services below, turning it off here is bad idea, it remove search window in explorer)
+
+DisablePagingExecutive
+* Regedit -> HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management-> set DisablePagingExecutive to 1
