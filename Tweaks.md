@@ -69,6 +69,6 @@ Advanced System Settings
 Performance Options
 Visual Effects
 Uncheck everything but leave this enabled ->>
-Show thumbnails instead of icons
-Show window contents while dragging
-Smooth edges of screen fonts
+Show thumbnails instead of icons,
+Show window contents while dragging,
+Smooth edges of screen fonts.
