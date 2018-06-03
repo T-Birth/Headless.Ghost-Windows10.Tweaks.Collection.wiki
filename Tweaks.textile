@@ -205,7 +205,6 @@ DisablePagingExecutive
 Network
 * Disable unused network adapters and IPv6 related interfaces in Device Manager, tick "Show hidden device" in Device Manager View tab to show them all
 Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
-
 * Go to your network adapter properties, disable Flow Control and Interrupt Moderation
 * Latest Intel NIC drivers properties> Receive Side Scaling Queues: set to max
 * Realtek & Nvidia NIC drivers properties> Large Send Offload V2 (IPv4): Enable
