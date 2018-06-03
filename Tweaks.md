@@ -10,3 +10,13 @@ Change the following registry values:
 “Scheduling Category” set to “High”
 
 
+Power Options
+* Control Panel\All Control Panel Items\Power Options -> change to High Performance
+
+Disable Mouse Acceleration
+* Mouse acceleration needs to be turned off for gaming otherwise you are aiming.
+Control Panel
+Mouse
+Pointer Options
+Untick Enhance Pointer Precision (this is mouse acceleration)
+Also try adjusting the Pointer Speed slider here till you are happy
