@@ -53,9 +53,9 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
-* CCleaner "(Source)"https://www.ccleaner.com
-* CCenhancer "(Source)"https://singularlabs.com/software/ccenhancer/
-* ClassicShell "(Source)"http://www.classicshell.net
+* CCleaner "(Source)":https://www.ccleaner.com
+* CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
+* ClassicShell "(Source)":http://www.classicshell.net
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
@@ -70,13 +70,13 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Visual C++ Redistributables AIO "(Source)":https://repacks.net/viewforum.php?f=6
 * .NET Framework "(Source)":https://repacks.net/viewforum.php?f=6
 * O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
-* Putty
+* Putty "(Source)":https://www.putty.org
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
 * Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
 * SMART Utility 2.0 /Please use BlackViperScript above for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
 * Shutter Scheduler "(Source)":https://shutter.en.lo4d.com
 * Spybot Anti-Beacon "(Source)":https://www.safer-networking.org/de/spybot-anti-beacon/
-* SG TCP Optimizer
+* SG TCP Optimizer "(Source)":https://www.speedguide.net/downloads.php
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
