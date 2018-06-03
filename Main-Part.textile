@@ -5,7 +5,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 #1 My Build:
 
-* OS: Windows 10 (LSBT)
+* OS: Windows 10 x64 2016/2017 (LTSB)
 * CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
 * Cooler: Noctua NH-L12S Topblow Kühler
 * Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
@@ -30,6 +30,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display Resolution Error's
+* Disable everything around Windows Update and only use WSUS Offline Update
 
 ***
 
@@ -44,17 +45,17 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 #5 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
 
-* 7-Zip
-* Acronis Ultimate Boot DVD (google for Iso)
-* ADWCleaner
-* AIO Runtimes (Sereby)
-* AnyDesk
-* Autoruns (Sysinternals)
-* Custom Resolution Utility (CRU)
+* 7-Zip "(Source)":http://www.7-zip.de
+* Acronis Ultimate Boot DVD (Google for Iso)
+* ADWCleaner "(Source)":https://de.malwarebytes.com/adwcleaner/
+* AIO Runtimes (Sereby) "(Source)":https://www.sereby.org/site/downloads/All%20in%20One%20Runtimes
+* AnyDesk "(Source)":https://anydesk.de/remote-desktop
+* Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
+* Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
-* CCleaner
-* CCenhancer
-* ClassicShell
+* CCleaner "(Source)"https://www.ccleaner.com
+* CCenhancer "(Source)"https://singularlabs.com/software/ccenhancer/
+* ClassicShell "(Source)"http://www.classicshell.net
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
@@ -78,3 +79,4 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * SG TCP Optimizer
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
+* WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
