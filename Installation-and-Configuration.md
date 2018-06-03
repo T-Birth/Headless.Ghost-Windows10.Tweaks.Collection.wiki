@@ -3,7 +3,8 @@
 2. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA + latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
 3. Disable UAC (User Account Control) during configuration 
-(maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/) AND install ClassicShell (Windows 10 Start Menu is just a pain in the ass)
+(maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/) AND install ClassicShell 
+(Windows 10 Start Menu is just a pain in the ass)
 
 4. Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
 If you have an Nvidia Card (Use this trick)
