@@ -21,18 +21,6 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 
 10. Run BlackViperScript -> save source code zip, extract it, run Win10-BlackViper as administrator, agree, interface will open, select all services, service configuration - tweaked, select skip edition/version/build check, select skip xbox services (if you use xbox) and click run script. It will optimize windows services so un-needed ones. You can also use this tool to set services to default.
 
-11. Install AIO Runtimes (Sereby)
+11. Install AIO Runtimes (Sereby), C++ Redistributables AIO, .NET Framework, 7-Zip, CCleaner+CCenhancer, Device Remover, Firefox (or Browser of your choice)
 
-12. Install Visual C++ Redistributables AIO
-
-13. Install .NET Framework
-
-13. Install 7-Zip
-
-16. Install CCleaner and CCenhancer
-
-17. Install Device Remover
-
-18. Install Firefox
-
-19. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
+12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
