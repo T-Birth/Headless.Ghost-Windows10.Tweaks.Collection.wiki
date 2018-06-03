@@ -24,3 +24,10 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 11. Install AIO Runtimes (Sereby), C++ Redistributables AIO, .NET Framework, 7-Zip, CCleaner+CCenhancer, Device Remover, Firefox (or Browser of your choice)
 
 12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
+
+Personal Stuff:
+
+Install and Setup a Softperfect Ramdisk 
+(I create Ramdisk's between 6-8 GB for my botting tools and small Games/Bluestacks - its also possible to move complete Games to the Ramdisk via HardlinkShellExtension)
+
+After the installation of new software or updates, il use Autoruns (Sysinternals) and MSconfig in CMD to clean up startup/schedules or more stuff. Its possible to disable nearly everything to speed up Boot Times and Workload.
