@@ -36,6 +36,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 (To re-activate Windows)
 
 #5 Tools:
+TIP: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
 
 * 7-Zip
 * Acronis Ultimate Boot DVD (google for Iso)
@@ -65,5 +66,9 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Putty
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
 * Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
-* SMART Utility 2.0 /Please use BlackViperScript for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
-* Shutter "(Source)":https://shutter.en.lo4d.com
+* SMART Utility 2.0 /Please use BlackViperScript above for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
+* Shutter Scheduler "(Source)":https://shutter.en.lo4d.com
+* Spybot Anti-Beacon "(Source)":https://www.safer-networking.org/de/spybot-anti-beacon/
+* SG TCP Optimizer
+* Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
+* True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
