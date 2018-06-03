@@ -28,28 +28,28 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 Personal Stuff:
 
 Softperfect Ramdisk:
-Install and Setup a Ramdisk + HardlinkShellExtension
+* Install and Setup a Ramdisk + HardlinkShellExtension
 (I create Ramdisk's between 6-8 GB for my botting tools and small Games/Bluestacks - its also possible to move complete Games to the Ramdisk via HardlinkShellExtension). Check out the use of Symbolic Links.
 
 Autoruns (Sysinternals):
-After the installation of new software or updates, il use Autoruns (Sysinternals) and MSconfig (with Admin Rights) in CMD to clean up startup/schedules or more stuff. Its possible to disable nearly everything to speed up Boot times and workload.
+* After the installation of new software or updates, il use Autoruns (Sysinternals) and MSconfig (with Admin Rights) in CMD to clean up startup/schedules or more stuff. Its possible to disable nearly everything to speed up Boot times and workload.
 
 CompactGui:
-Compress your Games/Apps in windows 10 (compressing can lead to partially reduces loading times of Games/Apps.
+* Compress your Games/Apps in windows 10 (compressing can lead to partially reduces loading times of Games/Apps.
 
 Geek Uninstaller:
-Jeah, the only uninstaller you need.
+* Jeah, the only uninstaller you ever need.
 
 DDU:
-Clean up your Display Driver before an Update.
+* Clean up your Display Driver before an Update.
 
 LargePage Utility:
-Enhances Apps to use more available Memory.
+* Enhances Apps to use more available Memory.
 
 MSI Util v2:
-Switches from Line-Based vs. Message Signaled-Based Interrupts. Can lead to a better overall performance.
+* Switches from Line-Based vs. Message Signaled-Based Interrupts. Can lead to a better overall performance.
 
 Little System Cleaner:
-Small and is an great addition to CCleaner.
+* Small/light and is an great addition to CCleaner.
 
-Disable Windows Defender, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
+* Disable Windows Defender, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
