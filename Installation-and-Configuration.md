@@ -5,6 +5,10 @@
 3. Disable UAC (User Account Control) during configuration 
 (maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/)
 
+AND
+
+Install ClassicShell (Windows 10 Start Menu is just a pain in the ass)
+
 4. Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
 If you have an Nvidia Card (Use this trick)
 
@@ -37,4 +41,3 @@ And run the Installer/Setup.
 15. Install Autoruns (Sysinternals)
 
 16. Install CCleaner and CCenhancer
-
