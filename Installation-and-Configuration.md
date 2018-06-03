@@ -52,4 +52,5 @@ MSI Util v2:
 Little System Cleaner:
 * Small/light and is an great addition to CCleaner.
 
+Other Stuff:
 * Disable Windows Defender, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
