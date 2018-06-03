@@ -27,7 +27,8 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 #3 Info for me about encountered Error's or other Stuff:
 
-* Ram -> Tweaked via Ryzen DRAM Calculator (Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
+* Ram -> Tweaked via Ryzen DRAM Calculator 
+(Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
 
@@ -41,7 +42,8 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 (To re-activate Windows)
 * Grab alot of fast Ram for your Windows System
 * Setup a Ramdisk (SoftPerfect and move your most used Games/Apps to the Ramdisk via HardLinkShellExtension
-* Disable everything around Windows Update as fast as u can (with O&O Shut Up for example and only use WSUS Offline Update)
+* Disable everything around Windows Update as fast as u can 
+(with O&O Shut Up for example and only use WSUS Offline Update)
 
 ***
 
