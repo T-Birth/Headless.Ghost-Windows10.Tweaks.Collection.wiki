@@ -55,4 +55,21 @@ Search for “Control” then Click on it,
 Click System
 Click Advanced System Settings
 Click the Advanced Tab
+Under Performance, Click Settings
+Under the Advanced tab Click Change
+Uncheck Auto manage
+Disable Page File (None)
+Set
+
+Visual Effects and Performance
+Control Panel
+System
+Advanced System Settings
+Performance Options
+Visual Effects
+
+-> uncheck everything but leave this enabled
+Show thumbnails instead of icons
+Show window contents while dragging
+Smooth edges of screen fonts
 
