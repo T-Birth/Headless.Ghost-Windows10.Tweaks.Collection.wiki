@@ -64,6 +64,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
 * Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
+* Dropbox "(Source)":https://www.dropbox.com
 * Firefox "(Source)":https://www.mozilla.org/de/firefox/new/?utm_medium=referral&utm_source=firefox-com
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
