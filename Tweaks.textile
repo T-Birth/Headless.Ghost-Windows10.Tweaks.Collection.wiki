@@ -140,6 +140,7 @@ Then Data collector sets > Event trace sessions > ReadyBOOT (not readyboost!!!) 
 Registry:
 * Special Tweak from cookieboyeli (Guru3D Forum) ->
 THIS IS FOR A COMPUTER WITH 8GB RAM ONLY. IF YOU HAVE A DIFFERENT AMOUNT OF MEMORY, REMOVE THE "IoPageLockLimit" LINE BEFORE MERGING! 
+
 Copy and Paste to TXT and rename to *.reg
 
 
