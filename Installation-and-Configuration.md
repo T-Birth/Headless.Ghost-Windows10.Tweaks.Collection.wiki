@@ -48,6 +48,7 @@ LargePage Utility:
 
 MSI Util v2:
 * Switches from Line-Based to Message Signaled-Based Interrupts. Can lead to a better overall performance.
+[(Source)](https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/)
 
 Ultra Performance Power Profile
 * This is a custom made Power Plan created by robintson [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
