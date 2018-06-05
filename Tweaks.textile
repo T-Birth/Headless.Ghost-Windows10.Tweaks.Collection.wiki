@@ -141,7 +141,7 @@ ReadyBOOT
 * Go to Administrative tools > Performance monitor (NOT resource monitor).
 Then Data collector sets > Event trace sessions > ReadyBOOT (not readyboost!!!) then Stop condition > Maximum size 128 (enable)
 
-Registry:
+Registry
 * Special Tweak from cookieboyeli (Guru3D Forum) ->
 THIS IS FOR A COMPUTER WITH 8GB RAM ONLY. IF YOU HAVE A DIFFERENT AMOUNT OF MEMORY, REMOVE THE "IoPageLockLimit" LINE BEFORE MERGING! 
 
