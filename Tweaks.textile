@@ -405,7 +405,7 @@ CPU Second Level Cache (Experimental)
 * Every CPU has Level 1 cache memory and Second Level cache memory which enables the core of the cpu to take pieces from the main DDR system memory and calculate with it, then store it back and so on. The size of your L2 cache can be set here. Please, set the size of the cache for each core separately, ie if you have the processor with 2 cores in it and 2x512Kb of L2 cache size, than you must set here 512Kb. This tweak is a recomendation for the system and may not work with some types of CPUs. (This tweak affects all users of this computer).
 
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
-SecondLevelDataCache (Tweak value 1)
+SecondLevelDataCache (Tweak value ???)
 
 Disable Encrypting File System
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
