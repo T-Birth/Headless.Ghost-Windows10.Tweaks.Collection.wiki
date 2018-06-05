@@ -46,7 +46,8 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab alot of fast Ram for your Windows System
 * Setup a Ramdisk (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
 * Enable Rapid Mode and Over Provisioning in Samsung Magican
-* Let TrueIP save the Log in Dropbox
+* Let TrueIP save the Log in Dropbox folder
+* Enhance Bluestacks with BlueStacks Tweaker "(Source)":https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681
 * Disable everything around Windows Update/Windows Defender/Windows Firewall
 (with O&O Shut Up for example and only use WSUS Offline Update)
 
