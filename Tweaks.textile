@@ -205,10 +205,10 @@ DisablePagingExecutive
 Network
 * Disable unused network adapters and IPv6 related interfaces in Device Manager, tick "Show hidden device" in Device Manager View tab to show them all
 Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
-* Go to your network adapter properties, disable Flow Control and Interrupt Moderation
 * Latest Intel NIC drivers properties> Receive Side Scaling Queues: set to max
-* Realtek & Nvidia NIC drivers properties> Large Send Offload V2 (IPv4): Enable
 * Control Panel\Network and Internet\Network and Sharing Center> Connection> Properties: disable TCP/IPv6 to fix lag spikes, disable everything except TCP/IPv4 if you don't share with other LAN computers
+* Control Panel > Network and Sharing Center > Ethernet > Properties > Configure > Advanced > Disable ->
+Energy Efficient Ethernet, Flow Control, Green Ethernet, Interupt Moderation, Large Send Offload v2 (IPv4), Large Send Offload v2 (IPv6)
 
 Fix Framerate via Microsoft Application Compatibility Toolkit
 * Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
@@ -245,4 +245,3 @@ GPO Tweaks
 * Computer Configuration > Administrative Templates > Windows Components > Windows Error Reporting > Set "Disable Windows Error Reporting" to "Enabled"
 
 * Computer Configuration > Administrative Templates > Windows Components > Desktop Gadgets > Set "Turn off Desktop Gadgets" to "Enabled"
-
