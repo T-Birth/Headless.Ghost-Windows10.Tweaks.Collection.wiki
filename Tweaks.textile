@@ -211,20 +211,12 @@ Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
 * Control Panel\Network and Internet\Network and Sharing Center> Connection> Properties: disable TCP/IPv6 to fix lag spikes, disable everything except TCP/IPv4 if you don't share with other LAN computers
 
 Fix Framerate via Microsoft Application Compatibility Toolkit
-* 1 Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
-2 Go to the folder where you installed it (by default it's got to be something like this "c:\Program FIles(x86)\Microsoft Application Compatibility Toolkit")
-Then go to Compatibility Administrator (32-bit) (even if you're on a x64 OS) and launch Compatadmin.exe
-3/ Right click on "New Database(1) [Untitled_1] and choose: Create New->Application Fix...
-http://img526.imageshack.us/img526/900/tutofixefz1.png
-4/ Complete the fields as you wish and click on browse to select eXceed.exe. Then click next
-http://i.imgur.com/B6aVf24.jpg
-5/ Skip the Compatibility Modes screen by clicking "next".
-http://img404.imageshack.us/img404/4396/tutofixefz3.png
-6/ In the Compatibility Fixes screen, enable NOGDIHwAcceleration. Then click next
-http://i.imgur.com/ES30Tjg.jpg
-7/ Click Finish
-http://i.imgur.com/DCV3dkM.jpg
-8/ Click on the save button, give your database a name and save it where you want (I saved it in the Exceed directory)
-http://i.imgur.com/8MGC8kQ.jpg
-9/ Then Right Click on your database and select install.
-http://i.imgur.com/Ww52aPF.jpg
+* Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
+* Go to the folder where you installed it (by default it's got to be something like this "c:\Program Files(x86)\Microsoft Application Compatibility Toolkit")
+* Then go to Compatibility Administrator (32-bit) (even if you're on a x64 OS) and launch Compatadmin.exe
+* Right click on "New Database(1) [Untitled_1] and choose: Create New->Application Fix...
+* Complete the fields as you wish and click on browse to select your Application/Game.exe and click next
+* Go trough the windows and check 8And16BitsAggregateBits, 8And16BitDXMaxWinMode, 8And16BitGDIRedraw, enable NOGDIHwAcceleration -> click next and finish the process.
+* Click on the save button, give your database a name and save it where you want.
+* Then Right Click on your database and select install.
+* Done
