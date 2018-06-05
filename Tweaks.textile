@@ -220,3 +220,29 @@ Fix Framerate via Microsoft Application Compatibility Toolkit
 * Click on the save button, give your database a name and save it where you want.
 * Then Right Click on your database and select install.
 * Done
+
+Disable Remote Assistance
+
+* Open Control Panel. (Right-click the Start Menu button and then choose Control Panel)
+Click on System
+Advanced Settings
+Remote Settings
+Untick "Allow Remote Assistance
+
+Disable Defrag
+
+* Search "defrag" > click "Defrag and optimize your drives" > Turn off scheduled defrag.
+
+Disable System Restore
+
+* Control panel > click the system icon > advanced system settings > system protection tab > click the configure button to turn off system restore for all drives.
+
+GPO Tweaks
+
+* Press Ctrl + Winkey to open "run" window > type gpedit.msc > Enter
+* Computer Configuration > Administrative Templates > Windows Components > Windows Defender > Set "Turn off Windows Defender" to "Enabled"
+
+* Computer Configuration > Administrative Templates > Windows Components > Windows Error Reporting > Set "Disable Windows Error Reporting" to "Enabled"
+
+* Computer Configuration > Administrative Templates > Windows Components > Desktop Gadgets > Set "Turn off Desktop Gadgets" to "Enabled"
+
