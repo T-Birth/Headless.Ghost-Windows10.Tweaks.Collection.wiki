@@ -139,7 +139,7 @@ bcdedit /deletevalue disabledynamictick
 
 ReadyBOOT
 * Go to Administrative tools > Performance monitor (NOT resource monitor).
-Then Data collector sets > Event trace sessions > ReadyBOOT (not readyboost!!!) then Stop condition > Maximum size 128 (enable)
+Then Data collector sets > Startup Event Traces > ReadyBOOT (not readyboost!!!) then Stop condition > Maximum size 128 (enable)
 
 Registry
 * Special Tweak from cookieboyeli (Guru3D Forum) ->
