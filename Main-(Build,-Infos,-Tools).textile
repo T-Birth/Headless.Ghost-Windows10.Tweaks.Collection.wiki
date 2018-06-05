@@ -34,6 +34,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 1TB
 * SSD -> After switching from Samsung EVO 120GB to NVMe M.2 (Rapidmode becomes absolete -> Disable it)
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
+* Fix -> AnyDesk not starting from Ramdisk -> (Den Service/Dienst von Anydesk) zu Verzögerten start (Automatisch) ändern
 
 ***
 
