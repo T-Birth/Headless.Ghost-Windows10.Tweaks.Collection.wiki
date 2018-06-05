@@ -50,7 +50,7 @@ MSI Util v2:
 * Switches from Line-Based to Message Signaled-Based Interrupts. Can lead to a better overall performance.
 
 Ultra Performance Power Profile
-* [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
+* This is a custom made Power Plan created by robintson [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
 
 Little System Cleaner:
 * Small/light and is an great addition to CCleaner.
