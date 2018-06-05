@@ -61,6 +61,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
+* Bluestacks "(Source)":https://www.bluestacks.com/de/index.html
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
 * ClassicShell "(Source)":http://www.classicshell.net
