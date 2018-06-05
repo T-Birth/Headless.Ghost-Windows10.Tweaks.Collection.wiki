@@ -364,3 +364,59 @@ In the right pane, find out HiberbootEnabled DWORD
 Double click on it to edit the value. Set the value as stated below.
 0 = Turn off fast startup
 1 = Turn on fast startup
+
+Remove the Windows 10 Action Center Sidebar
+* Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Current\Version\ImmersiveShell
+Double-click on “UseActionCenterExperience”
+Change its value to “0"
+
+Disable Windows Startup Delay
+* Computer\HKEY_CURRENT_USER\Software\Microsoft\Windows\Current\Version\Explorer
+Right-click on “Explorer,” and then select “Key” from the “New” option. Once the new key is created, rename it “Serialize"
+* If the “Serialize” key is already created under the “Explorer” key, then there is no need to go through the above process. After that right-click on “Serialize” and select “DWORD Value” from the “New” option. The DWORD Value key will be created in the panel on the right. Rename this key to “StartupDelayInMSec,” and make sure its value is set to “0.” Now you should notice a tiny boost in Windows startup time.
+
+Change Menu Show Delay Time in Windows 10
+* Press Windows+R to open Run Window. Type regedit and hit Enter to open the Registry Editor.
+Navigate to the following location HKEY_CURRENT_USER\Control Panel\Desktop
+In the right panel, double tap on the MenuShowDelay string value to modify it
+You will find that the default value is 400. You can choose any value between 0 to 4000. Here the number represents how many miliseconds of delay you want to insert. The lower the number, the lesser the delay. This means the response will be quicker and more prompt.
+
+Optimize (increase) system cache
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+LargeSystemCache (Tweak value 1)
+
+Force .dll unload from memory
+* HKEY_LOCAL_MACHINE/HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\explorer
+AlwaysUnloadDll (Tweak value 1)
+
+Do not unload the OS kernel from memory
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+DisablePagingExecutive (Tweak value 1)
+
+Increase priority of IRQ8
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl
+IRQ8Priority (Tweak value 1)
+
+File System Caching Memory
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+IoPageLockLimit (Tweak value 1)
+
+CPU Second Level Cache (Experimental)
+* Every CPU has Level 1 cache memory and Second Level cache memory which enables the core of the cpu to take pieces from the main DDR system memory and calculate with it, then store it back and so on. The size of your L2 cache can be set here. Please, set the size of the cache for each core separately, ie if you have the processor with 2 cores in it and 2x512Kb of L2 cache size, than you must set here 512Kb. This tweak is a recomendation for the system and may not work with some types of CPUs. (This tweak affects all users of this computer).
+
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
+SecondLevelDataCache (Tweak value 1)
+
+Disable Encrypting File System
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
+NtfsDisableEncryption (Tweak value 1)
+
+Disable NTFS File Compression
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
+NtfsDisableCompression (Tweak value 1)
+
+Disable virtualization (Experimental)
+* Disables virtualization for processes. Virtualization is necessary for successful work of applications under limited user accounts. WARNING! After enabling this setting, some programs may work inproperly!
+
+* HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
+EnableVirtualization (Tweak value 0)
