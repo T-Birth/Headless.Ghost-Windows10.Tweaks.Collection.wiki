@@ -44,7 +44,8 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
 * Grab alot of fast Ram for your Windows System
-* Setup a Ramdisk (SoftPerfect and move your most used Games/Apps *Anydesk *Bluestacks to the Ramdisk via HardLinkShellExtension)
+* Setup a Ramdisk (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
+* Enable Rapid Mode and Over Provisioning in Samsung Magican
 * Disable everything around Windows Update/Windows Defender/Windows Firewall as fast as u can 
 (with O&O Shut Up for example and only use WSUS Offline Update)
 
@@ -81,6 +82,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Putty "(Source)":https://www.putty.org
 * Ryzen DRAM Calculator "(Source)":http://www.overclock.net/forum/13-amd-general/1640919-ryzen-dram-calculator-1-1-0-beta-2-overclocking-dram-am4.html
 * Rufus "(Source)":https://rufus.akeo.ie
+* Samsung Magican "(Source)":http://www.samsung.com/semiconductor/minisite/ssd/product/consumer/magician/
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
 * Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
 * SMART Utility 2.0 /Please use BlackViperScript above for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
