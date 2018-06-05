@@ -247,6 +247,8 @@ GPO Tweaks
 
 * Computer Configuration > Administrative Templates > Windows Components > Desktop Gadgets > Set "Turn off Desktop Gadgets" to "Enabled"
 
+* Computer Configuration > Administrative Templates > Network> QoS Packet Scheduler -> Click on QoS Packet Scheduler. Find and click Limit Reservable Bandwidth. Under the ‘Explain’ tab -> Select ‘Enable’ and set reservable bandwidth to zero -> Click on ‘Apply’.
+
 Disable Idle of Processor (Experimental)
 
 * Run CMD as admin
@@ -257,3 +259,14 @@ Disable Hyper-V
 
 * Open PowerShell Window as Admin -> Copy, paste and Enter the following Code
 Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
+
+Bypass ISP Throttling to increase YouTube buffering speed (experimental)
+
+* Start CMD as Admin
+Enable: ->
+
+netsh advfirewall firewall add rule name=”YoutubeBufferTrick” dir=in action=block remoteip=173.194.55.0/24,206.111.0.0/16
+
+Disable: ->
+
+netsh advfirewall firewall delete rule name=”YoutubeBufferTrick”
