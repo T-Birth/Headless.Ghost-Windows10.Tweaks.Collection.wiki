@@ -318,3 +318,5 @@ sc stop "Sysmain"
 sc config "Wsearch" start= disabled
 sc stop "Wsearch"
 
+Disable Background Apps
+* Go to settings -> privacy -> background apps and disable them.
