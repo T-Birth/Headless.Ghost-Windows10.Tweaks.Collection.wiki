@@ -252,3 +252,8 @@ Disable Idle of Processor (Experimental)
 * Run CMD as admin
 powercfg -attributes SUB_PROCESSOR 5d76a2ca-e8c0-402f-a133-2158492d58ad -ATTRIB_HIDE
 High performance > Change plan settings > Change advanced power settings > Processor power management > Processor idle disable > Set to "Disable idle" > Apply/OK
+
+Disable Hyper-V
+
+* Open PowerShell Window as Admin -> Copy, paste and Enter the following Code
+Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
