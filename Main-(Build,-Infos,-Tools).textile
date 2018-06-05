@@ -10,7 +10,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Cooler: Noctua NH-L12S Topblow Kühler
 * Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
 * Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit (F4-3600C17D-32GTZ)
-* SSD: Samsung 850 Evo 120 GB
+* SSD: Samsung 850 EVO 120 GB
 * Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 * HDMI-Dummy Plug : NewerTech HDMI Headless Video Accelerator
@@ -32,6 +32,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 (Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
 * SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 1TB
+* SSD -> After switching from Samsung EVO 120GB to NVMe M.2 (Rapidmode becomes absolete -> Disable it)
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
 
 ***
@@ -43,7 +44,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
 * Grab alot of fast Ram for your Windows System
-* Setup a Ramdisk (SoftPerfect and move your most used Games/Apps to the Ramdisk via HardLinkShellExtension)
+* Setup a Ramdisk (SoftPerfect and move your most used Games/Apps *Anydesk *Bluestacks to the Ramdisk via HardLinkShellExtension)
 * Disable everything around Windows Update/Windows Defender/Windows Firewall as fast as u can 
 (with O&O Shut Up for example and only use WSUS Offline Update)
 
