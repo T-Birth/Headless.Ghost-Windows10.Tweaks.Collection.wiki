@@ -386,7 +386,7 @@ Optimize (increase) system cache
 LargeSystemCache (Tweak value 1)
 
 Force .dll unload from memory
-* HKEY_LOCAL_MACHINE/HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\explorer
+* HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\explorer
 AlwaysUnloadDll (Tweak value 1)
 
 Do not unload the OS kernel from memory
