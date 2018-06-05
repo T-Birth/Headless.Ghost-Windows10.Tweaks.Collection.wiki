@@ -356,3 +356,11 @@ Click Advanced again.
 Click "Disable inheritance" and in the dialog that pops up, click "Convert inherited permissions..."
 You should see a list of users and their access. For each user that has an access of Full Control, double-click the user account to open it and uncheck Full Control, leaving only Read selected.
 Click ok on all the open dialogs and close regedit
+
+Turn On or Off Fast Startup in Windows 10
+*  Open Run window by pressing Windows+R. Now type regedit in space field and hit Enter.
+Now navigate to the following location HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Power
+In the right pane, find out HiberbootEnabled DWORD
+Double click on it to edit the value. Set the value as stated below.
+0 = Turn off fast startup
+1 = Turn on fast startup
