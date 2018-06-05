@@ -13,7 +13,6 @@ Change the following registry values:
 "Clock Rate to 00002710"
 "Affinity to 00000000"
 
-
 Power Options
 * Control Panel\All Control Panel Items\Power Options -> change to High Performance.
 
@@ -52,19 +51,8 @@ Right click CMD and Run as Admin & Type,
 powercfg -h off
 Press Enter
 
-Setting your Page File
-* Press Windows Key
-Click In the Search Box
-Search for “Control” then Click on it,
-Click System
-Click Advanced System Settings
-Click the Advanced Tab
-Under Performance, Click Settings
-Under the Advanced tab Click Change
-Uncheck Auto manage
-Disable Page File (None)
-Set
-
+Disable your Page File
+* Open windows search, type control panel, open it, system and security -> system -> advanced system settings -> performance settings -> advanced -> virtual memory -> change and set no pagefile for every drive
 
 Visual Effects and Performance
 * Control Panel
@@ -249,6 +237,10 @@ GPO Tweaks
 
 * Computer Configuration > Administrative Templates > Network> QoS Packet Scheduler -> Click on QoS Packet Scheduler. Find and click Limit Reservable Bandwidth. Under the ‘Explain’ tab -> Select ‘Enable’ and set reservable bandwidth to zero -> Click on ‘Apply’.
 
+* HKEY_LOCAL_MACHINE\ Software\ Microsoft\ Windows\ CurrentVersion\ Policies\ Explorer -> NoTrayItemsDisplay set to 1
+
+* User / Administrative Vorlagen / Startmenü und Taskleiste
+
 Disable Idle of Processor (Experimental)
 
 * Run CMD as admin
@@ -302,3 +294,27 @@ webcam=1000000Tbps
 voice=1000000Tbps
 faxmodemfast=1000000Tbps
 update=1000000Tbps
+
+Disable Infocenter via Registry
+
+* HKEY_LOCAL_MACHINE\ Software\ Microsoft\ Windows\ CurrentVersion\ Policies\ Explorer -> NoTrayItemsDisplay set to 1
+
+Disable Notifications via GPO
+
+* Benutzerkonfiguration => Richtlinien => Administrative Vorlagen => Startmenü und Taskleiste -> Benachrichtigungs- und Info-Center entfernen -> aktivieren
+
+* Benutzerkonfiguration => Richtlinien => Administrative Vorlagen => Startmenü und Taskleiste => Benachrichtigungen -> Popupbenachrichtigungen deaktivieren, Popupbenachrichtigungen auf gesperrtem Bildschirm deaktivieren
+
+Disable Memory Compression
+
+* Open powershell as admin
+Disable-MMAgent -mc
+
+Disable Windows Search
+
+* Open CMD as admin
+sc config "Sysmain" start= disabled
+sc stop "Sysmain"
+sc config "Wsearch" start= disabled
+sc stop "Wsearch"
+
