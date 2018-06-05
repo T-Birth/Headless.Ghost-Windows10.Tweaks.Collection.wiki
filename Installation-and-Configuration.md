@@ -44,7 +44,7 @@ DDU:
 * Clean up your Display Driver before an Update.
 
 LargePage Utility:
-* Enhances Apps to use more available Memory.
+* Enhances Apps to use more available Memory. [(Source)](https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/)
 
 MSI Util v2:
 * Switches from Line-Based to Message Signaled-Based Interrupts. Can lead to a better overall performance.
