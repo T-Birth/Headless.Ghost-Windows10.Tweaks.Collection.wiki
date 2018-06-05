@@ -209,6 +209,7 @@ Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
 * Control Panel\Network and Internet\Network and Sharing Center> Connection> Properties: disable TCP/IPv6 to fix lag spikes, disable everything except TCP/IPv4 if you don't share with other LAN computers
 * Control Panel > Network and Sharing Center > Ethernet > Properties > Configure > Advanced > Disable ->
 Energy Efficient Ethernet, Flow Control, Green Ethernet, Interupt Moderation, Large Send Offload v2 (IPv4), Large Send Offload v2 (IPv6)
+* Click "Power Management" tab, uncheck "Allow the computer to turn off this device to save power" > OK
 
 Fix Framerate via Microsoft Application Compatibility Toolkit
 * Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
@@ -245,3 +246,9 @@ GPO Tweaks
 * Computer Configuration > Administrative Templates > Windows Components > Windows Error Reporting > Set "Disable Windows Error Reporting" to "Enabled"
 
 * Computer Configuration > Administrative Templates > Windows Components > Desktop Gadgets > Set "Turn off Desktop Gadgets" to "Enabled"
+
+Disable Idle of Processor (Experimental)
+
+* Run CMD as admin
+powercfg -attributes SUB_PROCESSOR 5d76a2ca-e8c0-402f-a133-2158492d58ad -ATTRIB_HIDE
+High performance > Change plan settings > Change advanced power settings > Processor power management > Processor idle disable > Set to "Disable idle" > Apply/OK
