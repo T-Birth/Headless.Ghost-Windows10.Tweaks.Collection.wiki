@@ -10,6 +10,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Cooler: Noctua NH-L12S Topblow Kühler
 * Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
 * Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit (F4-3600C17D-32GTZ)
+* SSD: Samsung 850 Evo 120 GB
 * Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 * HDMI-Dummy Plug : NewerTech HDMI Headless Video Accelerator
@@ -30,6 +31,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Ram -> Tweaked via Ryzen DRAM Calculator 
 (Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
+* SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 1TB
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
 
 ***
