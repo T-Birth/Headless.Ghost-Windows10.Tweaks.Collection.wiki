@@ -22,7 +22,7 @@ Untick Enhance Pointer Precision (this is mouse acceleration)
 Also try adjusting the Pointer Speed slider here.
 
 The MarkC Windows 10 + 8.1 + 8 + 7 Mouse Acceleration Fix
-* Download "Download":https://drive.google.com/uc?id=0B_PnkMGDlD5nVmw4NmdqUS01MEk&export=download
+* "Download MarkC Fix":https://drive.google.com/uc?id=0B_PnkMGDlD5nVmw4NmdqUS01MEk&export=download
 It is a registry file that removes Windows 7 or 8 or 8.1 or 10 mouse pointer acceleration.
 Find the display DPI that you currently use:
 Click Start, click Control Panel, select Appearance and Personalization, select Display.
