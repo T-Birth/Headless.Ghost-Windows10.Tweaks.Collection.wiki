@@ -1,7 +1,7 @@
 Script Package:
-Copy to C:\Timer\
+* Copy to C:\Timer\
 
-ADB_Reboot.bat
+* ADB_Reboot.bat
 BlackWallpaper.jpeg
 CATE.vbs
 ClockTimerTweak.bat
