@@ -421,14 +421,14 @@ File System Caching Memory
 IoPageLockLimit (Tweak value 1)
 
 CPU Second Level Cache / Third Level Cache (Experimental)
-*Open "regedit"
+* Open "regedit"
 Double click on HKEY_LOCAL_MACHINE / SYSTEM / CurrentControlSet / Control / Session Manager / Memory Management
 find a key named "SecondLevelDataCache", right click on it and click on 'Edit'
 Click "Decimal"
 And replace with the true value of your processor. In my case, CPU – Z tells me 2 x 256, so the value to put in my case is 512.
 Click "Ok"
 
-*In a free area in the right window, right click and click on "New" "DWORD 32 bit value"
+* In a free area in the right window, right click and click on "New" "DWORD 32 bit value"
 Rename the new key by "ThirdLevelDataCache" (without the quotes)
 Right click on this new key renamed and click on 'Edit'
 Click "Decimal"
