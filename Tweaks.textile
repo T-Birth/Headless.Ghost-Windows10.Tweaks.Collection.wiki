@@ -420,11 +420,20 @@ File System Caching Memory
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 IoPageLockLimit (Tweak value 1)
 
-CPU Second Level Cache (Experimental)
-* Every CPU has Level 1 cache memory and Second Level cache memory which enables the core of the cpu to take pieces from the main DDR system memory and calculate with it, then store it back and so on. The size of your L2 cache can be set here. Please, set the size of the cache for each core separately, ie if you have the processor with 2 cores in it and 2x512Kb of L2 cache size, than you must set here 512Kb. This tweak is a recomendation for the system and may not work with some types of CPUs. (This tweak affects all users of this computer).
+CPU Second Level Cache / Third Level Cache (Experimental)
+*Open "regedit"
+Double click on HKEY_LOCAL_MACHINE / SYSTEM / CurrentControlSet / Control / Session Manager / Memory Management
+find a key named "SecondLevelDataCache", right click on it and click on 'Edit'
+Click "Decimal"
+And replace with the true value of your processor. In my case, CPU – Z tells me 2 x 256, so the value to put in my case is 512.
+Click "Ok"
 
-* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
-SecondLevelDataCache (Tweak value ???)
+*In a free area in the right window, right click and click on "New" "DWORD 32 bit value"
+Rename the new key by "ThirdLevelDataCache" (without the quotes)
+Right click on this new key renamed and click on 'Edit'
+Click "Decimal"
+Change the value to that of your processor indicated by CPU – Z: in my case, I have 3MBytes, so I have to do 3 x 1024, which means I have to put 3072 as value.
+Click "Ok".
 
 Disable Encrypting File System
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
