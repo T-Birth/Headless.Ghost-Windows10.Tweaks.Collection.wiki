@@ -25,6 +25,16 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 
 12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
 
+13. Install and Setup a Ramdisk + HardlinkShellExtension
+
+14. Install Anydesk to Ramdisk and set up the Anydesk Service Startup to delayed
+
+15. Setup TCP Optimizer -> Modify All Adapters -> Optimal -> Restart
+
+16. Install Leatrix Latency Fix
+
+17. Install and Setup SSD Tweaker -> Optimized Settings
+
 Personal Stuff:
 
 Softperfect Ramdisk:
