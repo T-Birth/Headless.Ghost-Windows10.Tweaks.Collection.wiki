@@ -69,5 +69,11 @@ Windows System Timer Tool
 Little System Cleaner:
 * Small/light and is an great addition to CCleaner.
 
+True IP:
+* External IP Tracker -> Set Logfile Folder to Dropbox
+
+Shutter:
+* Let it schedule your Tasks (ex. Force Close Bluestacks and reboot PC - paired with in System integrated Task Scheduler to fire up Scripts after reboot /insanely Powerful)
+
 Other Stuff:
 * Disable Windows Defender, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
