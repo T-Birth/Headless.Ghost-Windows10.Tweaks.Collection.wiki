@@ -1,5 +1,4 @@
-Script Package:
-* Copy to C:\Timer\
+Script Package: (Copy to C:\Timer\)
 
 * ADB_Reboot.bat
 * BlackWallpaper.jpeg
