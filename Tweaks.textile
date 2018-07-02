@@ -1,5 +1,4 @@
-Check out the Tweak Collection from "CHEF-KOCH".
-* https://github.com/CHEF-KOCH/regtweaks
+Check out the Tweak Collection from "CHEF-KOCH" "(Source)"https://github.com/CHEF-KOCH/regtweaks
 
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
@@ -574,3 +573,7 @@ Install and Setup PrimoCache with fast L1 Cache or L1/L2 Cache
 * L2 config: using 30 GB on a separate partition on my old SSD (D:)
 
 * I tend to get great hit rates with that setup, unless as I say I start moving large files around (like 12 GB Mp4 files). That can drop hit rate down, but generally Primo still knows well enough to keep often-used boot files in the cache.
+
+You use only Wifi on your PC/Notebook ? Install WLAN Optimizer "(Source)"http://www.martin-majowski.de
+Disable Background Scan
+Enable Streaming Mode
