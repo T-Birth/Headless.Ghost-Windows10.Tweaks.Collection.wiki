@@ -46,7 +46,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
 * Grab alot of fast Ram for your Windows System
-* Setup a Ramdisk (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
+* Setup a Ramdisk -> Bootable Ramdisk (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
 * Enable Rapid Mode and Over Provisioning in Samsung Magican
 * Let TrueIP save the Log in Dropbox folder
 * Enhance Bluestacks with BlueStacks Tweaker "(Source)":https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681
