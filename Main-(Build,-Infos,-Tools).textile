@@ -36,6 +36,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
 * Fix -> AnyDesk not starting from Ramdisk -> (Den Service/Dienst von Anydesk) zu Verzögerten start (Automatisch) ändern
 * Fix -> Do not use the Portable version of Shutter or Pulover's Macro Creator
+* Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
 
 ***
 
@@ -55,7 +56,13 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 ***
 
-#5 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
+#5 Backup and Restore:
+
+* Before Backup -> Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility
+
+***
+
+#6 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
 
 * 7-Zip "(Source)":http://www.7-zip.de
 * Acronis Ultimate Boot DVD (Google for Iso)
