@@ -501,3 +501,62 @@ In the window that appears, click Power Management and un-check the option Allow
 * Set Enable PME to DISABLED
 * Disable Packet Priority & VLAN
 * Disable Jumbo Packet
+
+Enhance Windows Memory Management Through Registry
+
+HKEY_LOCAL_MACHINE/SYSTEM/CurrentControlSet/Control/Session Manager/Memory Management
+
+* Value 1 ClearPageFileAtShutdown
+Page file is the reserved memory on hard drive used as an extension of RAM. This memory contains data that was not recently used by RAM, and transferred to hard disk. It may constitute of the information stored by third party applications. Along with certain personal data, it may include the data like Usernames, Passwords, Credit Card numbers, and other security PINs. Page file can be cleared on shutdown, manually, as Windows does not do so. To clear page file at shutdown:
+Double click this value to Modify
+In the Value data field, change the value from 0 to 1
+Click OK to save your changes
+* Value 2 DisablePagingExecutive
+DisablePagingExecutive permitted systems, load kernel directly to the RAM, rather than Virtual memory, which is comparatively slower. DisablePagingExecutive, when enabled, is also helpful in debugging drivers. A 64-bit Windows may have this feature enabled, by default. 32-bit users can manually enable it by
+Double click this value to Modify
+In the Value data field, change the value from 0 to 1
+Click OK to save your changes
+* Value 3 LargeSystemCache
+An activated LargeSystemCache increases the size of system cache. It usually heightens the system performance, but lessens the physical memory space for other applications and services. This value generally facilitates the servers, whereas, workstations are suggested to shut it down through following steps
+Double click this value to Modify
+In the Value data field, change the value from 1 to 0
+Click OK to save your changes
+* Value 4 NonPagedPoolSize / PagedPoolSize
+Paged pool is a portion of memory that stores the pages with intention to move them to the page file, while non-paged pool is a contrariwise concept that stores the pages but never moves them to page file.
+Enabling both the values, require postulating the exact size in bytes. It is suitable to disable these values to put the system in charge of calculating prime value, which adjusts dynamically. The value for Paged Pool size may range between 1MB to 512MB. However, it is recommended to set 192MB.
+Double click this value to Modify
+Change the Base from Hexadecimal to Decimal
+In the filed next to Value data, replace 0 with 192 (making it 192MB)
+Click OK to save your changes
+* Value 5 NonPagedPoolQuota / PagedPoolQuota
+By enabling these values, you are aimed at limiting the memory resources to each single process. If in case, the process tries to exceed the allocated quota, it would fail. Therefore, it is recommended to leave it disabled or disable it (if enabled). Both the values are enabled by specifying the size of memory, allocated to non-paged pool and paged pool, respectively. This size ranges between 1MB and 128MB, and is assigned through Value data. On the other hand, disabling these values authorize the system to calculate an optimal value for both the entries based on current physical memory, and auto-adjusts in case of change in memory size. To disable these values
+Double click this value to Modify
+Make sure the Value data is 0, to make it auto-managed by system
+Click OK to save your changes
+* Value 6 PhysicalAddressExtension
+Physical Address Extension, generally known as PAE, is the technology that enables 32-bit operating system to access more than 4GB memory, up to 64GB or 128GB, depending on the physical address size of processor. A 64-bit system has the ability to access more than 4GB RAM, and does not necessitate PAE. If you have a 32-bit Windows with sufficient RAM, you need to enable this value in the Registry Editor.
+Double click this value to Modify
+In the Value data field, change the value from 0 to 1
+Click OK to save your changes
+* Value 7 SessionPoolSize
+The registry entry noted above deals with the memory used for the allocation of video drivers. If the size of Session Pool is pre-defined, it limits the active session from using excessive memory, and if it does, the session crashes, with a stop message. To avoid such inconvenience you are suggested to elevate the value of SessionPoolSize.
+Double click this value to Modify
+Change the Base, from Hexadecimal to Decimal
+In the Value data field, change the value to 48 (making it 48MB)
+Click OK to save your changes
+* Value 8 SessionViewSize
+SessionViewSize is the key that is related to the desktop heaps within the active session on a server or workstation. It allocates to memory to interactive Window Station. Interactive Window Station contains group of desktop objects like Windows and menus. It has the attitude similar to SessionPoolSize, as it freezes the process, when trying to excess the allocated memory.
+Double click this value to Modify
+Change the Base, from Hexadecimal to Decimal
+In the Value data field, change the value to 96 (making it 96MB)
+Click OK to save your changes
+* Value 9 SystemPages
+SystemPages refer to the number of page table entries (PTE), reserved to store the mapping between virtual addresses and physical addresses. This mapping is performed by dividing RAM into fixed-sized page frames. Information is stored and mapped in these page frames. If value of SystemPages has to be other than 0, it must be allocated with    the maximum value, 0xFFFFFFFF. However, it is recommended to leave it system managed, as system adjusts and calculates the optimum value for this entry, if the Value data is left 0.
+Double click this value to Modify
+In the Value data, make sure the text field indicates 0.
+Click OK to save your changes
+* Value 10 PoolUsageMaximum
+This value identifies the allowed maximum usage of paged pool. The value data of this entry signifies the percentage specification of maximum pool usage. This value may not exist in the registry, by default. In such scenario, create a New DWORD Value, and name it exactly as PoolUsageMaximum. Assigning a value data to this key identifies the range to start the Trimming process.
+Double click this newly created value to Modify
+In the Value data field, put ‘60’ to allow 60% usage of total paged pool before trimming starts
+Click OK to save your changes
