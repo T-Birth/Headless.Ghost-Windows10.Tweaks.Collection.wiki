@@ -504,7 +504,7 @@ In the window that appears, click Power Management and un-check the option Allow
 
 Enhance Windows Memory Management Through Registry
 
-HKEY_LOCAL_MACHINE/SYSTEM/CurrentControlSet/Control/Session Manager/Memory Management
+* HKEY_LOCAL_MACHINE/SYSTEM/CurrentControlSet/Control/Session Manager/Memory Management
 
 * Value 1 ClearPageFileAtShutdown
 Page file is the reserved memory on hard drive used as an extension of RAM. This memory contains data that was not recently used by RAM, and transferred to hard disk. It may constitute of the information stored by third party applications. Along with certain personal data, it may include the data like Usernames, Passwords, Credit Card numbers, and other security PINs. Page file can be cleared on shutdown, manually, as Windows does not do so. To clear page file at shutdown:
@@ -560,3 +560,17 @@ This value identifies the allowed maximum usage of paged pool. The value data of
 Double click this newly created value to Modify
 In the Value data field, put ‘60’ to allow 60% usage of total paged pool before trimming starts
 Click OK to save your changes
+
+Install and Setup PrimoCache with fast L1 Cache or L1/L2 Cache
+* Example: 
+* System Memory: 64 GiB
+* C: is a large/fast SSD
+* D: is my old SSD for Temp files/Paging file
+* E: is my 2 old spindle drives in a Storage Space config, using ReFS (the new file system). I use it for downloads, unzipping space, etc.
+
+* My Primocache setup:
+* Cache 1: L1 only, C drive only, 4kb cluster size, 16 GiB cache size, Read/Write caching, enable-defer (120s), Prefetch on, Boot on, Intelligent writes
+* Cache 2: L1/L2, E drive only, 64kb cluster size (for ReFS), 6 GiB cache size, Read/Write caching, enable-defer (60s), Prefetch on, Boot on, Intelligent writes
+* L2 config: using 30 GB on a separate partition on my old SSD (D:)
+
+* I tend to get great hit rates with that setup, unless as I say I start moving large files around (like 12 GB Mp4 files). That can drop hit rate down, but generally Primo still knows well enough to keep often-used boot files in the cache.
