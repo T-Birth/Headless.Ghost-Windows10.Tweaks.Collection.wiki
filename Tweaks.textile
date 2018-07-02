@@ -218,7 +218,7 @@ Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
 Energy Efficient Ethernet, Flow Control, Green Ethernet, Interupt Moderation, Large Send Offload v2 (IPv4), Large Send Offload v2 (IPv6)
 * Click "Power Management" tab, uncheck "Allow the computer to turn off this device to save power" > OK
 
-Fix Framerate via Microsoft Application Compatibility Toolkit
+Fix Framerate via Microsoft Application Compatibility Toolkit (Experimental -> Disabling GDI can cause Lags)
 * Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
 * Go to the folder where you installed it (by default it's got to be something like this "c:\Program Files(x86)\Microsoft Application Compatibility Toolkit")
 * Then go to Compatibility Administrator (32-bit) (even if you're on a x64 OS) and launch Compatadmin.exe
@@ -420,7 +420,7 @@ File System Caching Memory
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 IoPageLockLimit (Tweak value 1)
 
-CPU Second Level Cache / Third Level Cache (Experimental)
+CPU Second Level Cache / Third Level Cache (Experimental -> can cause Lag)
 * Open "regedit"
 Double click on HKEY_LOCAL_MACHINE / SYSTEM / CurrentControlSet / Control / Session Manager / Memory Management
 find a key named "SecondLevelDataCache", right click on it and click on 'Edit'
@@ -443,8 +443,20 @@ Disable NTFS File Compression
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
 NtfsDisableCompression (Tweak value 1)
 
-Disable virtualization (Experimental)
+Disable virtualization (Experimental -> can cause Lag)
 * Disables virtualization for processes. Virtualization is necessary for successful work of applications under limited user accounts. WARNING! After enabling this setting, some programs may work inproperly!
 
 * HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
 EnableVirtualization (Tweak value 0)
+
+Enable the Network Adapter Onboard Processor
+* [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters]
+DisableTaskOffload (0 = Use NIC Processor, 1 = Disable NIC Processor)
+
+Change the Maximum Transmission Unit (MTU) Size
+* [HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\
+Interfaces\[Adapter ID]]
+MTU 576 - Dial-up Connections 1492 - PPPoE Broadband Connections 1500 - Ethernet, DSL and Cable Broadband Connections
+
+Disable Debugging
+* CMD as Admin -> bcdedit /debug off
