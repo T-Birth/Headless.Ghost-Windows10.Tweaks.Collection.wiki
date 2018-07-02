@@ -460,3 +460,9 @@ MTU 576 - Dial-up Connections 1492 - PPPoE Broadband Connections 1500 - Ethernet
 
 Disable Debugging
 * CMD as Admin -> bcdedit /debug off
+
+Update SM bus controller, AMD SATA Controller, AMD GPIO drivers etc.
+* Device manager and find the SM bus controller. Right click, properties, update driver. point it at c:\amd\ and tell it to look in sub directories.
+* IDE/ATA should say "AMD SATA Controller" You should have AMD GPIO drivers.
+Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you should see "AMD xHCI"
+* Disable High Precision Event Timer"
