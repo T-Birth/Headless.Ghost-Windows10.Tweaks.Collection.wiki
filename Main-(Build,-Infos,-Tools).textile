@@ -76,6 +76,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * ADWCleaner "(Source)":https://de.malwarebytes.com/adwcleaner/
 * AIO Runtimes (Sereby) "(Source)":https://www.sereby.org/site/downloads/All%20in%20One%20Runtimes
 * AnyDesk "(Source)":https://anydesk.de/remote-desktop
+* AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
@@ -86,6 +87,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
+* Defender Uninstaller "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 * Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
 * Dropbox "(Source)":https://www.dropbox.com
 * Firefox "(Source)":https://www.mozilla.org/de/firefox/new/?utm_medium=referral&utm_source=firefox-com
@@ -112,3 +114,4 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
+* W10Privacy "(Source)":https://www.winprivacy.de
