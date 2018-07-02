@@ -1,6 +1,9 @@
 Check out the Tweak Collection from "CHEF-KOCH" 
 "(Source)":https://github.com/CHEF-KOCH/regtweaks
 
+Change Wallpaper to a fully Black Wallpaper
+* Check out the Package
+
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
 * Run regedit and find: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
