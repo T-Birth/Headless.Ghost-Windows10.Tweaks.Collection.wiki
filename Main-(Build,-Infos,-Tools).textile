@@ -31,9 +31,9 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Ram -> Tweaked via Ryzen DRAM Calculator 
 (Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
-* SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 1TB
-* SSD -> After switching from Samsung EVO 120GB to NVMe M.2 (Rapidmode becomes absolete -> Disable it)
-* Fix -> Use CRT Utility to export and re-import the Headless Ghost Display Settings to fix Ryzen APU Display "Resolution Error's"
+* SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 500GB (Faster than 1TB)
+* SSD -> After switching from Samsung EVO 120GB to NVMe M.2 (Rapidmode becomes absolete -> Disable it) / also newest Samsung Magican doesn't support AMD Chipset
+
 * Fix -> AnyDesk not starting from Ramdisk -> (Den Service/Dienst von Anydesk) zu Verzögerten start (Automatisch) ändern
 * Fix -> Do not use the Portable version of Shutter or Pulover's Macro Creator
 * Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
@@ -47,12 +47,14 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
 * Grab alot of fast Ram for your Windows System
-* Setup a Ramdisk -> Bootable Ramdisk (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
+* Setup a Ramdisk -> Bootable Ramdisk Setting (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
+* Ramdisk contains: C:\ProgramData and C:\Users\Boxxed\AppData
 * Enable Rapid Mode and Over Provisioning in Samsung Magican
 * Let TrueIP save the Log in Dropbox folder
 * Enhance Bluestacks with BlueStacks Tweaker "(Source)":https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681
 * Disable everything around Windows Update/Windows Defender/Windows Firewall
 (with O&O Shut Up for example and only use WSUS Offline Update)
+* Uninstall Windows Defender: "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 
 ***
 
