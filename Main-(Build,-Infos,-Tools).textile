@@ -16,7 +16,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * HDMI-Dummy Plug : NewerTech HDMI Headless Video Accelerator
 
 * Bios Tweaks: Load optimized defaults. Save and reboot into Bios.
-Devices -> Disable serial port entirely, Disable the network adapter you're not using, Disable Legacy USB. Disable XHCI handoff. Disable HPET. Disable CSM. Disable EHCI handoff. You -may- want to enable "above 4g limit"
+Devices > Disable serial port entirely, Disable the network adapter you're not using, Disable Legacy USB. Disable XHCI handoff. Disable HPET. Disable CSM. Disable EHCI handoff. You -may- want to enable "above 4g limit"
 
 ***
 
