@@ -4,6 +4,7 @@ Script Package: (Copy to C:\Timer\)
 * BlackWallpaper.jpeg
 * ClockTimerTweak.bat
 * Enhanced Disk Cleaner.bat
+* Ping check_bat.bat
 * Ping Check_exe.exe
 * SFC Scannow.bat
 * system.ini
