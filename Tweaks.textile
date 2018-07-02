@@ -472,3 +472,38 @@ Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you
 
 Lock Sites in Memory
 * gpedit.msc > Editor für lokale Gruppenrichtlinien die Option Computerkonfigurationund dann WindowsEinstellungen > Sicherheitseinstellungen und dann Lokale Richtlinien >  Zuweisen von Benutzerrechten > Sperren von Seiten im Speicher > Lokale Sicherheitseinstellung – Sperren von Seiten im Speicher auf Benutzer oder Gruppe hinzufügen > Select Users, Service Accounts, or Groups (Benutzer, Dienstkonten oder Gruppen auswählen) das SQL Server-Dienstkonto aus > Starten Sie SQL Server neu, damit diese Einstellung übernommen wird.
+
+Optimizing Ethernet Adapter Settings for Maximum Performance
+
+* Open Device Manager by clicking the Start button, clicking Control Panel, clicking System and Maintenance, and then clicking Device Manager.
+Now expand Network Adapters, right click on the Ethernet device and click Properties.
+In the window that appears, click Power Management and un-check the option Allow the computer to turn off this device to save power.
+* Disable Green Ethernet or Energy Efficient Ethernet (EEE) > turning it off on both the PC NIC and the Ethernet switch has shown to eliminate data errors and occasional device disconnects in some cases.
+
+* Maximize all adapter buffers and descriptors - Set these values as high as possible for maximum performance. On PCs with limited physical memory, this may have a negative impact as send buffers consume system memory. On most systems, however, the maximum setting can be applied without significantly reducing available memory.
+
+* Receive Buffers: The buffer size of system memory that can be used by the adapter for received packets, which can be increased to help improve the performance of outgoing network traffic, but it consumes system memory.
+
+* Transmit Buffers: The buffer size of system memory that can be used by the adapter for sending packets, which can be increased to help improve the performance of outgoing network traffic, but it consumes system memory.
+
+* Receive Descriptors: Sets the number of Receive Descriptors that are allocated in the host memory and used to store the received packets. This can be increased if performance of received traffic is lacking.
+
+* Transmit Descriptors: Sets the number of Transmit Descriptors that enable the adapter to track transmit packets in the system memory. This can be increased if performance of transmission traffic is lacking.
+
+ 
+
+Settings and Parameters to Disable
+
+Turn all "offload" options OFF -  In almost all cases performance is improved only marginally when enabling network interface offload features on a PC. Offloading tasks from the CPU to the network adapter can help lower CPU usage on the PC at the expense of adapter throughput performance. 
+
+Disable Interrupt Moderation / Set Interrupt Moderation Rate to OFF - This feature groups packets together and sends them as a batch.  It can be responsible for sluggish tuning of the radio.
+
+Disable Flow Control - It sounds counter-intuitive to disable flow control, but TCP has it's own flow control mechanism and if an occasional UDP packet gets dropped, it has no appreciable impact on the performance of the radio.
+
+If your network adapter has the following adapter settings, set them as follows:
+
+Disable Receive Side Scaling
+Disable Adaptive Inter-Frame Spacing
+Set Enable PME to DISABLED
+Disable Packet Priority & VLAN
+Disable Jumbo Packet
