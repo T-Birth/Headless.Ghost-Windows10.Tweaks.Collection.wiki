@@ -490,20 +490,14 @@ In the window that appears, click Power Management and un-check the option Allow
 
 * Transmit Descriptors: Sets the number of Transmit Descriptors that enable the adapter to track transmit packets in the system memory. This can be increased if performance of transmission traffic is lacking.
 
- 
+* Turn all "offload" options OFF -  In almost all cases performance is improved only marginally when enabling network interface offload features on a PC. Offloading tasks from the CPU to the network adapter can help lower CPU usage on the PC at the expense of adapter throughput performance. 
 
-Settings and Parameters to Disable
+* Disable Interrupt Moderation / Set Interrupt Moderation Rate to OFF - This feature groups packets together and sends them as a batch.  It can be responsible for sluggish tuning of the radio.
 
-Turn all "offload" options OFF -  In almost all cases performance is improved only marginally when enabling network interface offload features on a PC. Offloading tasks from the CPU to the network adapter can help lower CPU usage on the PC at the expense of adapter throughput performance. 
+* Disable Flow Control - It sounds counter-intuitive to disable flow control, but TCP has it's own flow control mechanism and if an occasional UDP packet gets dropped, it has no appreciable impact on the performance of the radio.
 
-Disable Interrupt Moderation / Set Interrupt Moderation Rate to OFF - This feature groups packets together and sends them as a batch.  It can be responsible for sluggish tuning of the radio.
-
-Disable Flow Control - It sounds counter-intuitive to disable flow control, but TCP has it's own flow control mechanism and if an occasional UDP packet gets dropped, it has no appreciable impact on the performance of the radio.
-
-If your network adapter has the following adapter settings, set them as follows:
-
-Disable Receive Side Scaling
-Disable Adaptive Inter-Frame Spacing
-Set Enable PME to DISABLED
-Disable Packet Priority & VLAN
-Disable Jumbo Packet
+* Disable Receive Side Scaling
+* Disable Adaptive Inter-Frame Spacing
+* Set Enable PME to DISABLED
+* Disable Packet Priority & VLAN
+* Disable Jumbo Packet
