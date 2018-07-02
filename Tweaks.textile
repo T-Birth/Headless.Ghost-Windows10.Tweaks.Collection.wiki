@@ -1,3 +1,6 @@
+Check out the Tweak Collection from "CHEF-KOCH".
+* https://github.com/CHEF-KOCH/regtweaks
+
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
 * Run regedit and find: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
