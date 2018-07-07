@@ -581,3 +581,15 @@ Install and Setup PrimoCache with fast L1 Cache or L1/L2 Cache
 You use only Wifi on your PC/Notebook ? Install WLAN Optimizer "(Source)":http://www.martin-majowski.de
 Disable Background Scan
 Enable Streaming Mode
+
+
+Tweak CPU Speed by Process Scheduling
+
+* Regedit and move to HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl
+* Modifiy the key Win32PrioritySeparation
+* Adjust for best performance of Background Services (Hexadecimal 18)
+* Adjust for best performance of Programs (Hexadecimal 26)
+* Choose -> Adjust for best performance of Programs (Hexadecimal 26) here.
+* Click on OK and close the Regedit window.
+Restart your PC and you will notice an improvement in the performance of all of your foreground processes.
+One word of caution though. If you have either Internet Information Server (IIS) or Microsoft SQL Server running on your PC, then you should not alter these settings. It could cause both these services to run at significantly slower rates.
