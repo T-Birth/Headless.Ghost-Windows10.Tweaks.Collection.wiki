@@ -594,3 +594,8 @@ Tweak CPU Speed by Process Scheduling
 * Click on OK and close the Regedit window.
 Restart your PC and you will notice an improvement in the performance of all of your foreground processes.
 One word of caution though. If you have either Internet Information Server (IIS) or Microsoft SQL Server running on your PC, then you should not alter these settings. It could cause both these services to run at significantly slower rates.
+
+Quick Cleanup Run Commands
+
+* Open Run command and type the following commands one-by-one and delete those files and folders permanently from your computer.Some of the files won't delete then let it be and skip those files.
+* Temp​, %Temp%​, Recent​, Prefetch, ipconfig
