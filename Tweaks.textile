@@ -611,15 +611,8 @@ Prepare for 970 Evo Nvme Part 1 (Bios)
 Prepare for 970 Evo Nvme Part 2 (Windows)
 
 * Check inside Samsung Magican that Name runs at Gen3 X4 Mode
-* Untick "Disable Write Cache Buffer Flushing"
 * Select Disk drives in Device Manager, Right-click your SSD and select Properties, Under the Polices tab, check the Turn off Windows write-cache buffer flushing on the device box. 
 "(Source)":http://www.tomshardware.co.uk/answers/id-3316798/nvme-samsung-sm961-performing-slower-advertised.html
 * Enable the Page file to Automatic handled by Windows or a fixed size (Games like PUBG show FPS drops with disabled Page File even on Systems with a lot of Ram)
 * Lates Nvme Drivers for several Platforms "(Source)":https://www.win-raid.com/t29f25-Recommended-AHCI-RAID-and-NVMe-Drivers.html
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
-
-
-
-
-
-"(Source)":http://www.tomshardware.co.uk/answers/id-3316798/nvme-samsung-sm961-performing-slower-advertised.html
