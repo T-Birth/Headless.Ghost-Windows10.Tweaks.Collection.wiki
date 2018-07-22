@@ -575,9 +575,8 @@ Install and Setup PrimoCache with fast L1 Cache or L1/L2 Cache
 * E: is my 2 old spindle drives in a Storage Space config, using ReFS (the new file system). I use it for downloads, unzipping space, etc.
 
 * My Primocache setup:
-* Cache 1: L1 only, C drive only, 4kb cluster size, 16 GiB cache size, Read/Write caching, enable-defer (120s), Prefetch on, Boot on, Intelligent writes
-* Cache 2: L1/L2, E drive only, 64kb cluster size (for ReFS), 6 GiB cache size, Read/Write caching, enable-defer (60s), Prefetch on, Boot on, Intelligent writes
-* L2 config: using 30 GB on a separate partition on my old SSD (D:)
+* L1 only, C drive only, 4kb cluster size, individual Read/Write Cache Space unchecked, 12 GiB cache size, Read/Write caching, enable-defer (120s), Prefetch on, Boot on, Intelligent writes
+* L2, 100GB as Volume, Size Max, individual Read/Write Cache Space unchecked, Gather Interval "Idle Only"
 
 * I tend to get great hit rates with that setup, unless as I say I start moving large files around (like 12 GB Mp4 files). That can drop hit rate down, but generally Primo still knows well enough to keep often-used boot files in the cache.
 
