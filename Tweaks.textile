@@ -627,5 +627,5 @@ Override high DPI scaling behavior (Windows 10)
 Enable Ultimate Performance in any Windows 10 edition
 
 * Open an elevated command prompt.
-* Type or copy-paste the following command: powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61.
+* Type or copy-paste the following command: powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61
 * Now, open the Power Options applet and choose the new plan, Ultimate Performance.
