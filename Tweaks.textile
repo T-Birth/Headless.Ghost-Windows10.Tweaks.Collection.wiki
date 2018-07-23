@@ -618,18 +618,15 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 * Lates Nvme Drivers for several Platforms "(Source)":https://www.win-raid.com/t29f25-Recommended-AHCI-RAID-and-NVMe-Drivers.html
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
 
-Override high DPI scaling behavior (Windows 10)
+Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
 
 * Head to your destination *.exe and Right click on it, select Properties
 * Disable Fullscreen Optimization
 * Move to the compatibility tab and tick the "x" box afterwards hit Apply. (choose Application)
+* Give Bluestacks App HD-Run etc Admin Rights
 
 Enable Ultimate Performance in any Windows 10 edition
 
 * Open an elevated command prompt.
 * Type or copy-paste the following command: powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61
 * Now, open the Power Options applet and choose the new plan, Ultimate Performance.
-
-Bluestacks
-
-* Give Admin Rights to several Run-*.* und Bluestacks App
