@@ -621,7 +621,8 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 Override high DPI scaling behavior (Windows 10)
 
 * Head to your destination *.exe and Right click on it, select Properties
-* Move to the compatibility tab and tick the "Override High DPI scaling behavior" box afterwards hit Apply. ( Application )
+* Disable Fullscreen Optimization
+* Move to the compatibility tab and tick the "x" box afterwards hit Apply. (choose Application )
 
 Enable Ultimate Performance in any Windows 10 edition
 
