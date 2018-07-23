@@ -81,6 +81,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
 * Bluestacks "(Source)":https://www.bluestacks.com/de/index.html
+* Bluestacks Uninstaller "(Source)":https://support.bluestacks.com/hc/en-us/articles/206949116-How-can-I-uninstall-BlueStacks-completely-
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
 * ClassicShell "(Source)":http://www.classicshell.net
