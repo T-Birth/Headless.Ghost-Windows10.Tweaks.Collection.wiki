@@ -78,10 +78,11 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * AnyDesk "(Source)":https://anydesk.de/remote-desktop
 * AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
+* Aida 64
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
 * Bluestacks "(Source)":https://www.bluestacks.com/de/index.html
-* Bluestacks Uninstaller "(Source)":https://support.bluestacks.com/hc/en-us/articles/206949116-How-can-I-uninstall-BlueStacks-completely-
+* Bluestacks Uninstaller "(Source)":https://support.bluestacks.com/hc/en-us/articles/206949116-How-can-I-uninstall-BlueStacks-completely
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
 * ClassicShell "(Source)":http://www.classicshell.net
@@ -113,6 +114,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Spybot Anti-Beacon "(Source)":https://www.safer-networking.org/de/spybot-anti-beacon/
 * SG TCP Optimizer "(Source)":https://www.speedguide.net/downloads.php
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
+* TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
 * W10Privacy "(Source)":https://www.winprivacy.de
