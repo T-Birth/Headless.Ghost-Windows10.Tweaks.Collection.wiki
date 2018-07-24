@@ -5,18 +5,20 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 #1 My Build:
 
-* OS: Windows 10 x64 2016/2017 (LTSB)
+* OS: Windows 10 x64 2016/2017 Redstone or latest LTSB from Team-OS
 * CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
 * Cooler: Noctua NH-L12S Topblow Kühler
 * Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
 * Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit (F4-3600C17D-32GTZ)
-* SSD: Samsung 850 EVO 120 GB
+* SSD: 970 Samsung Evo Nvme
 * Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
-* HDMI-Dummy Plug : NewerTech HDMI Headless Video Accelerator
+* HDMI-Dummy Plug : 4K Display Emulator Plug Headless Ghost Emulator Fake Display
 
 * Bios Tweaks: Load optimized defaults. Save and reboot into Bios.
 Devices > Disable serial port entirely, Disable the network adapter you're not using, Disable Legacy USB. Disable XHCI handoff. Disable HPET. Disable CSM. Disable EHCI handoff. You may want to enable "above 4g limit".
+
+* Software purchased: SoftPerfect RAM Disk, Shutter, SSW Tweaker Pro, Primocache Desktop, Geek Uninstaller Pro
 
 ***
 
@@ -34,12 +36,10 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Ram -> Tweaked via Ryzen DRAM Calculator 
 (Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
 * Case -> Soon replaced with Dan A4-SFX rev.?
-* SSD -> Soon replaced with Samsung MZ-V7E1T0BW 970 EVO Interne SSD, 500GB (Faster than 1TB)
-* SSD -> After switching from Samsung EVO 120GB to NVMe M.2 (Rapidmode becomes absolete -> Disable it) / also newest Samsung Magican doesn't support AMD Chipset
-
 * Fix -> AnyDesk not starting from Ramdisk -> (Den Service/Dienst von Anydesk) zu Verzögerten start (Automatisch) ändern
 * Fix -> Do not use the Portable version of Shutter or Pulover's Macro Creator
 * Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
+* Fix -> Install ProWinx64 Intel Driver for all Options. (Use standard Settings / Just disable IPv6 Stuff)
 
 ***
 
@@ -65,6 +65,8 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 #5 Backup and Restore:
 
 * Before Backup -> Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility
+
+* Windows Stuff: "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
 ***
 
