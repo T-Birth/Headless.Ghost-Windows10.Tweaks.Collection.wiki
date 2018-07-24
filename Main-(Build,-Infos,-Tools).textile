@@ -66,7 +66,9 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 * Before Backup -> Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility
 
-* Windows Stuff: "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
+* Windows Stuff: 
+"Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
+"Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
 ***
 
