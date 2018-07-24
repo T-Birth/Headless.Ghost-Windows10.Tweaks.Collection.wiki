@@ -93,7 +93,7 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * Bluestacks Uninstaller "(Source)":https://support.bluestacks.com/hc/en-us/articles/206949116-How-can-I-uninstall-BlueStacks-completely
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
-* ClassicShell "(Source)":http://www.classicshell.net
+* ClassicStart "(Source)":https://github.com/passionate-coder/Classic-Start/releases
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
