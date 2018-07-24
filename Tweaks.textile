@@ -322,7 +322,7 @@ voice=1000000Tbps
 faxmodemfast=1000000Tbps
 update=1000000Tbps
 
-Disable Infocenter via Registry
+Disable Infocenter via Registry (Experimental - Dangerous)
 
 * HKEY_LOCAL_MACHINE\ Software\ Microsoft\ Windows\ CurrentVersion\ Policies\ Explorer -> NoTrayItemsDisplay set to 1
 
