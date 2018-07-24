@@ -643,7 +643,7 @@ SSD Tweak
 In-Game 'smoothies' as Registry Key by CHEF-KOCH
 
 
--------------- From Here
+:::::::::::::::::::::::From Here:::::::::::::::::::::::
 Windows Registry Editor Version 5.00
 
 [HKEY_CURRENT_USER\System\GameConfigStore]
@@ -689,4 +689,4 @@ Windows Registry Editor Version 5.00
 ;"CLSID"="{cbfd414c-5037-3c98-a85e-a5e7ca509cfc}"
 ;"Server"="Windows.Gaming.GameBar.Internal.PresenceWriterServer"
 ; "TrustLevel"=dword:00000000
--------------- To Here
+:::::::::::::::::::::::To Here:::::::::::::::::::::::
