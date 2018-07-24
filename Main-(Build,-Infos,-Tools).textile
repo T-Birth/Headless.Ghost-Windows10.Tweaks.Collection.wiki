@@ -70,6 +70,9 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
 "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
+* Future Projects:
+Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-ram-10-mal-schneller-ssds-65158.html
+
 ***
 
 #6 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
