@@ -124,6 +124,6 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
-* Tronskript "(Source)":https://www.reddit.com/r/TronScript/
+* Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
 * WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
 * W10Privacy "(Source)":https://www.winprivacy.de
