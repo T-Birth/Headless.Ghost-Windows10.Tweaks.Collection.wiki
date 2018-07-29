@@ -41,6 +41,9 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
 * Fix -> Install ProWinx64 Intel Driver for all Options. (Use standard Settings / Just disable IPv6 Stuff)
 * Fix -> Don't give uninstalltoolexec.exe (Geek Uninstaller Pro) admin rights to prevent errors during Track and Trace installation of other Applications
+* Note -> Sereby was saved under Runtimes with Geek Uninstaller Pro
+* Note -> Amd Radeon Adrenalin Driver was saved under Amd radeon Setting with Geek Uninstaller Pro
+* Note -> Amd Chipset Driver was saved under Amd Software with Geek Uninstaller Pro
 ***
 
 #4 Recommendations:
