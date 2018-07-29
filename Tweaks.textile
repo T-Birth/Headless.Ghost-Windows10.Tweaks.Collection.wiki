@@ -690,3 +690,17 @@ Windows Registry Editor Version 5.00
 ;"Server"="Windows.Gaming.GameBar.Internal.PresenceWriterServer"
 ; "TrustLevel"=dword:00000000
 :::::::::::::::::::::::To Here:::::::::::::::::::::::
+
+
+EmptyStandbyList creators update stuttering fix
+
+* Download EmptyStandbyList and put it somewhere where you won't move it "(Source)":https://wj32.org/wp/software/empty-standby-list/
+* Right click > Properties and select Run as Admin under compatibility.
+* Open Task Scheduler > Create Task on the far right
+General Tab (give it a name). 
+* Under security options > Change user or group > Advanced > Find Now > go down and choose SYSTEM (important to make it run silently in the background). 
+* Tick 'Run with highest privileges' and 'Hidden' at the bottom.
+* Triggers tab > New > On a schedule > One Time. Tick repeat task every 5 minutes (possibly excessive but it causes no issues). 
+* Also choose 'for the duration of: indefinitely'
+* Actions tab > Start A program > Point to the EmptyStandbyList.exe file.
+* Done! Standby memory is automatically cleared every 5mins.
