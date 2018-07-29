@@ -78,9 +78,6 @@ Right click CMD and Run as Admin & Type,
 powercfg -h off
 Press Enter
 
-Disable your Page File
-* Open windows search, type control panel, open it, system and security -> system -> advanced system settings -> performance settings -> advanced -> virtual memory -> change and set no pagefile for every drive
-
 Visual Effects and Performance
 * Control Panel
 System
@@ -165,7 +162,7 @@ Copy and Paste to TXT and rename to *.reg
 
 Windows Registry Editor Version 5.00
 
-[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management]
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 "ClearPageFileAtShutdown"=dword:00000001
 "NonPagedPoolQuota"=dword:00000000
 "NonPagedPoolSize"=dword:00000000
@@ -182,7 +179,7 @@ Windows Registry Editor Version 5.00
 "PoolUsageMaximum"=dword:00000060
 
 
-[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters]
+HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
 "EnableSuperfetch"=dword:00000003
 "EnablePrefetcher"=dword:00000003
 "SfTracingState"=dword:00000001
@@ -215,7 +212,7 @@ Windows Fax and Scan (if you use it)
 Windows Search (Disabled in Services below, turning it off here is bad idea, it remove search window in explorer)
 
 DisablePagingExecutive
-* Regedit -> HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management-> set DisablePagingExecutive to 1
+* Regedit -> HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management -> set DisablePagingExecutive to 1
 
 Network
 * Disable unused network adapters and IPv6 related interfaces in Device Manager, tick "Show hidden device" in Device Manager View tab to show them all
@@ -263,10 +260,6 @@ GPO Tweaks
 * Computer Configuration > Administrative Templates > Windows Components > Desktop Gadgets > Set "Turn off Desktop Gadgets" to "Enabled"
 
 * Computer Configuration > Administrative Templates > Network> QoS Packet Scheduler -> Click on QoS Packet Scheduler. Find and click Limit Reservable Bandwidth. Under the ‘Explain’ tab -> Select ‘Enable’ and set reservable bandwidth to zero -> Click on ‘Apply’.
-
-* HKEY_LOCAL_MACHINE\ Software\ Microsoft\ Windows\ CurrentVersion\ Policies\ Explorer -> NoTrayItemsDisplay set to 1
-
-* User / Administrative Vorlagen / Startmenü und Taskleiste
 
 Disable Idle of Processor (Experimental)
 
@@ -324,7 +317,7 @@ update=1000000Tbps
 
 Disable Infocenter via Registry (Experimental - Dangerous)
 
-* HKEY_LOCAL_MACHINE\ Software\ Microsoft\ Windows\ CurrentVersion\ Policies\ Explorer -> NoTrayItemsDisplay set to 1
+* HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer -> NoTrayItemsDisplay set to 1
 
 Disable Notifications via GPO
 
@@ -393,12 +386,12 @@ Double click on it to edit the value. Set the value as stated below.
 1 = Turn on fast startup
 
 Remove the Windows 10 Action Center Sidebar
-* Computer\HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Current\Version\ImmersiveShell
+* HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\ImmersiveShell
 Double-click on “UseActionCenterExperience”
 Change its value to “0"
 
 Disable Windows Startup Delay
-* Computer\HKEY_CURRENT_USER\Software\Microsoft\Windows\Current\Version\Explorer
+* HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer
 Right-click on “Explorer,” and then select “Key” from the “New” option. Once the new key is created, rename it “Serialize"
 * If the “Serialize” key is already created under the “Explorer” key, then there is no need to go through the above process. After that right-click on “Serialize” and select “DWORD Value” from the “New” option. The DWORD Value key will be created in the panel on the right. Rename this key to “StartupDelayInMSec,” and make sure its value is set to “0.” Now you should notice a tiny boost in Windows startup time.
 
@@ -426,7 +419,7 @@ IoPageLockLimit (Tweak value 1)
 
 CPU Second Level Cache / Third Level Cache (Experimental -> can cause Lag)
 * Open "regedit"
-Double click on HKEY_LOCAL_MACHINE / SYSTEM / CurrentControlSet / Control / Session Manager / Memory Management
+Double click on HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 find a key named "SecondLevelDataCache", right click on it and click on 'Edit'
 Click "Decimal"
 And replace with the true value of your processor. In my case, CPU – Z tells me 2 x 256, so the value to put in my case is 512.
@@ -454,22 +447,24 @@ Disable virtualization (Experimental -> can cause Lag)
 EnableVirtualization (Tweak value 0)
 
 Enable the Network Adapter Onboard Processor
-* [HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters]
+* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
 DisableTaskOffload (0 = Use NIC Processor, 1 = Disable NIC Processor)
 
 Change the Maximum Transmission Unit (MTU) Size
-* [HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\
-Interfaces\[Adapter ID]]
+* HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\[Adapter ID]]
 MTU 576 - Dial-up Connections 1492 - PPPoE Broadband Connections 1500 - Ethernet, DSL and Cable Broadband Connections
 
 Disable Debugging
 * CMD as Admin -> bcdedit /debug off
 
 Update SM bus controller, AMD SATA Controller, AMD GPIO drivers etc.
+* Download AMD Chipset Driver and extract it
 * Device manager and find the SM bus controller. Right click, properties, update driver. point it at c:\amd\ and tell it to look in sub directories.
 * IDE/ATA should say "AMD SATA Controller" You should have AMD GPIO drivers.
 Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you should see "AMD xHCI"
-* Disable High Precision Event Timer"
+
+Disable High Precision Event Timer
+* Disable High Precision Event Timer in Device Manager
 
 Lock Sites in Memory
 * gpedit.msc > Editor für lokale Gruppenrichtlinien die Option Computerkonfigurationund dann WindowsEinstellungen > Sicherheitseinstellungen und dann Lokale Richtlinien >  Zuweisen von Benutzerrechten > Sperren von Seiten im Speicher > Lokale Sicherheitseinstellung – Sperren von Seiten im Speicher auf Benutzer oder Gruppe hinzufügen > Select Users, Service Accounts, or Groups (Benutzer, Dienstkonten oder Gruppen auswählen) das SQL Server-Dienstkonto aus > Starten Sie SQL Server neu, damit diese Einstellung übernommen wird.
@@ -592,7 +587,7 @@ Quick Cleanup Run Commands
 * Open Run command and type the following commands one-by-one and delete those files and folders permanently from your computer.Some of the files won't delete then let it be and skip those files.
 * Temp​, %Temp%​, Recent​, Prefetch, ipconfig
 
-Prepare for 970 Evo Nvme Part 1 (Bios)
+Prepare for 970 Evo Nvme Part 1 (Bios) Be aware that this stuff disables PowerSaving on AMD CPU's
 
 * Increase in random 4k QD1 Performance -> CPU C States Support (Disabled), Intel Speedstep Technology (Disabled)
 * Disabling SATA Aggressive Link Power Management
@@ -608,6 +603,7 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 * Enable the Page file to Automatic handled by Windows or a fixed size (Games like PUBG show FPS drops with disabled Page File even on Systems with a lot of Ram)
 * Lates Nvme Drivers for several Platforms "(Source)":https://www.win-raid.com/t29f25-Recommended-AHCI-RAID-and-NVMe-Drivers.html
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
+* OFA 1.5 Driver are the best Performing Nvme Driver atm (29.07.2018) but they can cause Reboot Loops (Maybe check out later if they are Stable enough "(Source)":http://reboot.pro/topic/21812-community-ofa-nvme-15-storport-miniport-for-windows-server-2003-r2-sp2/
 
 Bluestacks/Anydesk/Overall App > Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
 
