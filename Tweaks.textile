@@ -692,7 +692,7 @@ Windows Registry Editor Version 5.00
 :::::::::::::::::::::::To Here:::::::::::::::::::::::
 
 
-EmptyStandbyList creators update stuttering fix
+EmptyStandbyList Creators Update Stuttering Fix
 
 * Download EmptyStandbyList and put it somewhere where you won't move it "(Source)":https://wj32.org/wp/software/empty-standby-list/
 * Right click > Properties and select Run as Admin under compatibility.
