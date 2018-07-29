@@ -69,7 +69,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 #5 Windows Backup and Restore:
 
-Before Backup
+* Before Backup
 Check if everything on the Wiki was applied
 Check tool List (SSD Fresh etc.)
 Setup TimerTweak
