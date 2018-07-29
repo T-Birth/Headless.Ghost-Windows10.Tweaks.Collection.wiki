@@ -69,21 +69,21 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 #5 Windows Backup and Restore:
 
-* Before Backup
-Check if everything on the Wiki was applied
-Check tool List (SSD Fresh etc.)
-Setup TimerTweak
-Setup Ramdisk with folder Structure (Without Anydesk, Bluesrocks etc.)
-Setup folder structure on C:Timer/Ramdisk/, Desktop Shortcuts and :Toolz/Pixelbot, Downloads:Toolz
-Setup Taskscheduler
-Give all Tools admin rights
-Uncheck Second Option from Nvme Drive in Device Manager
-Fire up every tool one time
-Do the Maintenance Scripts and Device Remover stuff
-Disable Primocache
-Disable Softperfect Ramdisk
-Check Second Option from Nvme Drive in Device Manager
-Backup
+Before Backup
+* Check if everything on the Wiki was applied
+* Check tool List (SSD Fresh etc.)
+* Setup TimerTweak
+* Setup Ramdisk with folder Structure (Without Anydesk, Bluesrocks etc.)
+* Setup folder structure on C:Timer/Ramdisk/, Desktop Shortcuts and :Toolz/Pixelbot, Downloads:Toolz
+* Setup Taskscheduler
+* Give all Tools admin rights
+* Uncheck Second Option from Nvme Drive in Device Manager
+* Fire up every tool one time
+* Do the Maintenance Scripts and Device Remover stuff
+* Disable Primocache
+* Disable Softperfect Ramdisk
+* Check Second Option from Nvme Drive in Device Manager
+* Backup
 
 After Restore 
 * Download new Chipset and Adrenalin Driver
@@ -91,20 +91,20 @@ After Restore
 * Enable Primocache and Softperfect
 * Install Anydesk and Bluestacks with Tweaker
 
-* Windows & Mac Stuff: 
-"Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
-"Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
+Windows & Mac Stuff:
+* "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
+* "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
-* Create Bootable Windows Media on Mac (Quick and Dirty)
-Download Windows 10 Iso
-Plugin USB
-Copy and paste inside Terminal
-Diskutil list
-Choose the correct USB Disk
-Diskutil eraseDisk MS-DOS "WINDOWS10" MBR disk# (# Number of Drive)
-Mount the .ISO by double-clicking on it ex.: It is probably called "CCCOMA_X64FRE_EN-US_DV9"
-Copy and paste inside Terminal
-cp -rpv /Volumes/CCCOMA_X64FRE_EN-US_DV9/* /Volumes/WINDOWS10/
+Create Bootable Windows Media on Mac (Quick and Dirty)
+* Download Windows 10 Iso
+* Plugin USB
+* Copy and paste inside Terminal
+* Diskutil list
+* Choose the correct USB Disk
+* Diskutil eraseDisk MS-DOS "WINDOWS10" MBR disk# (# Number of Drive)
+* Mount the .ISO by double-clicking on it ex.: It is probably called "CCCOMA_X64FRE_EN-US_DV9"
+* Copy and paste inside Terminal
+* cp -rpv /Volumes/CCCOMA_X64FRE_EN-US_DV9/* /Volumes/WINDOWS10/
 
 
 * Future Projects:
