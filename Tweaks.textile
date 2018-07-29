@@ -408,10 +408,6 @@ Navigate to the following location HKEY_CURRENT_USER\Control Panel\Desktop
 In the right panel, double tap on the MenuShowDelay string value to modify it
 You will find that the default value is 400. You can choose any value between 0 to 4000. Here the number represents how many miliseconds of delay you want to insert. The lower the number, the lesser the delay. This means the response will be quicker and more prompt.
 
-Optimize (increase) system cache
-* HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
-LargeSystemCache (Tweak value 1)
-
 Force .dll unload from memory
 * HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\explorer
 AlwaysUnloadDll (Tweak value 1)
@@ -521,11 +517,6 @@ DisablePagingExecutive permitted systems, load kernel directly to the RAM, rathe
 Double click this value to Modify
 In the Value data field, change the value from 0 to 1
 Click OK to save your changes
-* Value 3 LargeSystemCache
-An activated LargeSystemCache increases the size of system cache. It usually heightens the system performance, but lessens the physical memory space for other applications and services. This value generally facilitates the servers, whereas, workstations are suggested to shut it down through following steps
-Double click this value to Modify
-In the Value data field, change the value from 1 to 0
-Click OK to save your changes
 * Value 4 NonPagedPoolSize / PagedPoolSize
 Paged pool is a portion of memory that stores the pages with intention to move them to the page file, while non-paged pool is a contrariwise concept that stores the pages but never moves them to page file.
 Enabling both the values, require postulating the exact size in bytes. It is suitable to disable these values to put the system in charge of calculating prime value, which adjusts dynamically. The value for Paged Pool size may range between 1MB to 512MB. However, it is recommended to set 192MB.
@@ -618,7 +609,7 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 * Lates Nvme Drivers for several Platforms "(Source)":https://www.win-raid.com/t29f25-Recommended-AHCI-RAID-and-NVMe-Drivers.html
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
 
-Bluestacks/Overall App > Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
+Bluestacks/Anydesk/Overall App > Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
 
 * Head to your destination *.exe and Right click on it, select Properties
 * Move to the compatibility tab
@@ -627,7 +618,7 @@ Bluestacks/Overall App > Override high DPI scaling behavior + Disable Fullscreen
 * Change High DPI-Setting 
 * Override high DPI scaling behavior > choose Application
 
-* Make the above changes to Bluestacks.exe, HD-RunApp, HD-Player, HD-Agent, BstSVC.exe
+* Make the above changes to Anydesk.exe, Bluestacks.exe, HD-RunApp, HD-Player, HD-Agent, BstSVC.exe
 
 Enable Ultimate Performance in any Windows 10 edition
 
