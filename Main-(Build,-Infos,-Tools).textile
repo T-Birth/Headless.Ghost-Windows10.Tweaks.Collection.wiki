@@ -19,7 +19,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 Devices > Disable serial port entirely, Disable the network adapter you're not using, Disable Legacy USB. Disable XHCI handoff. Disable HPET. Disable CSM. Disable EHCI handoff. You may want to enable "above 4g limit".
 
 * Software purchased: SoftPerfect RAM Disk, Shutter, SSW Tweaker Pro, Primocache Desktop, Geek Uninstaller Pro
-
+* Software for later purchases: Ccleaner and SSD Fresh for Win, Pathfinder for Mac
 ***
 
 #2 Addtional:
