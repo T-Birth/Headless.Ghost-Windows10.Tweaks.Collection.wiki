@@ -91,9 +91,21 @@ After Restore
 * Enable Primocache and Softperfect
 * Install Anydesk and Bluestacks with Tweaker
 
-* Windows Stuff: 
+* Windows & Mac Stuff: 
 "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
 "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
+
+* Create Bootable Windows Media on Mac (Quick and Dirty)
+Download Windows 10 Iso
+Plugin USB
+Copy and paste inside Terminal
+Diskutil list
+Choose the correct USB Disk
+Diskutil eraseDisk MS-DOS "WINDOWS10" MBR disk# (# Number of Drive)
+Mount the .ISO by double-clicking on it ex.: It is probably called "CCCOMA_X64FRE_EN-US_DV9"
+Copy and paste inside Terminal
+cp -rpv /Volumes/CCCOMA_X64FRE_EN-US_DV9/* /Volumes/WINDOWS10/
+
 
 * Future Projects:
 Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-ram-10-mal-schneller-ssds-65158.html
