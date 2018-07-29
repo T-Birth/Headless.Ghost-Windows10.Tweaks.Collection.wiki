@@ -10,7 +10,7 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 * Cooler: Noctua NH-L12S Topblow Kühler
 * Mainboard: Asus ROG Strix X470-I Gaming AMD X470 So.AM4 Dual Channel DDR4 Mini-ITX Retail
 * Ram: 32GB (2x 16384MB) G.Skill Trident Z silber/rot DDR4-3600 DIMM CL17-19-19-39 Dual Kit (F4-3600C17D-32GTZ)
-* SSD: 970 Samsung Evo Nvme
+* SSD: 500GB 970 Samsung Evo Nvme
 * Power Supply: SilverStone SFX Series ST30SF [Rev. 1.0] 300W SFX12V (SST-ST30SF)
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 * HDMI-Dummy Plug : 4K Display Emulator Plug Headless Ghost Emulator Fake Display
@@ -33,39 +33,40 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 #3 Info for me about encountered Error's or other Stuff:
 
-* Ram -> Tweaked via Ryzen DRAM Calculator 
-(Extreme Profile - 3600 worked like a charm /raised DRAM Voltage to 1.45 for 24/7 stability)
+* Ram -> 3600 Tweaked via Ryzen DRAM Calculator (Not Stable atm, try later with higher Agesa/Bios Update)
+* Ram -> 100% Working with The Stilt Preset 3200 Fast
 * Case -> Soon replaced with Dan A4-SFX rev.?
 * Fix -> AnyDesk not starting from Ramdisk -> (Den Service/Dienst von Anydesk) zu Verzögerten start (Automatisch) ändern
 * Fix -> Do not use the Portable version of Shutter or Pulover's Macro Creator
 * Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
 * Fix -> Install ProWinx64 Intel Driver for all Options. (Use standard Settings / Just disable IPv6 Stuff)
-* Fix -> Don't give uninstalltoolexec.exe (Geek Uninstaller Pro) Admin Rights to prevent errors during Track and Trace installation 
+* Fix -> Don't give uninstalltoolexec.exe (Geek Uninstaller Pro) admin rights to prevent errors during Track and Trace installation of other Applications
 ***
 
 #4 Recommendations:
 
 * Grab latest Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
-(LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows)
+(LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows) or latest Redstone Slim Build
 * Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
 (To re-activate Windows)
-* Grab alot of fast Ram for your Windows System
 * Setup a Ramdisk -> Bootable Ramdisk Setting (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
-* Ramdisk contains: C:\ProgramData and C:\Users\Boxxed\AppData
-* Enable Rapid Mode and Over Provisioning in Samsung Magican
+* Important Folders C:\ProgramData and C:\Users\Boxxed\AppData
+* Ramdisk Folder: AppData\Local, AppData\Roaming, Pixelbot, Program Files, Program Files (x86), ProgramData
+* Enable Rapid Mode and Over Provisioning in Samsung Magican (Rapidmode can't be enabled on Nvme)
 * Let TrueIP save the Log in Dropbox folder
 * Enhance Bluestacks with BlueStacks Tweaker "(Source)":https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681
 * Disable everything around Windows Update/Windows Defender/Windows Firewall
-(with O&O Shut Up for example and only use WSUS Offline Update)
+(with O&O Shut Up, Win10Privacy WSUS Offline Update)
 * Uninstall Windows Defender: "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 * Don't add Bluestacks to Radeon Control Center, it causes flickering and stuttering
-* Install Apps via Geek Uninstaller Pro Trace function
+* Install Apps via Geek Uninstaller Pro Track and Trace function
 
 ***
 
 #5 Backup and Restore:
 
-* Before Backup -> Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility
+* After Restore: Download new Chipset and Adrenalin Driver
+* Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility and install the new Driver
 
 * Windows Stuff: 
 "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
