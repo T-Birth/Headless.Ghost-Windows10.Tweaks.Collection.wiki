@@ -587,6 +587,10 @@ Quick Cleanup Run Commands
 * Open Run command and type the following commands one-by-one and delete those files and folders permanently from your computer.Some of the files won't delete then let it be and skip those files.
 * Temp​, %Temp%​, Recent​, Prefetch, ipconfig
 
+Install Mod Bios for more Options and disabled HPET (AMD)
+
+* "(Source)":https://www.overclock.net/forum/11-amd-motherboards/1640394-ryzen-bios-mods-how-update-bios-correctly.html
+
 Prepare for 970 Evo Nvme Part 1 (Bios) Be aware that this stuff disables PowerSaving on AMD CPU's
 
 * Increase in random 4k QD1 Performance -> CPU C States Support (Disabled), Intel Speedstep Technology (Disabled)
