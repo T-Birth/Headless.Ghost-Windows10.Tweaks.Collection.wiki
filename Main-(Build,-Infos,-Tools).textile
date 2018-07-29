@@ -60,6 +60,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Uninstall Windows Defender: "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 * Don't add Bluestacks to Radeon Control Center, it causes flickering and stuttering
 * Install Apps via Geek Uninstaller Pro Track and Trace function
+* Set Shutter on "Or"
 
 ***
 
