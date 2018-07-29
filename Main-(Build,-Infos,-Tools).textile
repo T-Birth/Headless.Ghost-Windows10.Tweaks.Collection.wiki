@@ -40,7 +40,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Fix -> Do not use the Portable version of Shutter or Pulover's Macro Creator
 * Fix -> Only use WHQL Driver from AMD (other Driver cause problems during installation / during installation choose "Local"
 * Fix -> Install ProWinx64 Intel Driver for all Options. (Use standard Settings / Just disable IPv6 Stuff)
-
+* Fix -> Don't give uninstalltoolexec.exe (Geek Uninstaller Pro) Admin Rights to prevent errors during Track and Trace installation 
 ***
 
 #4 Recommendations:
@@ -120,6 +120,8 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * SMART Utility 2.0 /Please use BlackViperScript above for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
 * Shutter Scheduler "(Source)":https://shutter.en.lo4d.com
 * Spybot Anti-Beacon "(Source)":https://www.safer-networking.org/de/spybot-anti-beacon/
+* SSD Fresh "(Source)":https://www.abelssoft.de/de/windows/System-Tools/SSD-Fresh
+* SSD Tweaker "(Source)":https://www.elpamsoft.com/?p=SSD%20Tweaker_German
 * SG TCP Optimizer "(Source)":https://www.speedguide.net/downloads.php
 * Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
