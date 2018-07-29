@@ -361,7 +361,7 @@ Create key "GameDVR".
 Create DWORD 32bit called "AllowGameDVR" and set to 0
 Restart your computer.
 
-* Take Ownership to disable it permanently
+* Take Ownership to disable it permanently (This change can lead to massive trouble for future reinstallation/updates of Radeon Drivers)
 After you change the value in the registry, you should try modifying the permissions on the registry key so that so that no one has the rights to change the key. The steps below need to be applied to both of these keys: HKU\S-1-5-21-3381321717-982676326-1647861846-1001\SOFTWARE\Microsoft\Windows\CurrentVersion\GameDVR\ HKU\S-1-5-21-3381321717-982676326-1647861846-1001\System\GameConfigStore\
 Open Regedit, and navigate to the key
 Make your changes
@@ -607,7 +607,7 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 * Enable the Page file to Automatic handled by Windows or a fixed size (Games like PUBG show FPS drops with disabled Page File even on Systems with a lot of Ram)
 * Lates Nvme Drivers for several Platforms "(Source)":https://www.win-raid.com/t29f25-Recommended-AHCI-RAID-and-NVMe-Drivers.html
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
-* OFA 1.5 Driver are the best Performing Nvme Driver atm (29.07.2018) but they can cause Reboot Loops (Maybe check out later if they are Stable enough "(Source)":http://reboot.pro/topic/21812-community-ofa-nvme-15-storport-miniport-for-windows-server-2003-r2-sp2/
+* OFA 1.5 Driver are the best Performing Nvme Driver atm (29.07.2018) but they can cause Reboot Loops (Maybe check out later if they are Stable enough, install with forced installation in Device Remover and with disabled Driver Signature "(Source)":http://reboot.pro/topic/21812-community-ofa-nvme-15-storport-miniport-for-windows-server-2003-r2-sp2/
 
 Bluestacks/Anydesk/Overall App > Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
 
