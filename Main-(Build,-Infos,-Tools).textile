@@ -79,6 +79,7 @@ Fire up every tool one time
 Do the Maintenance Scripts and Device Remover stuff
 Disable Primocache
 Disable Softperfect Ramdisk
+Check Second Option from Nvme Drive in Device Manager
 Backup
 
 After Restore 
