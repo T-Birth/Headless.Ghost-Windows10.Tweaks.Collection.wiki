@@ -83,6 +83,8 @@ Backup
 After Restore 
 * Download new Chipset and Adrenalin Driver
 * Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility and install the new Driver
+* Enable Primocache and Softperfect
+* Install Anydesk and Bluestacks with Tweaker
 
 * Windows Stuff: 
 "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
