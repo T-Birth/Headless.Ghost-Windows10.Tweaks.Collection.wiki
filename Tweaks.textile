@@ -6,6 +6,12 @@ Check out the Tweak Collection from "CHEF-KOCH"
 Change Wallpaper to a fully Black Wallpaper
 * Check out the Package
 
+Disable all sound effects in Widows audio settings
+* Go to the Playback Devices by right clicking on the sound icon in the system tray.
+* There, select your audio device (speakers by default), click properties, and then do the following things:
+* In the "enhancements" disable all sound effects
+* In the "advanced" tab, set audio quality to 48000 Hz (DVD Quality)
+
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
 * Run regedit and find: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
