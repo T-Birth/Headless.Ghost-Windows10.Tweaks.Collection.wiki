@@ -701,3 +701,7 @@ General Tab (give it a name).
 * Also choose 'for the duration of: indefinitely'
 * Actions tab > Start A program > Point to the EmptyStandbyList.exe file.
 * Done! Standby memory is automatically cleared every 5mins.
+
+Disable “This App is Preventing Shutdown or Restart” Screen
+* Regedit > HKEY_CURRENT_USER\Control Panel\Desktop
+* AutoEndTasks value to 1
