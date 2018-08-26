@@ -143,6 +143,7 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
 * MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
+* MPV Player "(Source)":https://mpv.io
 * Visual C++ Redistributables AIO "(Source)":https://repacks.net/viewforum.php?f=6
 * .NET Framework "(Source)":https://repacks.net/viewforum.php?f=6
 * O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
@@ -165,3 +166,4 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
 * WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
 * W10Privacy "(Source)":https://www.winprivacy.de
+* WD MyBook Driver&Tools"(Source)":https://support.wdc.com/product.aspx?ID=132#WD_downloads
