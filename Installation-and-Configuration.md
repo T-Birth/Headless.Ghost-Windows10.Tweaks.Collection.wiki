@@ -7,7 +7,7 @@
 (Windows 10 Start Menu is just a pain in the ass) 
 
 4. Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
-If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder too as you will have zero use for it and it WILL increase DPC latency by a small amount. And run the Installer/Setup.
+If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder too as you will have zero use for it and it WILL increase DPC latency by a small amount. And run the Installer/Setup. Or use the "NVIDIA driver slimming utility" from Guru3D Forum.
 
 5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
