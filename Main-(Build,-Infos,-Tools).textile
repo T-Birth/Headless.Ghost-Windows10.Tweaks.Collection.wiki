@@ -144,6 +144,7 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
 * MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
 * MPV Player "(Source)":https://mpv.io
+* NVIDIA driver slimming utility "(Source)":https://forums.guru3d.com/threads/nvidia-driver-slimming-utility.423072/
 * Visual C++ Redistributables AIO "(Source)":https://repacks.net/viewforum.php?f=6
 * .NET Framework "(Source)":https://repacks.net/viewforum.php?f=6
 * O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
