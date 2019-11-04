@@ -63,6 +63,9 @@ MSI Util v2:
 Ultra Performance Power Profile
 * This is a custom made Power Plan created by robintson [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
 
+1usmus Custom Power Plan for Ryzen 3000 Zen 2 Processors (Advised for Ryzen X3900 and X3950)
+* This is a custom made Power Plan created by 1usmus [(Source)](https://www.techpowerup.com/review/1usmus-custom-power-plan-for-ryzen-3000-zen-2-processors/2.html)
+
 Windows System Timer Tool
 * Little tool to check and modify the windows system timer. [(Source)](https://vvvv.org/contribution/windows-system-timer-tool)
 
