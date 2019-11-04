@@ -44,6 +44,8 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Note -> Sereby was saved under Runtimes with Geek Uninstaller Pro
 * Note -> Amd Radeon Adrenalin Driver was saved under Amd radeon Setting with Geek Uninstaller Pro
 * Note -> Amd Chipset Driver was saved under Amd Software with Geek Uninstaller Pro
+* Note -> AMD CPU OC und BIOS Tuning Guide für Ryzen 3000 (und älter) by Verangry "(Source)":https://www.computerbase.de/forum/threads/amd-ryzen-3000-neuer-energiesparplan-soll-250-mhz-mehr-takt-bieten.1903273/page-13
+
 ***
 
 #4 Recommendations:
