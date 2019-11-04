@@ -146,16 +146,15 @@ Device Remover
 Check the entire tree, then uncheck anything to do with printers or you will be reinstalling your printer drivers.
 Now click remove all checked, yes, yes, etc. And it'll do it's thing.
 
---------------------------------
-*DANGER* Can Hurt Performance ->
+*DANGER* This Tweak can reduce disk performance in half /Win10 x64. (Old Tweak)
 HPET
 * First Disable HPET in Bios
 Second, Go into device manager (the regular one) go to system devices, and disable HIGH PRECISION EVENT TIMER.
 Open CMD as Admin ->
 
-bcdedit /deletevalue useplatformclock * will reduce disk performance in half Win10 x64. (Old Tweak)
-bcdedit /deletevalue tscsyncpolicy * will reduce disk performance in half Win10 x64. (Old Tweak)
-bcdedit /deletevalue disabledynamictick
+bcdedit /deletevalue useplatformclock * will reduce disk performance in half /Win10 x64. (Old Tweak)
+bcdedit /deletevalue tscsyncpolicy * will reduce disk performance in half /Win10 x64. (Old Tweak)
+bcdedit /deletevalue disabledynamictick * does nearly nothing on newer PC's.
 
 ReadyBOOT
 * Go to Administrative tools > Performance monitor (NOT resource monitor).
