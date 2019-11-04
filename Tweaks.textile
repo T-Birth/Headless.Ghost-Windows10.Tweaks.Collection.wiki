@@ -258,8 +258,8 @@ Advanced Settings
 Remote Settings
 Untick "Allow Remote Assistance
 
-Disable Defrag
-
+Disable Defrag *Not needed nowadays*
+* Windows 10 is smart enough with SSD's it uses the trim command instead of defrag.
 * Search "defrag" > click "Defrag and optimize your drives" > Turn off scheduled defrag.
 
 Disable System Restore
