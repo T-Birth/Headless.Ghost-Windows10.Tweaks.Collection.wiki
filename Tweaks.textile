@@ -8,9 +8,7 @@ Whats my Windows Version ? Retail / OEM / Volume ?
 
 * Retail: You get the retail license when you purchase Windows 10 copy from a retail store or an online store. The retail license usually comes in a boxed copy and is not specific to any PC and can be transferred from one PC to another. That is, you can remove Windows 10 from one PC and install and activate it on another computer.
 
-* OEM: Original Equipment Manufacturer license is used by PC manufacturers to offer Windows 10 preinstalled on their computers. In other words, you get the Windows 10 OEM license when you purchase a new PC pre-installed with Windows 10. For instance, if you buy a new Dell computer pre-installed with Windows 10, then the license type is OEM.
-
-If your PC came preinstalled with a genuine Windows 10 license, then it likely has OEM license. Unlike the retail license, OEM license cannot be transferred from one computer to another. These days, OEM product keys are embedded in the BIOS/UEFI firmware to avoid license theft.
+* OEM: Original Equipment Manufacturer license is used by PC manufacturers to offer Windows 10 preinstalled on their computers. In other words, you get the Windows 10 OEM license when you purchase a new PC pre-installed with Windows 10. For instance, if you buy a new Dell computer pre-installed with Windows 10, then the license type is OEM. If your PC came preinstalled with a genuine Windows 10 license, then it likely has OEM license. Unlike the retail license, OEM license cannot be transferred from one computer to another. These days, OEM product keys are embedded in the BIOS/UEFI firmware to avoid license theft.
 
 * Volume: Volume licensing is usually used by governments, educational institutes, and large businesses. Since they buy in bulk, they get Windows license for a much lesser price than home users who buy one or two licenses.
 
