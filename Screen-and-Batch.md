@@ -3,6 +3,7 @@ Script Package: (Copy to C:\Timer\)
 * ADB_Reboot.bat
 * BlackWallpaper.jpeg
 * ClockTimerTweak.bat
+* Clean Unused Drivers.bat
 * Enhanced Disk Cleaner.bat
 * Ping check_bat.bat
 * Ping Check_exe.exe
