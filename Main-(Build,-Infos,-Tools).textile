@@ -73,7 +73,7 @@ Before Backup
 * Check if everything on the Wiki was applied
 * Check tool List (SSD Fresh etc.)
 * Setup TimerTweak
-* Setup Ramdisk with folder Structure (Without Anydesk, Bluesrocks etc.)
+* Setup Ramdisk with folder Structure (Without Anydesk, Bluestacks etc.)
 * Setup folder structure on C:Timer/Ramdisk/, Desktop Shortcuts and :Toolz/Pixelbot, Downloads:Toolz
 * Setup Taskscheduler
 * Give all Tools admin rights
@@ -95,7 +95,7 @@ Windows & Mac Stuff:
 * "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
 * "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
-Create Bootable Windows Media on Mac (Quick and Dirty)
+Create Bootable Windows Media on Mac OSX (Quick and Dirty)
 * Download Windows 10 Iso
 * Plugin USB
 * Copy and paste inside Terminal
