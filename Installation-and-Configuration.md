@@ -1,4 +1,4 @@
-1. Install Windows 10 x64 LTSB (Example via Rufus from USB-Stick)
+1. Install Windows 10 x64 LTSB (Example via Rufus from USB-Stick) -> h**ps://www.teamos-hkrg.com/
 
 2. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA + latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
