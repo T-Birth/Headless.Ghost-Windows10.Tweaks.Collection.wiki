@@ -725,3 +725,6 @@ Remove the Game.exe from Windows Exploit Protection:
 * Search for Randomize Memory Allocations (Bottom-Up ASLR) -> Tick *Override System Settings -> Switch it from ON to OFF.
 * Search for Validate Exception Chains (SEHOP) -> Tick *Override System Settings -> Switch it from ON to OFF.
 * Search for Validate heap integrity -> Tick *Override System Settings -> Switch it from ON to OFF.
+
+Remove One Drive Completely:
+* https://forums.mydigitallife.net/threads/windows-10-tweaks-fixes.62516/page-28#post-1104671
