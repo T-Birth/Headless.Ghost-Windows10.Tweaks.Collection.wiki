@@ -32,7 +32,7 @@ My Gaming/Streaming Build 2019/2020:
 
 Windows Backup and Restore
 
--Before Backup-
+Before Backup ->
 * Check if everything on the Wiki was applied
 * Check tool List (SSD Fresh etc.)
 * Setup TimerTweak
