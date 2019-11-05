@@ -15,11 +15,18 @@ Guru3D
 "(Nice Info's)":https://forums.guru3d.com/threads/pay-for-solution-games-feels-unsmooth-stutter-and-slow.408654/
 "(Anti-Lag Thread)":https://forums.guru3d.com/threads/anti-lag-thread.427546/page-7
 "(Input lag decreasing and dpc latency decreasing)":https://forums.guru3d.com/threads/input-lag-decreasing-dpc-latency-decreasing.406260/
+"(Game Tweaks and Modifications)":https://forums.guru3d.com/forums/game-tweaks-and-modifications.29/
+"(Operating Systems)":https://forums.guru3d.com/forums/operating-systems.27/
 
 Steam
 
 "(Gaming Tweaks Performance Enhancement's and System utilization)":https://steamcommunity.com/sharedfiles/filedetails/?id=340298280
 "(Windows 10 Performance and Optimization Guide)":https://steamcommunity.com/sharedfiles/filedetails/?id=1108775770
+"(PC Tweaks - A Guide for the Community, by the Community)":https://steamcommunity.com/sharedfiles/filedetails/?id=797055633
+
+"(MajorGeeks)":https://www.majorgeeks.com/files/categories
+"(Appnee)":https://appnee.com/category/windows-software/system-related/
+"(Gamebanana)":https://gamebanana.com/apps
 
 ***
 
