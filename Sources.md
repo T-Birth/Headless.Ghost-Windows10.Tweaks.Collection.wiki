@@ -11,20 +11,27 @@ CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 Guru3D
 
 [(Windows Timer Tool as System Service)](https://forums.guru3d.com/threads/windows-timer-resolution-tool-in-form-of-system-service.376458/)
+
 [(Windows 10 LTSB/LTSC vs. regular Windows 10 in Games)](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/)
+
 [(Windows Line Based vs. Message Signaled based interrupts)](https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts-msi-tool.378044/)
+
 [(Nice Info's)](https://forums.guru3d.com/threads/pay-for-solution-games-feels-unsmooth-stutter-and-slow.408654/)
+
 [(Anti-Lag Thread)](https://forums.guru3d.com/threads/anti-lag-thread.427546/page-7)
+
 [(Input lag decreasing and dpc latency decreasing)](https://forums.guru3d.com/threads/input-lag-decreasing-dpc-latency-decreasing.406260/)
+
 [(Game Tweaks and Modifications)](https://forums.guru3d.com/forums/game-tweaks-and-modifications.29/)
+
 [(Operating Systems)](https://forums.guru3d.com/forums/operating-systems.27/)
 
 Steam
 
-"(Gaming Tweaks Performance Enhancement's and System utilization)":https://steamcommunity.com/sharedfiles/filedetails/?id=340298280
-"(Windows 10 Performance and Optimization Guide)":https://steamcommunity.com/sharedfiles/filedetails/?id=1108775770
-"(PC Tweaks - A Guide for the Community, by the Community)":https://steamcommunity.com/sharedfiles/filedetails/?id=797055633
+[(Gaming Tweaks Performance Enhancement's and System utilization)](https://steamcommunity.com/sharedfiles/filedetails/?id=340298280)
+[(Windows 10 Performance and Optimization Guide)](https://steamcommunity.com/sharedfiles/filedetails/?id=1108775770)
+[(PC Tweaks - A Guide for the Community, by the Community)](https://steamcommunity.com/sharedfiles/filedetails/?id=797055633)
 
-"(MajorGeeks)":https://www.majorgeeks.com/files/categories
-"(Appnee)":https://appnee.com/category/windows-software/system-related/
-"(Gamebanana)":https://gamebanana.com/apps
+[(MajorGeeks)](https://www.majorgeeks.com/files/categories)
+[(Appnee)](https://appnee.com/category/windows-software/system-related/)
+[(Gamebanana)](https://gamebanana.com/apps)
