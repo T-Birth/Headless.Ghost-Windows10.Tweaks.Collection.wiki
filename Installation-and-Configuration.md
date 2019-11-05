@@ -1,4 +1,4 @@
-1.a Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
+1. Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
 
 2. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA + latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
