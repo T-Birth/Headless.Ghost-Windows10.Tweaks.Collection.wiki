@@ -8,6 +8,8 @@ CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 
 [(NSABlocklist)](https://github.com/CHEF-KOCH/NSABlocklist)
 
+***
+
 Guru3D
 
 [(Windows Timer Tool as System Service)](https://forums.guru3d.com/threads/windows-timer-resolution-tool-in-form-of-system-service.376458/)
@@ -26,6 +28,8 @@ Guru3D
 
 [(Operating Systems)](https://forums.guru3d.com/forums/operating-systems.27/)
 
+***
+
 Steam
 
 [(Gaming Tweaks Performance Enhancement's and System utilization)](https://steamcommunity.com/sharedfiles/filedetails/?id=340298280)
@@ -40,4 +44,4 @@ Steam
 
 [(Gamebanana)](https://gamebanana.com/apps)
 
-[teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
+[(Teamos-hkrg Windows Builds)](https://www.teamos-hkrg.com/)
