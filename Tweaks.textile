@@ -16,7 +16,11 @@ Guru3D
 "(Nice Info's)":https://forums.guru3d.com/threads/pay-for-solution-games-feels-unsmooth-stutter-and-slow.408654/
 "(Anti-Lag Thread)":https://forums.guru3d.com/threads/anti-lag-thread.427546/page-7
 "(Input lag decreasing and dpc latency decreasing)":https://forums.guru3d.com/threads/input-lag-decreasing-dpc-latency-decreasing.406260/
+
+Steam
+
 "(Gaming Tweaks Performance Enhancement's and System utilization)":https://steamcommunity.com/sharedfiles/filedetails/?id=340298280
+"(Windows 10 Performance and Optimization Guide)":https://steamcommunity.com/sharedfiles/filedetails/?id=1108775770
 
 ***
 
