@@ -10,11 +10,16 @@
 * Case: SilverStone SST-SG13B-Q - Sugo Mini-ITX
 * HDMI-Dummy Plug : 4K Display Emulator Plug Headless Ghost Emulator Fake Display
 
+***
+
 * Bios Tweaks: Load optimized defaults. Save and reboot into Bios.
 Devices > Disable serial port entirely, Disable the network adapter you're not using, Disable Legacy USB. Disable XHCI handoff. Disable HPET. Disable CSM. Disable EHCI handoff. You may want to enable "above 4g limit".
 
+***
+
 * Software purchased: SoftPerfect RAM Disk, Shutter, SSD Tweaker Pro, Primocache Desktop, Geek Uninstaller Pro
 * Software for later purchases: Ccleaner and SSD Fresh for Win, Pathfinder for Mac
+
 ***
 
 #2 Additional
