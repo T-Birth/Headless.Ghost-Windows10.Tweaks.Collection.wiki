@@ -47,6 +47,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Note -> AMD CPU OC und BIOS Tuning Guide für Ryzen 3000 (und älter) by Verangry
 
 "(Source)":https://www.computerbase.de/forum/threads/amd-ryzen-3000-neuer-energiesparplan-soll-250-mhz-mehr-takt-bieten.1903273/page-13 
+
 "(Source)":https://drive.google.com/file/d/1lFlupjTL6N-RaZVJRFp5tzTLrMiG8BDi/view
 
 ***
