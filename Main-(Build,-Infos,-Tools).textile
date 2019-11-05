@@ -179,7 +179,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 ***
 
-##################### Old Build Additional #####################
+Old Build Additional
 
 * Grab latest Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
 (LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows) or latest Redstone Slim Build
