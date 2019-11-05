@@ -601,11 +601,6 @@ Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you
 
 ***
 
-Disable High Precision Event Timer (Experimental -> can cause Lag)
-* Disable High Precision Event Timer in Device Manager
-
-***
-
 Lock Sites in Memory
 * gpedit.msc > Editor für lokale Gruppenrichtlinien die Option Computerkonfigurationund dann WindowsEinstellungen > Sicherheitseinstellungen und dann Lokale Richtlinien >  Zuweisen von Benutzerrechten > Sperren von Seiten im Speicher > Lokale Sicherheitseinstellung – Sperren von Seiten im Speicher auf Benutzer oder Gruppe hinzufügen > Select Users, Service Accounts, or Groups (Benutzer, Dienstkonten oder Gruppen auswählen) das SQL Server-Dienstkonto aus > Starten Sie SQL Server neu, damit diese Einstellung übernommen wird.
 
