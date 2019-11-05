@@ -900,3 +900,10 @@ Remove the Game.exe from Windows Exploit Protection: "(Source)":https://forums.g
 
 Remove One Drive Completely:
 * https://forums.mydigitallife.net/threads/windows-10-tweaks-fixes.62516/page-28#post-1104671
+
+***
+
+Stuttering Fix for most Games (Gsync + 120hz+ Monitor)
+* Set Gsync to 120hz (Monitor)
+* Disable Vsync Ingame
+* Limit 60fps with RTSS Rivatuner Statistics Server (To limit FPS, open the RTSS and then in Framerate limit option, set the desired value to which you want to limit frame rate for a game)
