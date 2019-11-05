@@ -1,7 +1,11 @@
+Sources:
+
 Check out the Tweak Collection from "CHEF-KOCH" 
 "(RegTweaks)":https://github.com/CHEF-KOCH/regtweaks
 "(GamingTweaks Scroll down on this Page)":https://github.com/CHEF-KOCH/GamingTweaks
 "(Performance)":https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Performance
+
+***
 
 Whats my Windows Version ? Retail / OEM / Volume ?
 * Open CMD -> Slmgr –dli
@@ -15,11 +19,15 @@ Whats my Windows Version ? Retail / OEM / Volume ?
 Change Wallpaper to a fully Black Wallpaper
 * Check out the Package
 
+***
+
 Disable all sound effects in Widows audio settings
 * Go to the Playback Devices by right clicking on the sound icon in the system tray.
 * There, select your audio device (speakers by default), click properties, and then do the following things:
 * In the "enhancements" disable all sound effects
 * In the "advanced" tab, set audio quality to 48000 Hz (DVD Quality)
+
+***
 
 Tweak Multimedia Class Scheduler” service (MMCSS)
 
@@ -35,6 +43,8 @@ Change the following registry values:
 "Background Only to False"
 "Clock Rate to 00002710"
 "Affinity to 00000000"
+
+***
 
 Power Options
 * Control Panel\All Control Panel Items\Power Options -> change to High Performance.
@@ -63,11 +73,15 @@ Reboot or Log off to apply the fix (you have to reboot or Log off).
 Enjoy exactly 1-to-1 mouse to pointer response!
 (If you applied one of the Windows 2000 or Windows 98/95 Acceleration fixes, then 'Enhance pointer precision' must be checked ON to enable it.)
 
+***
+
 Unpark Your Core & Threads
 * Use The CPU Unparking Utility
 Run The EXE as an Administrator
 Change The Slider to 100%
 Apply & Close
+
+***
 
 Disable Network Throttling
 * Regedit ->
@@ -75,9 +89,11 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\Syste
 In SystemProfile, create a DWORD value and name it to “NetworkThrottlingIndex”
 Set it’s Hexadecimal value to ffffffff for gaming and max throughput.
 
-Use TCP Otimizer
+Use TCP Optimizer
 * Right Click TCPOptimizer & Run as Admin
 Set Your Connection Speed & choose Optimal -> Apply changes.
+
+***
 
 Disable Windows Update Delivery Optimization
 * Go to Settings in the Start menu
@@ -86,12 +102,16 @@ Under Windows Update, open Advanced Options
 Click Choose How Updates are Installed, select Choose how updates are delivered
 Disable the toggle under Updated from More than One Place
 
+***
+
 Disable Hibernate
 * To do this, simply open your CMD command
 Search for CMD in the start menu search bar
 Right click CMD and Run as Admin & Type,
 powercfg -h off
 Press Enter
+
+***
 
 Visual Effects and Performance
 * Control Panel
@@ -104,11 +124,15 @@ Show thumbnails instead of icons,
 Show window contents while dragging,
 Smooth edges of screen fonts.
 
+***
+
 Turning off Indexing on SSDs
 * Press Windows Key + E
 Click on your SSD and right click on it.
 Click properties then uncheck “Allow files on this drive to have contents indexed in addition to file properties“
 Click apply then click OK
+
+***
 
 Removing the pre-installed apps
 * Press the windows key
@@ -138,8 +162,12 @@ powershell “Get-AppxPackage *ZuneMusic* | Remove-AppxPackage”
 powershell “Get-AppxPackage *ZuneVideo* | Remove-AppxPackage”
 powershell “Get-AppxPackage *3DBuilder* | Remove-AppxPackage”
 
+***
+
 DDU Display Driver Update Trick (Nvidia)
 * Run it in safe mode and uninstall your drivers, then instead of reinstalling from the Nvidia installer package, extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder as you will have zero use for it and it WILL increase DPC latency by a small amount!
+
+***
 
 CCleaner + CCenhancer
 * Ok, the next part is straight up cleaning. Go grab CCleaner portable BUT, use it with CCenhancer.
@@ -150,10 +178,14 @@ Analyze and clean, you must close the browser to do so properly though, so make 
 
 * Now do the registry cleaning bit, do it three times in a row, don't make backups. They're pointless for that. (Really) After fixing all go to the startup thing and uncheck everything, scheduled tasks are also startup items. There can be two types in Windows 8+ AFAIK, but they both work the same. Disable all those. Don't delete the entries unless they're junk, you may want to re enable some.
 
+***
+
 Device Remover
 * Install, run and go Display mode > Show only hidden/detached devices.
 Check the entire tree, then uncheck anything to do with printers or you will be reinstalling your printer drivers.
 Now click remove all checked, yes, yes, etc. And it'll do it's thing.
+
+***
 
 *DANGER* This Tweak can reduce disk performance in half /Win10 x64. (Old Tweak)
 HPET
@@ -165,9 +197,13 @@ bcdedit /deletevalue useplatformclock * will reduce disk performance in half /Wi
 bcdedit /deletevalue tscsyncpolicy * will reduce disk performance in half /Win10 x64. (Old Tweak)
 bcdedit /deletevalue disabledynamictick * does nearly nothing on newer PC's.
 
+***
+
 ReadyBOOT
 * Go to Administrative tools > Performance monitor (NOT resource monitor).
 Then Data collector sets > Startup Event Traces > ReadyBOOT (not readyboost!!!) then Stop condition > Maximum size 128 (enable)
+
+***
 
 Registry
 * Special Tweak from cookieboyeli (Guru3D Forum) ->
@@ -200,16 +236,24 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Manag
 "EnablePrefetcher"=dword:00000003
 "SfTracingState"=dword:00000001
 
+***
+
 Intel Chipset Installation Fix
 * Download the latest Intel Chipset
 "set the executable compatibility mode to "Vista SP2" (this is important) and run the exe file with the "-Overall" line, now the installer will properly update all the intel chipset devices in your system." eg. "allOS_9.1.2.1007_PV.exe -Overall"
+
+***
 
 Windows System Assessment Tool (WinSAT)
 * Run Windows System Assessment Tool (WinSAT) after updating drivers, changing hardwares or overclocking
 Open a cmd as admin, type "winsat formal -restart clean"
 
+***
+
 Ensure your system files aren't corrupt by using System File Checker
 * Open a cmd as admin, then type "sfc /scannow". Reboot when finished.
+
+***
 
 Disable Windows Resource Exhaustion Detection and Resolution (RADAR)
 * Click Start, click in the Start Search box, type gpedit.msc, and then press ENTER.
@@ -217,8 +261,12 @@ In the navigation tree, expand Computer Configuration, expand Administrative Tem
 In the console pane, right-click Configure Scenario Execution Level, and then click Properties.
 On the Setting tab, select Disabled, and then click OK.
 
+***
+
 Turn off Remote Differential Compression
 * Start › Control panel › programs › turn windows features on or off › uncheck Remote Differential Compression › ok
+
+***
 
 Windows Features
 * You can turn off everything EXCEPT:
@@ -227,8 +275,12 @@ Microsoft .NET Framework 3.5.1 (even if you installed .Net 4, you still need it)
 Windows Fax and Scan (if you use it)
 Windows Search (Disabled in Services below, turning it off here is bad idea, it remove search window in explorer)
 
+***
+
 DisablePagingExecutive
 * Regedit -> HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management -> set DisablePagingExecutive to 1
+
+***
 
 Network
 * Disable unused network adapters and IPv6 related interfaces in Device Manager, tick "Show hidden device" in Device Manager View tab to show them all
@@ -238,6 +290,8 @@ Disable all ISATAP, 6to4 and Teredo Tunneling interfaces
 * Control Panel > Network and Sharing Center > Ethernet > Properties > Configure > Advanced > Disable ->
 Energy Efficient Ethernet, Flow Control, Green Ethernet, Interupt Moderation, Large Send Offload v2 (IPv4), Large Send Offload v2 (IPv6)
 * Click "Power Management" tab, uncheck "Allow the computer to turn off this device to save power" > OK
+
+***
 
 Fix Framerate via Microsoft Application Compatibility Toolkit (Experimental -> Disabling GDI can cause Lags)
 * Download Microsoft Application Compatibility Toolkit and install it. -> select ApplicationCompatibilityToolkitSetup.exe)
@@ -250,6 +304,8 @@ Fix Framerate via Microsoft Application Compatibility Toolkit (Experimental -> D
 * Then Right Click on your database and select install.
 * Done
 
+***
+
 Disable Remote Assistance
 
 * Open Control Panel. (Right-click the Start Menu button and then choose Control Panel)
@@ -258,15 +314,21 @@ Advanced Settings
 Remote Settings
 Untick "Allow Remote Assistance
 
+***
+
 Disable Defrag *Not needed nowadays*
 * Windows 10 is smart enough with SSD's it uses the trim command instead of defrag.
 * Search "defrag" > click "Defrag and optimize your drives" > Turn off scheduled defrag.
+
+***
 
 Disable System Restore
 
 * Control panel > click the system icon > advanced system settings > system protection tab > click the configure button to turn off system restore for all drives.
 
-GPO Tweaks
+***
+
+GPEdit Tweaks
 
 * Press Ctrl + Winkey to open "run" window > type gpedit.msc > Enter
 * Computer Configuration > Administrative Templates > Windows Components > Windows Defender > Set "Turn off Windows Defender" to "Enabled"
@@ -277,16 +339,22 @@ GPO Tweaks
 
 * Computer Configuration > Administrative Templates > Network> QoS Packet Scheduler -> Click on QoS Packet Scheduler. Find and click Limit Reservable Bandwidth. Under the ‘Explain’ tab -> Select ‘Enable’ and set reservable bandwidth to zero -> Click on ‘Apply’.
 
+***
+
 Disable Idle of Processor (Experimental)
 
 * Run CMD as admin
 powercfg -attributes SUB_PROCESSOR 5d76a2ca-e8c0-402f-a133-2158492d58ad -ATTRIB_HIDE
 High performance > Change plan settings > Change advanced power settings > Processor power management > Processor idle disable > Set to "Disable idle" > Apply/OK
 
+***
+
 Disable Hyper-V
 
 * Open PowerShell Window as Admin -> Copy, paste and Enter the following Code
 Disable-WindowsOptionalFeature -Online -FeatureName Microsoft-Hyper-V-All
+
+***
 
 Bypass ISP Throttling to increase YouTube buffering speed (experimental)
 
@@ -295,6 +363,8 @@ Enable: ->
 netsh advfirewall firewall add rule name=”YoutubeBufferTrick” dir=in action=block remoteip=173.194.55.0/24,206.111.0.0/16
 Disable: ->
 netsh advfirewall firewall delete rule name=”YoutubeBufferTrick”
+
+***
 
 Speed up your PC via using System.ini
 * MAKE SURE THAT YOUR ACCOUNT HAS FULL PERMISSION OF SYSTEM.INI. (Right Click File -> Security -> Check permissions and edit if necessary.
@@ -331,9 +401,13 @@ voice=1000000Tbps
 faxmodemfast=1000000Tbps
 update=1000000Tbps
 
+***
+
 Disable Infocenter via Registry (Experimental - Dangerous)
 
 * HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Policies\Explorer -> NoTrayItemsDisplay set to 1
+
+***
 
 Disable Notifications via GPO
 
@@ -341,10 +415,14 @@ Disable Notifications via GPO
 
 * Benutzerkonfiguration => Richtlinien => Administrative Vorlagen => Startmenü und Taskleiste => Benachrichtigungen -> Popupbenachrichtigungen deaktivieren, Popupbenachrichtigungen auf gesperrtem Bildschirm deaktivieren
 
+***
+
 Disable Memory Compression
 
 * Open powershell as admin
 Disable-MMAgent -mc
+
+***
 
 Disable Windows Search
 
@@ -354,19 +432,29 @@ sc stop "Sysmain"
 sc config "Wsearch" start= disabled
 sc stop "Wsearch"
 
+***
+
 Disable Background Apps
 * Go to settings -> privacy -> background apps and disable them.
 
+***
+
 Disable Firewall via GPO
 * Computer Config > Administrative Templates > Network > Network connections > Windows Firewall > Domain Profile  > Windows Firewall: Protect all network connections = Disabled
+
+***
 
 Boot into UEFI Bios within Windows
 * Open CMD as Admin
 shutdown.exe /r /o
 
+***
+
 Enhanced Disk Cleanup
 * Open CMD as Admin
 %SystemRoot%\System32\Cmd.exe /c Cleanmgr /sageset:65535 & Cleanmgr /sagerun:65535
+
+***
 
 Turn off Xbox DVR through the Registry Editor
 * Open Registry Editor (Run > regedit)
@@ -393,6 +481,8 @@ Click "Disable inheritance" and in the dialog that pops up, click "Convert inher
 You should see a list of users and their access. For each user that has an access of Full Control, double-click the user account to open it and uncheck Full Control, leaving only Read selected.
 Click ok on all the open dialogs and close regedit
 
+***
+
 Turn On or Off Fast Startup in Windows 10
 *  Open Run window by pressing Windows+R. Now type regedit in space field and hit Enter.
 Now navigate to the following location HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Power
@@ -401,15 +491,21 @@ Double click on it to edit the value. Set the value as stated below.
 0 = Turn off fast startup
 1 = Turn on fast startup
 
+***
+
 Remove the Windows 10 Action Center Sidebar
 * HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\ImmersiveShell
 Double-click on “UseActionCenterExperience”
 Change its value to “0"
 
+***
+
 Disable Windows Startup Delay
 * HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer
 Right-click on “Explorer,” and then select “Key” from the “New” option. Once the new key is created, rename it “Serialize"
 * If the “Serialize” key is already created under the “Explorer” key, then there is no need to go through the above process. After that right-click on “Serialize” and select “DWORD Value” from the “New” option. The DWORD Value key will be created in the panel on the right. Rename this key to “StartupDelayInMSec,” and make sure its value is set to “0.” Now you should notice a tiny boost in Windows startup time.
+
+***
 
 Change Menu Show Delay Time in Windows 10
 * Press Windows+R to open Run Window. Type regedit and hit Enter to open the Registry Editor.
@@ -417,21 +513,31 @@ Navigate to the following location HKEY_CURRENT_USER\Control Panel\Desktop
 In the right panel, double tap on the MenuShowDelay string value to modify it
 You will find that the default value is 400. You can choose any value between 0 to 4000. Here the number represents how many miliseconds of delay you want to insert. The lower the number, the lesser the delay. This means the response will be quicker and more prompt.
 
+***
+
 Force .dll unload from memory
 * HKEY_CURRENT_USER\SOFTWARE\Microsoft\Windows\CurrentVersion\explorer
 AlwaysUnloadDll (Tweak value 1)
+
+***
 
 Do not unload the OS kernel from memory
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 DisablePagingExecutive (Tweak value 1)
 
+***
+
 Increase priority of IRQ8
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\PriorityControl
 IRQ8Priority (Tweak value 1)
 
+***
+
 File System Caching Memory
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management
 IoPageLockLimit (Tweak value 1)
+
+***
 
 CPU Second Level Cache / Third Level Cache (Experimental -> can cause Lag)
 * Open "regedit"
@@ -448,30 +554,44 @@ Click "Decimal"
 Change the value to that of your processor indicated by CPU – Z: in my case, I have 3MBytes, so I have to do 3 x 1024, which means I have to put 3072 as value.
 Click "Ok".
 
+***
+
 Disable Encrypting File System
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
 NtfsDisableEncryption (Tweak value 1)
+
+***
 
 Disable NTFS File Compression
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\FileSystem
 NtfsDisableCompression (Tweak value 1)
 
+***
+
 Disable virtualization (Experimental -> can cause Lag)
-* Disables virtualization for processes. Virtualization is necessary for successful work of applications under limited user accounts. WARNING! After enabling this setting, some programs may work inproperly!
+* Disables virtualization for processes. Virtualization is necessary for successful work of applications under limited user accounts. WARNING! After enabling this setting, some programs may work not properly!
 
 * HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System
 EnableVirtualization (Tweak value 0)
+
+***
 
 Enable the Network Adapter Onboard Processor
 * HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters
 DisableTaskOffload (0 = Use NIC Processor, 1 = Disable NIC Processor)
 
+***
+
 Change the Maximum Transmission Unit (MTU) Size
 * HKEY_LOCAL_MACHINE\System\CurrentControlSet\Services\Tcpip\Parameters\Interfaces\[Adapter ID]]
 MTU 576 - Dial-up Connections 1492 - PPPoE Broadband Connections 1500 - Ethernet, DSL and Cable Broadband Connections
 
+***
+
 Disable Debugging
 * CMD as Admin -> bcdedit /debug off
+
+***
 
 Update SM bus controller, AMD SATA Controller, AMD GPIO drivers etc.
 * Download AMD Chipset Driver and extract it
@@ -479,8 +599,12 @@ Update SM bus controller, AMD SATA Controller, AMD GPIO drivers etc.
 * IDE/ATA should say "AMD SATA Controller" You should have AMD GPIO drivers.
 Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you should see "AMD xHCI"
 
-Disable High Precision Event Timer
+***
+
+Disable High Precision Event Timer (Experimental -> can cause Lag)
 * Disable High Precision Event Timer in Device Manager
+
+***
 
 Lock Sites in Memory
 * gpedit.msc > Editor für lokale Gruppenrichtlinien die Option Computerkonfigurationund dann WindowsEinstellungen > Sicherheitseinstellungen und dann Lokale Richtlinien >  Zuweisen von Benutzerrechten > Sperren von Seiten im Speicher > Lokale Sicherheitseinstellung – Sperren von Seiten im Speicher auf Benutzer oder Gruppe hinzufügen > Select Users, Service Accounts, or Groups (Benutzer, Dienstkonten oder Gruppen auswählen) das SQL Server-Dienstkonto aus > Starten Sie SQL Server neu, damit diese Einstellung übernommen wird.
@@ -513,6 +637,8 @@ In the window that appears, click Power Management and un-check the option Allow
 * Set Enable PME to DISABLED
 * Disable Packet Priority & VLAN
 * Disable Jumbo Packet
+
+***
 
 Enhance Windows Memory Management Through Registry
 
@@ -568,6 +694,8 @@ Double click this newly created value to Modify
 In the Value data field, put ‘60’ to allow 60% usage of total paged pool before trimming starts
 Click OK to save your changes
 
+***
+
 Install and Setup PrimoCache with fast L1 Cache or L1/L2 Cache
 
 * Example: 
@@ -586,6 +714,7 @@ You use only Wifi on your PC/Notebook ? Install WLAN Optimizer "(Source)":http:/
 
 * Disable Background Scan, Enable Streaming Mode
 
+***
 
 Tweak CPU Speed by Process Scheduling
 
@@ -598,14 +727,20 @@ Tweak CPU Speed by Process Scheduling
 Restart your PC and you will notice an improvement in the performance of all of your foreground processes.
 One word of caution though. If you have either Internet Information Server (IIS) or Microsoft SQL Server running on your PC, then you should not alter these settings. It could cause both these services to run at significantly slower rates.
 
+***
+
 Quick Cleanup Run Commands
 
 * Open Run command and type the following commands one-by-one and delete those files and folders permanently from your computer.Some of the files won't delete then let it be and skip those files.
 * Temp​, %Temp%​, Recent​, Prefetch, ipconfig
 
+***
+
 Install Mod Bios for more Options and disabled HPET (AMD)
 
 * "(Source)":https://www.overclock.net/forum/11-amd-motherboards/1640394-ryzen-bios-mods-how-update-bios-correctly.html
+
+***
 
 Prepare for 970 Evo Nvme Part 1 (Bios) Be aware that this stuff disables PowerSaving on AMD CPU's
 
@@ -625,6 +760,8 @@ Prepare for 970 Evo Nvme Part 2 (Windows)
 * Benchmarks Comparison of the fastest consumer SSDs and Drivers (SATA vs. M.2/PCIe)"(Source)":https://www.win-raid.com/t977f29-Benchmarks-Comparison-of-the-fastest-consumer-SSDs-SATA-vs-M-PCIe-5.html#no_permission_userprofile
 * OFA 1.5 Driver are the best Performing Nvme Driver atm (29.07.2018) but they can cause Reboot Loops (Maybe check out later if they are Stable enough, install with forced installation in Device Remover and with disabled Driver Signature "(Source)":http://reboot.pro/topic/21812-community-ofa-nvme-15-storport-miniport-for-windows-server-2003-r2-sp2/
 
+***
+
 Bluestacks/Anydesk/Overall App > Override high DPI scaling behavior + Disable Fullscreen Optimization + Give Admin rights to Bluestacks *.exe (Windows 10)
 
 * Head to your destination *.exe and Right click on it, select Properties
@@ -636,16 +773,22 @@ Bluestacks/Anydesk/Overall App > Override high DPI scaling behavior + Disable Fu
 
 * Make the above changes to Anydesk.exe, Bluestacks.exe, HD-RunApp, HD-Player, HD-Agent, BstSVC.exe
 
+***
+
 Enable Ultimate Performance in any Windows 10 edition
 
 * Open an elevated command prompt.
 * Type or copy-paste the following command: powercfg -duplicatescheme e9a42b02-d5df-448d-aa00-03f14749eb61
 * Now, open the Power Options applet and choose the new plan, Ultimate Performance.
 
+***
+
 SSD Tweak
 
 * Open cmd as admin
 * fsutil behavior set disablelastaccess 1
+
+***
 
 In-Game 'smoothies' as Registry Key by CHEF-KOCH
 
@@ -698,6 +841,7 @@ Windows Registry Editor Version 5.00
 ; "TrustLevel"=dword:00000000
 :::::::::::::::::::::::To Here:::::::::::::::::::::::
 
+***
 
 EmptyStandbyList Creators Update Stuttering Fix
 
@@ -712,9 +856,13 @@ General Tab (give it a name).
 * Actions tab > Start A program > Point to the EmptyStandbyList.exe file.
 * Done! Standby memory is automatically cleared every 5mins.
 
+***
+
 Disable “This App is Preventing Shutdown or Restart” Screen
 * Regedit > HKEY_CURRENT_USER\Control Panel\Desktop
 * AutoEndTasks value to 1
+
+***
 
 Remove the Game.exe from Windows Exploit Protection:
 * Search via Windows Search for "Exploit Protection".
@@ -725,6 +873,8 @@ Remove the Game.exe from Windows Exploit Protection:
 * Search for Randomize Memory Allocations (Bottom-Up ASLR) -> Tick *Override System Settings -> Switch it from ON to OFF.
 * Search for Validate Exception Chains (SEHOP) -> Tick *Override System Settings -> Switch it from ON to OFF.
 * Search for Validate heap integrity -> Tick *Override System Settings -> Switch it from ON to OFF.
+
+***
 
 Remove One Drive Completely:
 * https://forums.mydigitallife.net/threads/windows-10-tweaks-fixes.62516/page-28#post-1104671
