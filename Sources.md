@@ -35,3 +35,4 @@ Steam
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
 [(Gamebanana)](https://gamebanana.com/apps)
+[teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
