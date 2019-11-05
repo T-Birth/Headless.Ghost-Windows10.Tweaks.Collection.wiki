@@ -46,27 +46,27 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Note -> Amd Chipset Driver was saved under Amd Software with Geek Uninstaller Pro
 * Note -> AMD CPU OC und BIOS Tuning Guide für Ryzen 3000 (und älter) by Verangry
 
-"(Source)":https://www.computerbase.de/forum/threads/amd-ryzen-3000-neuer-energiesparplan-soll-250-mhz-mehr-takt-bieten.1903273/page-13 
+[(Source)](https://www.computerbase.de/forum/threads/amd-ryzen-3000-neuer-energiesparplan-soll-250-mhz-mehr-takt-bieten.1903273/page-13)
 
-"(Source)":https://drive.google.com/file/d/1lFlupjTL6N-RaZVJRFp5tzTLrMiG8BDi/view
+[(Source)](https://drive.google.com/file/d/1lFlupjTL6N-RaZVJRFp5tzTLrMiG8BDi/view)
 
 ***
 
 #4 Additional
 
-* Grab latest Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
+* Grab latest Windows 10 x64 iso from here -> [(Source)](https://www.teamos-hkrg.com/index.php)
 (LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows) or latest Redstone Slim Build
-* Grab Microsoft Toolkit from here -> "Reddit":https://www.reddit.com/r/MSToolkit/
+* Grab Microsoft Toolkit from here -> [(Source)](https://www.reddit.com/r/MSToolkit/)
 (To re-activate Windows)
 * Setup a Ramdisk -> Bootable Ramdisk Setting (SoftPerfect and move your most used Games/Apps, for me Anydesk and Bluestacks to the Ramdisk via HardLinkShellExtension)
 * Important Folders C:\ProgramData and C:\Users\Boxxed\AppData
 * Ramdisk Folder: AppData\Local, AppData\Roaming, Pixelbot, Program Files, Program Files (x86), ProgramData
 * Enable Rapid Mode and Over Provisioning in Samsung Magican (Rapidmode can't be enabled on Nvme)
 * Let TrueIP save the Log in Dropbox folder
-* Enhance Bluestacks with BlueStacks Tweaker "(Source)":https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681
+* Enhance Bluestacks with BlueStacks Tweaker [(Source)](https://forum.xda-developers.com/general/general/bluestacks-tweaker-2-tool-modifing-t3622681)
 * Disable everything around Windows Update/Windows Defender/Windows Firewall
 (with O&O Shut Up, Win10Privacy WSUS Offline Update)
-* Uninstall Windows Defender: "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
+* Uninstall Windows Defender: [(Source)](https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/)
 * Don't add Bluestacks to Radeon Control Center, it causes flickering and stuttering
 * Install Apps via Geek Uninstaller Pro Track and Trace function
 * Set Shutter on "Or"
