@@ -93,6 +93,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
 * Bluestacks "(Source)":https://www.bluestacks.com/de/index.html
 * Bluestacks Uninstaller "(Source)":https://support.bluestacks.com/hc/en-us/articles/206949116-How-can-I-uninstall-BlueStacks-completely
+* Brave Browser "(Source)":https://brave.com/de/
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
 * Open-Shell "(Source)":https://github.com/Open-Shell/Open-Shell-Menu
