@@ -119,6 +119,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * Putty "(Source)":https://www.putty.org
 * Ryzen DRAM Calculator "(Source)":http://www.overclock.net/forum/13-amd-general/1640919-ryzen-dram-calculator-1-1-0-beta-2-overclocking-dram-am4.html
 * Rufus "(Source)":https://rufus.akeo.ie
+* RTSS Rivatuner Statistics Server "(Source)":https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
 * Samsung Magican "(Source)":http://www.samsung.com/semiconductor/minisite/ssd/product/consumer/magician/
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
 * Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
