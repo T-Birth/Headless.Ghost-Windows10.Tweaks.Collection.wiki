@@ -204,7 +204,7 @@ Now click remove all checked, yes, yes, etc. And it'll do it's thing.
 
 ***
 
-*DANGER* This Tweak can reduce disk performance in half /Win10 x64. (Old Tweak)
+*DANGER* This Tweak can reduce disk performance in half /Win10 x64. (Old Tweak) "(Source)":https://forums.guru3d.com/threads/timer-hpet.427704/
 HPET
 * First Disable HPET in Bios
 Second, Go into device manager (the regular one) go to system devices, and disable HIGH PRECISION EVENT TIMER.
@@ -748,6 +748,9 @@ Quick Cleanup Run Commands
 
 ***
 
+*DANGER* This Tweak can reduce disk performance in half /Win10 x64. (Old Tweak)
+"(Source)":https://forums.guru3d.com/threads/timer-hpet.427704/
+
 Install Mod Bios for more Options and disabled HPET (AMD)
 
 * "(Source)":https://www.overclock.net/forum/11-amd-motherboards/1640394-ryzen-bios-mods-how-update-bios-correctly.html
@@ -876,7 +879,8 @@ Disable “This App is Preventing Shutdown or Restart” Screen
 
 ***
 
-Remove the Game.exe from Windows Exploit Protection:
+Remove the Game.exe from Windows Exploit Protection: "(Source)":https://forums.guru3d.com/threads/possible-solution-for-dx12-stutter-in-individual-games-eg-metro-exodus-bf5.425353/
+
 * Search via Windows Search for "Exploit Protection".
 * Choose Game Path and add the Game.exe
 * Click Edit -> 
