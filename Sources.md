@@ -29,10 +29,15 @@ Guru3D
 Steam
 
 [(Gaming Tweaks Performance Enhancement's and System utilization)](https://steamcommunity.com/sharedfiles/filedetails/?id=340298280)
+
 [(Windows 10 Performance and Optimization Guide)](https://steamcommunity.com/sharedfiles/filedetails/?id=1108775770)
+
 [(PC Tweaks - A Guide for the Community, by the Community)](https://steamcommunity.com/sharedfiles/filedetails/?id=797055633)
 
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
+
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
+
 [(Gamebanana)](https://gamebanana.com/apps)
+
 [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
