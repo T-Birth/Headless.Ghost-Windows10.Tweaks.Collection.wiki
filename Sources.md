@@ -38,6 +38,10 @@ Steam
 
 [(PC Tweaks - A Guide for the Community, by the Community)](https://steamcommunity.com/sharedfiles/filedetails/?id=797055633)
 
+***
+
+Other
+
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
 
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
