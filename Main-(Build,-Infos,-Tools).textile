@@ -3,7 +3,32 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 ***
 
-#1 My Build:
+#NEW My Gaming/Streaming Build 2019/2020:
+
+* OS: Windows 10 x64 2019 Redstone or latest LTSB/LTSC from Team-OS
+* CPU: AMD Ryzen 9 3950X, 16x 3.50GHz
+* GPU: Gigabyte GeForce RTX 2080 SUPER Gaming OC 8G [Rev 2.0], 8GB GDDR6, HDMI, 3x DP, USB-C (GV-N208SGAMING OC-8GC)
+* Cooler #1: Corsair Hydro Series H100i Pro RGB
+* Cooler #2: Thermal Grizzly Conductonaut (Liquid Metall)
+* Mainboard: ASUS ROG Crosshair VIII Hero [WI-FI]
+* Ram: 32 GB G.Skill Trident Z RGB DIMM Kit, DDR4-3600, CL16-16-16-36 (F4-3600C16Q-32GTZR)
+* SSD: Samsung SSD 970 EVO 1TB, M.2
+* Power Supply: be quiet! Straight Power 11 750W ATX 2.4
+* Case: Fractal Design Meshify S2 Black TG Light Tint, helles Glasfenster (FD-CA-MESH-S2-BKO-TG)
+* Headset: beyerdynamic MMX 300 (2. Generation)
+* Soundcard: Creative Sound BlasterX G6
+* Screen: 2x ASUS ROG Swift PG278QR, 27" (90LM00U3-B01370)
+* ScreenCapture #1: AVerMedia GC553 Live Gamer Ultra (61GC5530A0A2)
+* ScreenCapture #2: Elgato Cam Link 4K HDMI-USB 3.0 Schnittstelle (10GAM9901)
+* ScreenCapture #3: Elgato Green Screen
+* Controller: Elgato Stream Deck
+* Keyboard: Razer Huntsman Elite, Razer Opto-Mechanical PURPLE
+* Mice: Razer Naga Trinity
+* Microphone: RØDE NT1-A
+* Mixer: Behringer Xenyx Q802USB
+* Desk: Flexispot E1B-EU+PR1206-Black
+
+#OLD1 My old Build:
 
 * OS: Windows 10 x64 2016/2017 Redstone or latest LTSB from Team-OS
 * CPU: AMD Ryzen 5 2400G 4x 3.60GHz So.AM4 BOX
@@ -22,16 +47,16 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 * Software for later purchases: Ccleaner and SSD Fresh for Win, Pathfinder for Mac
 ***
 
-#2 Addtional:
+#OLD2 Addtional:
 
-* SFX to ATX Case Adapter: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
+* SFX to ATX Case Adapter for my old Build: SilverStone SST-PP08 - Netzteiladapterblende SFX auf ATX
 * Case Cooler: Noctua NF-A12x25 PWM leiser 120mm Premium-Lüfter
 * APC Surge Protector
 * Cable Clips
 
 ***
 
-#3 Info for me about encountered Error's or other Stuff:
+#OLD3 Info for me about encountered Error's or other Stuff:
 
 * Ram -> 3600 Tweaked via Ryzen DRAM Calculator (Not Stable atm, try later with higher Agesa/Bios Update)
 * Ram -> 100% Working with The Stilt Preset 3200 Fast
@@ -49,7 +74,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 ***
 
-#4 Recommendations:
+#OLD4 Recommendations:
 
 * Grab latest Windows 10 x64 iso from here -> "Team OS Windows":https://www.teamos-hkrg.com/index.php
 (LTSB Version recommended / Updated once or twice per Year -> No Bloatware, just pure Windows) or latest Redstone Slim Build
@@ -70,7 +95,7 @@ Devices > Disable serial port entirely, Disable the network adapter you're not u
 
 ***
 
-#5 Windows Backup and Restore:
+####### Windows Backup and Restore #######
 
 Before Backup
 * Check if everything on the Wiki was applied
@@ -88,17 +113,17 @@ Before Backup
 * Check Second Option from Nvme Drive in Device Manager
 * Backup
 
-After Restore 
+####### After Restore #######
 * Download new Chipset and Adrenalin Driver
 * Boot into Safe Mode and Remove AMD Display and Chipset Driver with DDU/AMDCleanup Utility and install the new Driver
 * Enable Primocache and Softperfect
 * Install Anydesk and Bluestacks with Tweaker
 
-Windows & Mac Stuff:
+####### Windows & Mac Stuff #######
 * "Windows 10 Lite":https://sourceforge.net/projects/windows-10-lite/ 
 * "Windows 10 ISO Download Tool":https://www.heidoc.net/joomla/technology-science/microsoft/67-microsoft-windows-and-office-iso-download-tool
 
-Create Bootable Windows Media on Mac OSX (Quick and Dirty)
+####### Create Bootable Windows Media on Mac OSX (Quick and Dirty) #######
 * Download Windows 10 Iso
 * Plugin USB
 * Copy and paste inside Terminal
@@ -110,12 +135,12 @@ Create Bootable Windows Media on Mac OSX (Quick and Dirty)
 * cp -rpv /Volumes/CCCOMA_X64FRE_EN-US_DV9/* /Volumes/WINDOWS10/
 
 
-* Future Projects:
+####### Future Projects #######
 Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-ram-10-mal-schneller-ssds-65158.html
 
 ***
 
-#6 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT !
+####### Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! #######
 
 * 7-Zip "(Source)":http://www.7-zip.de
 * Acronis Ultimate Boot DVD (Google for Iso)
