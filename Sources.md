@@ -1,9 +1,9 @@
 CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 [(RegTweaks)](https://github.com/CHEF-KOCH/regtweaks)
-"(GamingTweaks - Scroll down)":https://github.com/CHEF-KOCH/GamingTweaks
-"(Performance)":https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Performance
-"(NSABlocklist)":https://github.com/CHEF-KOCH/NSABlocklist
-[(Source)]
+[(GamingTweaks - Scroll down)](https://github.com/CHEF-KOCH/GamingTweaks)
+[(Performance)](https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Performance)
+[(NSABlocklist)](https://github.com/CHEF-KOCH/NSABlocklist)
+
 Guru3D
 
 "(Windows Timer Tool as System Service)":https://forums.guru3d.com/threads/windows-timer-resolution-tool-in-form-of-system-service.376458/
