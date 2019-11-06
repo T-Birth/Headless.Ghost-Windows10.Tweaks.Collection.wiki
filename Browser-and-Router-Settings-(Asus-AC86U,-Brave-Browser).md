@@ -56,16 +56,16 @@ I can recommend installing [FreshJR Adaptive QOS](https://www.snbforums.com/thre
 * Please use my Router Screenshots above to check out the Settings or please use the recommendation from FreshJR
 and try his QOS traffic priority list.
 
-VoIP
+* 1. VoIP
 
-Gaming
+* 2. Gaming
 
-Others
+* 3. Others
 
-Web Surfing
+* 4. Web Surfing
 
-Video and Audio Streaming
+* 5. Video and Audio Streaming
 
-File Transfers
+* 6. File Transfers
 
-Keep in mind that "Unidentified traffic" will flow into "Others" with this script.
+* Keep in mind that "Unidentified traffic" will flow into "Others" with this script.
