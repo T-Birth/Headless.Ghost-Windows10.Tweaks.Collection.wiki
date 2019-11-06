@@ -29,7 +29,7 @@ Notes
 
 * Router Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!L1MW3A7A!qyQqtI-S3wsGmBjypjK4FA)
 
-* Note: Set the Wifi Settings
+* Note: Set the "Unsplitted" Wifi Settings first and save the Changes. After the Wifi is working just activate the Smart Connect feature.
 
 ***
 
