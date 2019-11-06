@@ -25,6 +25,7 @@ Notes
 ***
 
 * Router: Asus RT-AC86U
+
 * Firmware: Asuswrt-Merlin 384.13 (31-July-2019) Custom Firmware [Source](https://www.asuswrt-merlin.net/)
 
 * Router Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!L1MW3A7A!qyQqtI-S3wsGmBjypjK4FA)
