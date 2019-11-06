@@ -29,12 +29,12 @@ Notes
 
 * Router Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!L1MW3A7A!qyQqtI-S3wsGmBjypjK4FA)
 
-Notes:
+Upgrade some Stuff via JFFS Scripts and Configs:
 
 * Grab an USB Stick (at least USB 3.0) and Format it with Ext4 in Windows via AOMEI Partition Assistant [Source](https://www.aomeitech.com/aomei-partition-assistant.html)
 * Connect it to the USB 3.0 Interface of the Router and Reboot the Router
 * Login to the Router -> Administration -> System and tick Format JFFS partition at next boot -> YES (dont forget to confirm at the bottom)
 * Reboot the Router
 * Connect to the Router via SSH -> ssh LOGINNAME@IPOFTHEROUTER (Loginusing the Router Credentials)
-* Install ATM [Source](https://www.snbforums.com/threads/amtm-the-snbforum-asuswrt-merlin-terminal-menu.42415/)
+* Install AMTM [SNBForum Asuswrt-Merlin Terminal Menu](https://www.snbforums.com/threads/amtm-the-snbforum-asuswrt-merlin-terminal-menu.42415/)
 
