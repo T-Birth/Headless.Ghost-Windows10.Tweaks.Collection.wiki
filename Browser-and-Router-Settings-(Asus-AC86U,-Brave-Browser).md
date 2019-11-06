@@ -2,6 +2,7 @@ After testing several Browsers (Safari on OSX, Chrome, Firefox, Edge, Opera etc.
 ATM im stuck on Brave Browser on my Mobile Phone/Desktop PC/Macbook.
 
 Sources:
+
 [Bufferbloat Check](https://www.dslreports.com/speedtest)
 
 [Gaming with Full Cone vs Symmetric NAT Routers](http://badmodems.com/Forum/viewtopic.php?f=6&t=21)
