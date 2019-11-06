@@ -1,6 +1,11 @@
 After testing several Browsers (Safari on OSX, Chrome, Firefox, Edge, Opera etc.) over the last Years.
 ATM im stuck on Brave Browser on my Mobile Phone/Desktop PC/Macbook.
 
+Sources:
+[Bufferbloat Check](https://www.dslreports.com/speedtest)
+[Gaming with Full Cone vs Symmetric NAT Routers](http://badmodems.com/Forum/viewtopic.php?f=6&t=21)
+
+
 Notes
 
 * Brave Browser gives Rewards for Surfing the Net as BAT Token
@@ -14,8 +19,3 @@ Notes
 * Download Brave Browser [Source](https://brave.com/de/)
 * Download Plugins -> ClearURLs, Cookie AutoDelete, Dashlane, h264ify, I don't care about cookies, Infinity Tab, MyJDownloader Browser Erweiterung, Social Fixer for Facebook, Speed-Up Browsing
 
-
-
-
-
-, 
