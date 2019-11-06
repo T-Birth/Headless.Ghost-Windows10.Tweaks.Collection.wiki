@@ -52,3 +52,17 @@ Decide now what u want:
 ***
 
 Installing FreshJR Adaptive QOS (Important)
+
+I can recommend using ([FreshJR Adaptive QOS](https://www.snbforums.com/threads/release-freshjr-adaptive-qos-improvements-custom-rules-and-inner-workings.36836/)
+
+* Please use my Router Screenshots above to check out the Settings and please use the recommendation from FreshJR
+and try his QOS traffic priority list.
+
+VoIP
+Gaming
+Others
+Web Surfing
+Video and Audio Streaming
+File Transfers
+
+Keep in mind that "Unidentified traffic" will flow into "Others" with this script.
