@@ -29,12 +29,21 @@ Notes
 
 * Router Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!L1MW3A7A!qyQqtI-S3wsGmBjypjK4FA)
 
+***
+
 Upgrade some Stuff via JFFS Scripts and Configs:
 
 * Grab an USB Stick (at least USB 3.0) and Format it with Ext4 in Windows via AOMEI Partition Assistant [Source](https://www.aomeitech.com/aomei-partition-assistant.html)
 * Connect it to the USB 3.0 Interface of the Router and Reboot the Router
 * Login to the Router -> Administration -> System and tick Format JFFS partition at next boot -> YES (dont forget to confirm at the bottom)
 * Reboot the Router
-* Connect to the Router via SSH -> ssh LOGINNAME@IPOFTHEROUTER (Loginusing the Router Credentials)
+* Connect to the Router via SSH or Terminal/Putty -> ssh LOGINNAME@IPOFTHEROUTER (Login using the Router Credentials = mostly Admin and the Router IP)
 * Install AMTM [SNBForum Asuswrt-Merlin Terminal Menu](https://www.snbforums.com/threads/amtm-the-snbforum-asuswrt-merlin-terminal-menu.42415/)
+* After Installation: type "amtm" and if not everything shows up type "i"
+
+Decide now what u want:
+
+* At the moment im just using: Entware packages, Disk check script, Swap file (256MB)
+* I can recommend using Diversion [Diversion](https://www.snbforums.com/threads/diversion-the-router-ad-blocker.48538/) and Skynet [Skynet](https://www.snbforums.com/threads/release-skynet-router-firewall-security-enhancements.16798/) too but
+
 
