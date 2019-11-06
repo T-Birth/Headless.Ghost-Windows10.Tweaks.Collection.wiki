@@ -29,6 +29,8 @@ Notes
 
 * Router Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!L1MW3A7A!qyQqtI-S3wsGmBjypjK4FA)
 
+* Note: Set the Wifi Settings
+
 ***
 
 Upgrade some Stuff via JFFS Scripts and Configs:
