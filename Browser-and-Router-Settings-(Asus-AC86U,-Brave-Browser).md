@@ -20,4 +20,5 @@ Notes
 
 * Download Brave Browser [Source](https://brave.com/de/)
 * Download Plugins -> ClearURLs, Cookie AutoDelete, Dashlane, h264ify, I don't care about cookies, Infinity Tab, MyJDownloader Browser Erweiterung, Social Fixer for Facebook, Speed-Up Browsing
+* Brave Browser Configuration Screenshot's -> [Mega.nz](https://mega.nz/#F!r483mKTC)
 
