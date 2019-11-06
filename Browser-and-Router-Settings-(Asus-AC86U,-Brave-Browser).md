@@ -45,8 +45,8 @@ Decide now what u want:
 
 * At the moment im just using: Entware packages, Disk check script, Swap file (256MB), [FreshJR Adaptive QOS](https://www.snbforums.com/threads/release-freshjr-adaptive-qos-improvements-custom-rules-and-inner-workings.36836/)
 
-* I can recommend using [Diversion](https://www.snbforums.com/threads/diversion-the-router-ad-blocker.48538/) and [Skynet](https://www.snbforums.com/threads/release-skynet-router-firewall-security-enhancements.16798/) 
+* I can also recommend using [Diversion](https://www.snbforums.com/threads/diversion-the-router-ad-blocker.48538/) and [Skynet](https://www.snbforums.com/threads/release-skynet-router-firewall-security-enhancements.16798/) too 
 
-* This tools work like a charm in blocking Ads and other Stuff too, if u have 1-5 Clients in the Network, everything is fine but i dont recommend it with more Clients.
+* This tools work like a charm in blocking Ads and other Stuff too, if u have 1-5 Clients in the Network, everything is fine but i dont recommend it with more Clients. In the moment, im not using this two tools.
 
 
