@@ -46,7 +46,7 @@ Upgrade some Stuff via JFFS Scripts and Configs:
 
 * Connect to the Router via SSH or Terminal/Putty -> ssh LOGINNAME@IPOFTHEROUTER (Login using the Router Credentials = mostly Admin and the Router IP)
 
-* Install AMTM [SNBForum Asuswrt-Merlin Terminal Menu](https://www.snbforums.com/threads/amtm-the-snbforum-asuswrt-merlin-terminal-menu.42415/) or check out [amtm step-by-step install guide - L&LD](https://www.snbforums.com/threads/amtm-step-by-step-install-guide-l-ld.56237/)
+* Install amtm [SNBForum Asuswrt-Merlin Terminal Menu](https://www.snbforums.com/threads/amtm-the-snbforum-asuswrt-merlin-terminal-menu.42415/) or check out [amtm step-by-step install guide - L&LD](https://www.snbforums.com/threads/amtm-step-by-step-install-guide-l-ld.56237/)
 
 * After Installation: type "amtm" and if not everything shows up type "i"
 
