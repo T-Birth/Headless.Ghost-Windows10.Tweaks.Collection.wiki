@@ -43,7 +43,10 @@ Upgrade some Stuff via JFFS Scripts and Configs:
 
 Decide now what u want:
 
-* At the moment im just using: Entware packages, Disk check script, Swap file (256MB)
-* I can recommend using [Diversion](https://www.snbforums.com/threads/diversion-the-router-ad-blocker.48538/) and [Skynet](https://www.snbforums.com/threads/release-skynet-router-firewall-security-enhancements.16798/) this tools work like a charm in blocking Ads and other Stuff too but the performance is really bad. If u have 1-5 Clients in the Network, everything is fine but i dont recommend it with more Clients.
+* At the moment im just using: Entware packages, Disk check script, Swap file (256MB), [FreshJR Adaptive QOS](https://www.snbforums.com/threads/release-freshjr-adaptive-qos-improvements-custom-rules-and-inner-workings.36836/)
+
+* I can recommend using [Diversion](https://www.snbforums.com/threads/diversion-the-router-ad-blocker.48538/) and [Skynet](https://www.snbforums.com/threads/release-skynet-router-firewall-security-enhancements.16798/) 
+
+* This tools work like a charm in blocking Ads and other Stuff too but the performance is really bad. If u have 1-5 Clients in the Network, everything is fine but i dont recommend it with more Clients.
 
 
