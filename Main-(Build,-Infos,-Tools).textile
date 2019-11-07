@@ -88,7 +88,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * AnyDesk "(Source)":https://anydesk.de/remote-desktop
 * AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * Autoruns (Sysinternals) "(Source)":https://docs.microsoft.com/en-us/sysinternals/downloads/autoruns
-* Aida 64
+* Aida 64 "(Source)":https://www.aida64.com/downloads
 * Custom Resolution Utility (CRU) "(Source)":https://www.monitortests.com/forum/Thread-Custom-Resolution-Utility-CRU
 * BlackViperScript "(Source)":https://github.com/madbomb122/BlackViperScript
 * Bluestacks "(Source)":https://www.bluestacks.com/de/index.html
