@@ -44,6 +44,8 @@ Other
 
 [([FAQ] Der ideale Mini-ITX-Gaming-PC)](https://www.computerbase.de/forum/threads/der-ideale-mini-itx-gaming-pc.1408442/)
 
+[(GPU-Rangliste)](https://www.computerbase.de/thema/grafikkarte/rangliste/#diagramm-performancerating-3840-2160)
+
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
 
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
