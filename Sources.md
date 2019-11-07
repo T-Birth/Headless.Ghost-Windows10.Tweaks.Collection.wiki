@@ -49,3 +49,11 @@ Other
 [(Gamebanana)](https://gamebanana.com/apps)
 
 [(Teamos-hkrg Windows Builds)](https://www.teamos-hkrg.com/)
+
+***
+
+RAM
+
+[(DDR4 OC Guide.md)](https://github.com/integralfx/MemTestHelper/blob/master/DDR4%20OC%20Guide.md)
+
+[(Die ultimative HARDWARELUXX Samsung 8Gb B-Die Liste - alle Hersteller)](https://www.hardwareluxx.de/community/f13/die-ultimative-hardwareluxx-samsung-8gb-b-die-liste-alle-hersteller-07-11-19-a-1161530.html)
