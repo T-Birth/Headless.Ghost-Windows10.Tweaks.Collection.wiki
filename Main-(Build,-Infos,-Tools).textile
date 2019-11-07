@@ -106,6 +106,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * Firefox "(Source)":https://www.mozilla.org/de/firefox/new/?utm_medium=referral&utm_source=firefox-com
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
+* Karhu RAM Test "(Source)"https://www.karhusoftware.com/ramtest/
 * LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
