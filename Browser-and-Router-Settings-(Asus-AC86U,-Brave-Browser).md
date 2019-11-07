@@ -7,6 +7,8 @@ Sources:
 
 [Gaming with Full Cone vs Symmetric NAT Routers](http://badmodems.com/Forum/viewtopic.php?f=6&t=21)
 
+[Cloudflare ESNI Checker](https://www.cloudflare.com/ssl/encrypted-sni/)
+
 
 Notes
 
