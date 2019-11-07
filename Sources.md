@@ -46,6 +46,8 @@ Other
 
 [(GPU-Rangliste)](https://www.computerbase.de/thema/grafikkarte/rangliste/#diagramm-performancerating-3840-2160)
 
+[(CPU-Rangliste)](https://www.computerbase.de/thema/prozessor/rangliste/)
+
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
 
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
