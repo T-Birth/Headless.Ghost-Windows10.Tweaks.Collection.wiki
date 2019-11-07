@@ -42,6 +42,8 @@ Steam
 
 Other
 
+[([FAQ] Der ideale Mini-ITX-Gaming-PC)](https://www.computerbase.de/forum/threads/der-ideale-mini-itx-gaming-pc.1408442/)
+
 [(MajorGeeks)](https://www.majorgeeks.com/files/categories)
 
 [(Appnee)](https://appnee.com/category/windows-software/system-related/)
@@ -57,3 +59,8 @@ RAM
 [(DDR4 OC Guide.md)](https://github.com/integralfx/MemTestHelper/blob/master/DDR4%20OC%20Guide.md)
 
 [(Die ultimative HARDWARELUXX Samsung 8Gb B-Die Liste - alle Hersteller)](https://www.hardwareluxx.de/community/f13/die-ultimative-hardwareluxx-samsung-8gb-b-die-liste-alle-hersteller-07-11-19-a-1161530.html)
+
+[(Micron 8Gbit E-Die DDR4)](https://www.hardwareluxx.de/community/f13/micron-8gbit-e-die-ddr4-1233479.html)
+
+[(AMD Ryzen Memory Tweaking & Overclocking Guide)](https://www.overclock.net/forum/13-amd-general/1640919-new-dram-calculator-ryzena-1-6-2-overclocking-dram-am4-membench-0-8-dram-bench.html)
+
