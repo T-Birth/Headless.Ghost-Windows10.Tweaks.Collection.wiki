@@ -68,3 +68,5 @@ RAM
 
 [(AMD Ryzen Memory Tweaking & Overclocking Guide)](https://www.overclock.net/forum/13-amd-general/1640919-new-dram-calculator-ryzena-1-6-2-overclocking-dram-am4-membench-0-8-dram-bench.html)
 
+[(AMD Ryzen - Systemoptimierung durch RAM-OC und weitere Maßnahmen)](https://www.computerbase.de/forum/threads/amd-ryzen-systemoptimierung-durch-ram-oc-und-weitere-massnahmen.1836527/)
+
