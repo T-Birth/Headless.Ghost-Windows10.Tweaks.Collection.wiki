@@ -70,3 +70,5 @@ RAM
 
 [(AMD Ryzen - Systemoptimierung durch RAM-OC und weitere Maßnahmen)](https://www.computerbase.de/forum/threads/amd-ryzen-systemoptimierung-durch-ram-oc-und-weitere-massnahmen.1836527/)
 
+[(Hohe Arbeitsspeicher-/ RAM-Auslastung in Windows 10/ 8.x/ 7)](https://www.computerbase.de/forum/threads/hohe-arbeitsspeicher-ram-auslastung-in-windows-10-8-x-7.1374821/)
+
