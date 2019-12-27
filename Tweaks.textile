@@ -623,6 +623,11 @@ PowerShell Disable-NetAdapterRsc -Name "*"
 PowerShell Disable-NetAdapterIPsecOffload -Name "*"
 PowerShell Disable-NetAdapterPowerManagement -Name "*"
 PowerShell Disable-NetAdapterQos -Name "*"
+netsh interface teredo set state disable
+netsh interface 6to4 set state disable disable
+netsh interface isatap set state disable
+REG ADD "HKLM\SYSTEM\CurrentControlSet\services\TCPIP6\Parameters" /v "EnableICSIPv6" /t REG_DWORD /d 0 /f
+REG ADD "HKLM\SYSTEM\CurrentControlSet\services\TCPIP6\Parameters" /v "DisabledComponents" /t REG_DWORD /d 255 /f
 
 Optimized for quick response and low latency (Gaming):
 
