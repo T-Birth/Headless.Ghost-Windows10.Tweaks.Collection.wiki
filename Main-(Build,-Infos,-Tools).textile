@@ -84,6 +84,11 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 
 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 
+Essential:
+* Bios + Lan Driver "(Source)":https://www.asus.com/Motherboards/ROG-Crosshair-VIII-Hero/HelpDesk_Download/
+* AMD Chipset "(Source)":https://www.computerbase.de/downloads/treiber/mainboards/amd-chipsatztreiber/
+* NVIDIA GPU Driver "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
+
 * 1usmus Custom Power Plan for Ryzen 3000 Zen 2 Processors "(Source)":https://www.techpowerup.com/review/1usmus-custom-power-plan-for-ryzen-3000-zen-2-processors/2.html
 * 7-Zip "(Source)":https://www.computerbase.de/downloads/systemtools/packprogramme/7-zip/
 * Acronis Ultimate Boot DVD (Google for Iso)
@@ -118,6 +123,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
 * MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
+* MSIInturruptEnabler "(Source)":https://github.com/TechtonicSoftware/MSIInturruptEnabler
 * MPV Player "(Source)":https://mpv.io
 * NVIDIA Clean Driver by Chef-Koch "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
 Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Store
