@@ -60,7 +60,7 @@ ALTERNATIVE ->
 
 11. Install AIO Runtimes (Sereby), VisualCppRedist AIO, 7-Zip, CCleaner+CCenhancer, Device Remover, Brave Browser (or Browser of your choice)
 
-12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2, 1usmus Custom Power Plan for Ryzen 3000 Zen 2 Processors, LatencyMon
+12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
 
 13. Install and Setup a Ramdisk + HardlinkShellExtension
 
@@ -106,6 +106,8 @@ MSI Util v2:
 Ultra Performance Power Profile
 * This is a custom made Power Plan created by robintson [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
 
+ALTERNATIVE FOR RYZEN
+
 1usmus Custom Power Plan for Ryzen 3000 Zen 2 Processors (Advised for Ryzen X3900 and X3950)
 * This is a custom made Power Plan created by 1usmus [(Source)](https://www.techpowerup.com/review/1usmus-custom-power-plan-for-ryzen-3000-zen-2-processors/2.html)
 
@@ -120,8 +122,6 @@ True IP:
 
 Shutter:
 * Let it schedule your Tasks (ex. Force Close Bluestacks and reboot PC - paired with in System integrated Task Scheduler to fire up Scripts after reboot /insanely Powerful)
-
-LatencyMon:
 
 Phoronix Test Suite: It's an "real program benchmark" because it does not only benchmark certain aspects (Kernel, synthetic, component bench), it is also able to run acrosss multiple systems and checks security based parameters to see how the OS "scores".
 
