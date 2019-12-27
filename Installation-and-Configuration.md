@@ -123,5 +123,7 @@ Shutter:
 
 LatencyMon:
 
+Phoronix Test Suite: It's an "real program benchmark" because it does not only benchmark certain aspects (Kernel, synthetic, component bench), it is also able to run acrosss multiple systems and checks security based parameters to see how the OS "scores".
+
 Other Stuff:
 * Disable Windows Defender/Leave it Enabled if you don't want to use an AV Protection, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
