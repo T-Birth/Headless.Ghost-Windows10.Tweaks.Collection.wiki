@@ -597,6 +597,54 @@ Lock Sites in Memory
 
 Optimizing Ethernet Adapter Settings for Maximum Performance
 
+Chef-Koch Tweaks
+via CMD/PowerShell
+
+netsh interface teredo set state disabled
+netsh interface 6to4 set state disabled
+netsh winsock reset
+netsh interface isatap set state disable
+netsh int tcp set global timestamps=disabled
+netsh int tcp set heuristics disabled
+netsh int tcp set global autotuninglevel=disable
+netsh int tcp set global congestionprovider=ctcp
+netsh int tcp set supplemental Internet congestionprovider=CTCP
+netsh int tcp set global chimney=disabled
+netsh int tcp set global ecncapability=disabled
+netsh int tcp set global rss=enabled
+netsh int tcp set global rsc=disabled
+netsh int tcp set global dca=enabled
+netsh int tcp set global netdma=enabled
+PowerShell Disable-NetAdapterChecksumOffload -Name "*"
+PowerShell Disable-NetAdapterLso -Name "*"
+PowerShell Disable-NetAdapterRsc -Name "*"
+PowerShell Disable-NetAdapterIPsecOffload -Name "*"
+PowerShell Disable-NetAdapterPowerManagement -Name "*"
+
+Optimized for quick response and low latency (Gaming):
+
+* Disable Interrupt Moderation Rate (if not possible decrease the size)
+* Disable Offload TCP Segmentation
+* Increase Transmit Descriptors
+* Increase Receive Descriptors
+* Increase RSS Queues
+
+Optional disable/change the following in your Network Adapter
+
+* Disable Adaptive Inter-Frame Spacing
+* Disable Flow Control
+* Disable Interrupt Moderation
+* Set Interrupt Moderation Rate to OFF (not needed if you disable Interrupt Moderation)
+* Set Enable PME to Disabled
+* Disable all “Offload” features
+* Disable Packet Priority & VLAN
+* Disable Jumbo Packet
+* Set Receive Side Scaling (RSS) - ENABLED
+* RSS Balancing Mode - NUMAScaling
+Don't touch Speed & Duplex, leave it on Auto Negotiation
+
+ALTERNATIVE
+
 * Open Device Manager by clicking the Start button, clicking Control Panel, clicking System and Maintenance, and then clicking Device Manager.
 Now expand Network Adapters, right click on the Ethernet device and click Properties.
 In the window that appears, click Power Management and un-check the option Allow the computer to turn off this device to save power.
