@@ -949,3 +949,17 @@ Stuttering Fix for most Games (Gsync + 120hz+ Monitor)
 * Disable Vsync Ingame
 * Limit the Game to 60fps with RTSS (Rivatuner Statistics Server) 
 * To limit FPS, open the RTSS and then in Framerate limit option, set the desired value to which you want to limit frame rate for a game
+
+***
+
+MADVR + LAVFilters + XySubFilter + Anime4k
+
+* Basic Configuration and Explanation ->
+* MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 1
+* https://www.youtube.com/watch?v=9ieVsaPGiP4
+
+* MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 2
+* https://www.youtube.com/watch?v=tfkwJEI9QvE
+
+* madVR+Anime4K 設定 [PS4 Pro/DVDアプコン/アニメ]2019年
+https://www.youtube.com/watch?v=bG94rtf4RnY
