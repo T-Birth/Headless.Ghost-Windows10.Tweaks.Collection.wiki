@@ -1,3 +1,36 @@
+BIOS
+
+* Disable Intel Software Guard Extensions
+
+* Disable High Precision Event Timer (HPET)
+(not needed after Windows April Update Build 1803 you can check the current status via bcdedit /enum)
+
+* Disable CPU Enhanced Halt (C1E), EIST (SpeedStep) & Cool'n'Quiet (if present and in case you OverClock)
+
+* Set Performance Enhance/Mode to higher than Standard for faster memory timings
+
+* Set Robust Graphic Booster / PEG Link higher than Auto
+
+* Set CPU PLL Voltage to the most conservative option (Normal), this will improve your overclock reliability. More doesn't traduce to better for this setting.
+
+* Disable SecureBoot (not recommend, it has security implications on both sides!)
+CPU/PCI-E Clock Drive, CPU/MCH Clock Skew: keep them to the lowest possible (lower is better)!
+
+You have to set the following in your BIOS, under "CPU Features" or "AMD_CBS":
+* Global C-state Control = Enabled
+* Power Supply Idle Control = Low Current Idle
+* CPPC = Enabled
+* CPPC Preferred Cores = Enabled
+* AMD Cool'n'Quiet = Enabled
+* PPC Adjustment = PState 0
+If you can't find certain settings, such as "AMD Cool'n'Quiet" or "PPC Adjustment", do not worry, they are of secondary importance. Some motherboard manufacturers just hide them.
+
+Disable all integrated audio devices (e.g. nVidia/AMD audio drivers) e.g. if you use an external or add-on soundcard
+
+***
+
+WINDOWS
+
 1. Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
 
 2. Create the Folder Toolz on Desktop. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA Clean + latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
