@@ -99,8 +99,9 @@ How to OC
 
 "(Index1)":https://www.computerbase.de/2019-12/amd-ryzen-3000-oc-bios-guide/
 "(Index2)":https://www.computerbase.de/thema/ram/rangliste/#abschnitt_leitfaden_zum_uebertakten_des_micron_edie
-"(PDF Guide)":https://www.computerbase.de/forum/attachments/ram_oc_anleitung_vers_2_10-pdf.826134/
-"(Forum Guide)":https://www.computerbase.de/forum/threads/cpu-und-bios-guide-fuer-ryzen-3000-und-aelter.1911429/
+"(PDF OC Guide)":https://www.computerbase.de/forum/attachments/ram_oc_anleitung_vers_2_10-pdf.826134/
+"(Forum OC Guide)":https://www.computerbase.de/forum/threads/cpu-und-bios-guide-fuer-ryzen-3000-und-aelter.1911429/
+"(Ryzen Master Guide)":https://www.amd.com/system/files/2017-03/AMD-Ryzen-Processor-and-AMD-Ryzen-Master-Overclocking-Users-Guide.pdf
 
 ***
 
@@ -117,7 +118,7 @@ Note: Das Bios unterstützt Bios Flashback "(Source)":https://www.asus.com/de/su
 * AMD Ryzen DRAM Calculator "(Source)":http://www.overclock.net/forum/13-amd-general/1640919-ryzen-dram-calculator-1-1-0-beta-2-overclocking-dram-am4.html
 * AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * AMD Ryzen Master "(Source)":https://www.computerbase.de/downloads/systemtools/amd-ryzen-master/
-Note: HPET muss eingeschaltet sein
+Note: HPET muss eingeschaltet sein, HPET.bat aus dem Installationspfad ausführen
 * AMD Ryzen Timing Checker "(Source)"https://www.techpowerup.com/download/ryzen-timing-checker/
 * Acronis Ultimate Boot DVD (Google for Iso)
 * Autohotkey "(Source)":https://autohotkey.com
