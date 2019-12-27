@@ -5,22 +5,21 @@ Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
 
 My Gaming/Streaming Build 2019/2020:
 
-* OS: Windows 10 x64 2019 Redstone or latest LTSB/LTSC from Team-OS
+* OS: Windows 10 x64 Enterprise LTSC RS5 by Team-OS
 * CPU: AMD Ryzen 9 3950X, 16x 3.50GHz
-* GPU: Gigabyte GeForce RTX 2080 SUPER Gaming OC 8G [Rev 2.0], 8GB GDDR6, HDMI, 3x DP, USB-C (GV-N208SGAMING OC-8GC)
-* Cooler #1: Corsair Hydro Series H100i Pro RGB
-* Cooler #2: Thermal Grizzly Conductonaut (Liquid Metall)
-* Mainboard: ASUS ROG Crosshair VIII Hero [WI-FI]
-* Ram: 32 GB G.Skill Trident Z RGB DIMM Kit, DDR4-3600, CL16-16-16-36 (F4-3600C16Q-32GTZR)
-* SSD: Samsung SSD 970 EVO 1TB, M.2
+* GPU: Gigabyte AORUS GeForce RTX 2080 Super 8G
+* Cooler #1: Noctua NH-D15 chromax.black + Thermal Grizzly Conductonaut (Liquid Metall)
+* Mainboard: ASUS ROG Crosshair VIII Hero
+* Ram: 16GB x2 Crucial Ballistix Sport LT BLS2K16G4D30AESB 3000 MHz, DDR4, DRAM 32GB (16GB x2), CL15 (Grau)
+* SSD 1: Sabrent 512 GB Rocket NVMe
+* SSD 2: Sabrent 1 TB Rocket NVMe
 * Power Supply: be quiet! Straight Power 11 750W ATX 2.4
-* Case: Fractal Design Meshify S2 Black TG Light Tint, helles Glasfenster (FD-CA-MESH-S2-BKO-TG)
+* Case: Fractal Design Meshify S2 Black TG Light Tint
 * Headset: beyerdynamic MMX 300 (2. Generation)
 * Soundcard: Creative Sound BlasterX G6
-* Screen: 2x ASUS ROG Swift PG278QR, 27" (90LM00U3-B01370)
-* ScreenCapture #1: AVerMedia GC553 Live Gamer Ultra (61GC5530A0A2)
-* ScreenCapture #2: Elgato Cam Link 4K HDMI-USB 3.0 Schnittstelle (10GAM9901)
-* ScreenCapture #3: Elgato Green Screen
+* Screen: 2x AOC CQ32G1
+* ScreenCapture #1: Elgato Cam Link 4K HDMI-USB 3.0 Schnittstelle (10GAM9901)
+* ScreenCapture #2: Elgato Green Screen
 * Controller: Elgato Stream Deck
 * Keyboard: Razer Huntsman Elite, Razer Opto-Mechanical PURPLE
 * Mice: Razer Naga Trinity
