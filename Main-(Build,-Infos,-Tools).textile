@@ -77,6 +77,13 @@ Create Bootable Windows Media on Mac OSX (Quick and Dirty) ->
 
 ***
 
+Install the best nVidia drivers on macOS the easy way "Source":https://github.com/Benjamin-Dobell/nVidia-update 
+
+* bash <(curl -s https://raw.githubusercontent.com/Benjamin-Dobell/nvidia-update/master/nvidia-update.sh)
+
+
+***
+
 Future Projects ->
 Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-ram-10-mal-schneller-ssds-65158.html
 
