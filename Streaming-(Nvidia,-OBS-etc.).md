@@ -17,7 +17,7 @@ Evaluate your settings per game by testing each title you play so you can make f
 * Use Purge Memory Cache Service by mbk1969 [Source](https://forums.guru3d.com/threads/fix-game-stutter-on-win-10-1703-1809.420251/), Timer Resolution or Timer Tool and set the value to 0.499ms (0.50ms) in order to reduce the overall latency.
 
 * Set SILK Smoothness to OFF for multiplayer FPS Shooters only, which might improve it's responsiveness.
-[Source]https://github.com/CHEF-KOCH/regtweaks/tree/master/OS%20independent/External%20Software/nVidia)
+[Source](https://github.com/CHEF-KOCH/regtweaks/tree/master/OS%20independent/External%20Software/nVidia)
 
 * Install custom Based Tearing Profile for Nvidia Inspector and Backup the old ones
 [Source](https://forums.guru3d.com/threads/better-tear-control-policies-game-capture-and-gpu-improvements.425331/)
