@@ -111,11 +111,15 @@ Essential:
 * CapFrameX "(Source)":https://github.com/DevTechProfile/CapFrameX
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
+* Coreprio "(Source)":https://bitsum.com/portfolio/coreprio/
+Note: CPU optimization utility for the AMD 2990wx and 2970wx processors
 * DDU "(Source)":https://www.wagnardsoft.com
 * Driver Store Explorer [RAPR] "(Source)":https://github.com/lostindark/DriverStoreExplorer
 * Defender Uninstaller "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 * Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
 * Dropbox "(Source)":https://www.dropbox.com
+* Everything - Search Replacement "(Source)":https://www.voidtools.com/downloads/
+Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
 * Firefox "(Source)":https://www.mozilla.org/de/firefox/new/?utm_medium=referral&utm_source=firefox-com
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
@@ -124,6 +128,7 @@ Essential:
 * LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
+* MSI Afterburner "(Source)":https://rivatuner.com/msi-afterburner/
 * MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
 * MSIInturruptEnabler "(Source)":https://github.com/TechtonicSoftware/MSIInturruptEnabler
 * MPV Player "(Source)":https://mpv.io
@@ -135,11 +140,13 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * .NET Framework "(Source)":https://appnee.com/microsoft-net-framework-all-versions-in-one-package/
 * O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
 * OpenShell "(Source)":https://github.com/Open-Shell/Open-Shell-Menu/releases
+* Process Priority Saver "(Source)":https://www.prnwatch.com/prio/
 * Pulover's Macro Creator "(Source)":http://www.macrocreator.com/download/ 
 * Putty "(Source)":https://www.putty.org
 * Phoronix Test Suite "(Source)":https://www.phoronix-test-suite.com/
 * Rufus "(Source)":https://rufus.akeo.ie
 * RTSS Rivatuner Statistics Server "(Source)":https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
+* Realtek Universal Audio Driver (UAD) "(Source)":https://github.com/alanfox2000/realtek-universal-audio-driver
 * Samsung Magican "(Source)":http://www.samsung.com/semiconductor/minisite/ssd/product/consumer/magician/
 * Sandboxie "(Source)":https://www.sandboxie.com/
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
