@@ -17,10 +17,12 @@ Disable all sound effects in Widows audio settings
 * There, select your audio device (speakers by default), click properties, and then do the following things:
 * In the "enhancements" disable all sound effects
 * In the "advanced" tab, set audio quality to 48000 Hz (DVD Quality)
+* Always select 2/2.1 Speakers for your headphones
 
 ***
 
 Tweak Multimedia Class Scheduler” service (MMCSS)
+Some games itself already handling it differently and you better test yourself if you see any better response
 
 * Run regedit and find: HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile.
 Create a new DWORD and name it to “SystemResponsiveness” set its hexadecimal value to 00000000 for pure gaming/streaming. And NetworkThrottlingIndex=dword to ffffffff.
@@ -221,10 +223,12 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Manag
 "IoPageLockLimit"=dword:00100000
 "PoolUsageMaximum"=dword:00000060
 
+CMD -> Run as Admin
+net stop sysmain
+sc config sysmain start= disabled
 
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Memory Management\PrefetchParameters
-"EnableSuperfetch"=dword:00000003
-"EnablePrefetcher"=dword:00000003
+"EnablePrefetcher"=dword:00000000 (set its value to 0. The default value is 3)
 "SfTracingState"=dword:00000001
 
 ***
@@ -310,6 +314,13 @@ Untick "Allow Remote Assistance
 Disable Defrag *Not needed nowadays*
 * Windows 10 is smart enough with SSD's it uses the trim command instead of defrag.
 * Search "defrag" > click "Defrag and optimize your drives" > Turn off scheduled defrag.
+
+***
+
+Check if Trim is working
+* run fsutil behavior query DisableDeleteNotify. 
+* If TRIM is running it will return DisableDeleteNotify=0 or DisableDeleteNotify=1 if TRIM is not functioning.
+
 
 ***
 
