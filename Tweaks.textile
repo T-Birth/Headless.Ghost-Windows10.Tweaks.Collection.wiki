@@ -940,7 +940,7 @@ Remove the Game.exe from Windows Exploit Protection: "(Source)":https://forums.g
 ***
 
 Remove One Drive Completely:
-* https://forums.mydigitallife.net/threads/windows-10-tweaks-fixes.62516/page-28#post-1104671
+* "(Source)":https://forums.mydigitallife.net/threads/windows-10-tweaks-fixes.62516/page-28#post-1104671
 
 ***
 
@@ -956,18 +956,18 @@ MADVR + LAVFilters + XySubFilter + Anime4k
 
 * Basic Configuration and Explanation ->
 * MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 1
-* https://www.youtube.com/watch?v=9ieVsaPGiP4
+* "(Source)":https://www.youtube.com/watch?v=9ieVsaPGiP4
 
 * MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 2
-* https://www.youtube.com/watch?v=tfkwJEI9QvE
+* "(Source)":https://www.youtube.com/watch?v=tfkwJEI9QvE
 
 * madVR+Anime4K 設定 [PS4 Pro/DVDアプコン/アニメ]2019年
-* https://www.youtube.com/watch?v=bG94rtf4RnY
+* "(Source)":https://www.youtube.com/watch?v=bG94rtf4RnY
 
 Links
 
-* https://github.com/bloc97/Anime4K
-* https://drive.google.com/file/d/1cQjoIjOcgzWZTqDYfv1705SJoq0EXQRa/view
-* https://www.reddit.com/r/anime/comments/74e5qg/what_media_player_addons_if_applicable_do_you_use/
-* https://anime.my/tutorials/madvr/
-* https://github.com/q66/dotfiles/tree/master/.config/mpv
+* "(Source)":https://github.com/bloc97/Anime4K
+* "(Source)":https://drive.google.com/file/d/1cQjoIjOcgzWZTqDYfv1705SJoq0EXQRa/view
+* "(Source)":https://www.reddit.com/r/anime/comments/74e5qg/what_media_player_addons_if_applicable_do_you_use/
+* "(Source)":https://anime.my/tutorials/madvr/
+* "(Source)":https://github.com/q66/dotfiles/tree/master/.config/mpv
