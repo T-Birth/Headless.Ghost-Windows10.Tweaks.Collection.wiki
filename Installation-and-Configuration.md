@@ -13,7 +13,7 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 
 ALTERNATIVE ->
 
-4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66)
+4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66). And install the Non-DCH Version because the DCH Version grabs the Nvidia Control Panel from Windows Store and an LTSB/LTSC Windows Version doesn't have Windows Store installed.
 
 5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
