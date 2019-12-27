@@ -190,6 +190,12 @@ bcdedit /deletevalue useplatformclock * will reduce disk performance in half /Wi
 bcdedit /deletevalue tscsyncpolicy * will reduce disk performance in half /Win10 x64. (Old Tweak)
 bcdedit /deletevalue disabledynamictick * does nearly nothing on newer PC's.
 
+ALTERNATIVE -> helps to increase the stability
+
+bcdedit /set useplatformclock true
+bcdedit /set tscsyncpolicy Enhanced
+bcdedit /set disabledynamictick yes
+
 ***
 
 ReadyBOOT
