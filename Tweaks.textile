@@ -595,6 +595,8 @@ Your usb should say "AMD USB 3" and "AMD USB 3.1" root hubs and controllers. you
 Lock Sites in Memory
 * gpedit.msc > Editor für lokale Gruppenrichtlinien die Option Computerkonfigurationund dann WindowsEinstellungen > Sicherheitseinstellungen und dann Lokale Richtlinien >  Zuweisen von Benutzerrechten > Sperren von Seiten im Speicher > Lokale Sicherheitseinstellung – Sperren von Seiten im Speicher auf Benutzer oder Gruppe hinzufügen > Select Users, Service Accounts, or Groups (Benutzer, Dienstkonten oder Gruppen auswählen) das SQL Server-Dienstkonto aus > Starten Sie SQL Server neu, damit diese Einstellung übernommen wird.
 
+***
+
 Optimizing Ethernet Adapter Settings for Maximum Performance
 
 Chef-Koch Tweaks
