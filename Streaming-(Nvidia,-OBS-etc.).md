@@ -1,2 +1,36 @@
 NVidia Profiling and Nvidia Inspector
+***
 
+Notes:
+
+* Activate MSI mode and restart your PC. MSI Mode needs to be set again after each new driver change!
+
+* Configure via nVidia Inspector e.g. 3D Global settings (keep in mind you can import/export those settings!), 
+* MAXPRERENDER FPS = 1
+* Anisotropic Filtering Sample Optimization ON
+* Texture filtering Quality = High Performance 
+* Power management mode = Prefer Max Performance (Adaptive?)
+
+* Configure 3D Game profile settings according to your own needs. E.g. Fast sync on for R6 Siege with an 120fps/90fps limiter for consistent and tear free gameplay. Using RivaTuner Statistics Server (RTSS) provided along with MSI Afterburner according to your systems GFX and CPU power.
+Evaluate your settings per game by testing each title you play so you can make further adjustments in case something is not working properly!
+
+* Use Intelligent standby list cleaner (ISLC), Timer Resolution or Timer Tool and set the value to 0.499ms (0.50ms) in order to reduce the overall latency. ISLC is the all-in-one solution.
+
+* Set SILK Smoothness to OFF for multiplayer FPS Shooters only, which might improve it's responsiveness.
+
+Disable Ansel
+
+* The default keybind to activate/disable Ansel is Alt+F2 which disables Ansel globally.
+
+* Alternative manually open the file NvCameraConfiguration.exe under C:\Program Files\NVIDIA Corporation\Ansel\Tools.
+
+* Per Game via nVidia Inspector: Scroll down in nVidia Inspector until you see the GLOBAL_DRIVER_PROFILE option you will see in this category an flag ENABLE_ANSEL_ON which you can toggle off. If there is no such entry it means that the installed driver doesn't support/include Ansel or that the Game itself doesn't use Ansel.
+
+Fix Dithering
+
+* Geforce GPU + Calibration + Windows + Any Monitor
+
+* It happens on any Monitor after calibrating and changing Gamma on Software Level such as sliding Gamma in Nvidia Control Panel or applying ICC Profile from Colorimeter
+
+* By adjusting Gamma on Hardware Level via OSD, you are immune to Color Branding 
+(Source 1)":https://www.youtube.com/watch?v=DOGVm1tjsT4&t=1s
