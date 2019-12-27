@@ -60,7 +60,7 @@ ALTERNATIVE ->
 
 11. Install AIO Runtimes (Sereby), VisualCppRedist AIO, 7-Zip, CCleaner+CCenhancer, Device Remover, Brave Browser (or Browser of your choice)
 
-12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
+12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util, 1usmus Custom Power Plan for Ryzen 3000 Zen 2, LatencyMon.
 
 13. Install and Setup a Ramdisk + HardlinkShellExtension
 
