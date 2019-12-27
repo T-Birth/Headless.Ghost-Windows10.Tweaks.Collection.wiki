@@ -622,6 +622,7 @@ PowerShell Disable-NetAdapterLso -Name "*"
 PowerShell Disable-NetAdapterRsc -Name "*"
 PowerShell Disable-NetAdapterIPsecOffload -Name "*"
 PowerShell Disable-NetAdapterPowerManagement -Name "*"
+PowerShell Disable-NetAdapterQos -Name "*"
 
 Optimized for quick response and low latency (Gaming):
 
