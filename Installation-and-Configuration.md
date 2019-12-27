@@ -60,7 +60,7 @@ ALTERNATIVE ->
 
 11. Install AIO Runtimes (Sereby), VisualCppRedist AIO, 7-Zip, CCleaner+CCenhancer, Device Remover, Brave Browser (or Browser of your choice)
 
-12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util, 1usmus Custom Power Plan for Ryzen 3000 Zen 2, LatencyMon.
+12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
 
 13. Install and Setup a Ramdisk + HardlinkShellExtension
 
@@ -120,6 +120,8 @@ True IP:
 
 Shutter:
 * Let it schedule your Tasks (ex. Force Close Bluestacks and reboot PC - paired with in System integrated Task Scheduler to fire up Scripts after reboot /insanely Powerful)
+
+LatencyMon:
 
 Other Stuff:
 * Disable Windows Defender/Leave it Enabled if you don't want to use an AV Protection, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
