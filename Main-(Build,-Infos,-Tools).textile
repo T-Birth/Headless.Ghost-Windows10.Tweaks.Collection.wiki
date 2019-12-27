@@ -186,6 +186,7 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
+* Thaiphoon Burner "(Source)":http://www.softnology.biz/files.html
 * Ultramon "(Source)":http://www.realtimesoft.com/ultramon/download.asp
 * VisualCppRedist AIO "(Source)":https://github.com/abbodi1406/vcredist
 * Windows Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
