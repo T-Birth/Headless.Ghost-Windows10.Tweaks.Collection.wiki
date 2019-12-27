@@ -107,6 +107,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 
 Essential:
 * Bios + Lan Driver "(Source)":https://www.asus.com/Motherboards/ROG-Crosshair-VIII-Hero/HelpDesk_Download/
+Note: Das Bios unterstützt Bios Flashback "(Source)":https://www.asus.com/de/support/FAQ/1038568
 * AMD Chipset "(Source)":https://www.computerbase.de/downloads/treiber/mainboards/amd-chipsatztreiber/
 * NVIDIA GPU Driver "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
 
