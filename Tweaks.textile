@@ -962,4 +962,12 @@ MADVR + LAVFilters + XySubFilter + Anime4k
 * https://www.youtube.com/watch?v=tfkwJEI9QvE
 
 * madVR+Anime4K 設定 [PS4 Pro/DVDアプコン/アニメ]2019年
-https://www.youtube.com/watch?v=bG94rtf4RnY
+* https://www.youtube.com/watch?v=bG94rtf4RnY
+
+Links
+
+* https://github.com/bloc97/Anime4K
+* https://drive.google.com/file/d/1cQjoIjOcgzWZTqDYfv1705SJoq0EXQRa/view
+* https://www.reddit.com/r/anime/comments/74e5qg/what_media_player_addons_if_applicable_do_you_use/
+* https://anime.my/tutorials/madvr/
+* https://github.com/q66/dotfiles/tree/master/.config/mpv
