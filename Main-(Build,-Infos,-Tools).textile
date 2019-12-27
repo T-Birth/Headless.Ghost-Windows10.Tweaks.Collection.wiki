@@ -90,6 +90,11 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 
 ***
 
+Check out Regulary:
+Performance Monitor (perfmon.exe) + Windows Memory Diagnostic (mdsched.exe) if something impacts the Performance
+
+***
+
 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 
 Essential:
