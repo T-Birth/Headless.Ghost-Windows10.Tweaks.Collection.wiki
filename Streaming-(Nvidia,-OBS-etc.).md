@@ -46,6 +46,8 @@ Fix Dithering
 
 * DitherRegistryKey fix ?
 
+[Source 1](https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Display/Dithering)
+
 [Source 2](https://hub.displaycal.net/forums/topic/how-to-enable-dithering-on-nvidia-geforce-with-windows-os/)
 
 ***
