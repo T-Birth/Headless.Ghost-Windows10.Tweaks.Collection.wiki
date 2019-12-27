@@ -117,6 +117,7 @@ Note: Das Bios unterstützt Bios Flashback "(Source)":https://www.asus.com/de/su
 * AMD Ryzen DRAM Calculator "(Source)":http://www.overclock.net/forum/13-amd-general/1640919-ryzen-dram-calculator-1-1-0-beta-2-overclocking-dram-am4.html
 * AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * AMD Ryzen Master "(Source)":https://www.computerbase.de/downloads/systemtools/amd-ryzen-master/
+Note: HPET muss eingeschaltet sein
 * AMD Ryzen Timing Checker "(Source)"https://www.techpowerup.com/download/ryzen-timing-checker/
 * Acronis Ultimate Boot DVD (Google for Iso)
 * Autohotkey "(Source)":https://autohotkey.com
