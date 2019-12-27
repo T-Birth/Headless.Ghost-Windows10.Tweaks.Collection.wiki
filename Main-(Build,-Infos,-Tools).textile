@@ -190,5 +190,6 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 Note: If Discord and the Timer utility is open at the same time, you will notice that Discord automatically "overwrites" the timings set by the running timing tool.
 * OLD WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
 * NEW WuMgr Update Manager for Windows "(Source)":https://github.com/DavidXanatos/wumgr
+* Wallpaper Engine "(Source)":https://store.steampowered.com/app/431960/Wallpaper_Engine/
 * W10Privacy "(Source)":https://www.winprivacy.de
 * WD MyBook Driver&Tools "(Source)":https://support.wdc.com/product.aspx?ID=132#WD_downloads
