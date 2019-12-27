@@ -965,6 +965,7 @@ Task Scheduler & Anti-Telemetry Script
 * To ensure the blocking settings are always set eg. after an upgrade/KB update, you can create a schedule task to run the script at logon as example:
 
 * Copy the above mentioned script into C:\Windows and then open command prompt as administrator and execute:
+
 * SCHTASKS /Create /F /RU "SYSTEM" /RL HIGHEST /SC ONSTART /TN BlockW10 /TR "cmd /c %windir%\antitelemetry.cmd"
 
 ***
