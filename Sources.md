@@ -1,6 +1,7 @@
 CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 
 READ THIS FIRST ->
+
 [(GamingTweaks)](https://github.com/CHEF-KOCH/GamingTweaks)
 
 [(RegTweaks)](https://github.com/CHEF-KOCH/regtweaks)
@@ -85,7 +86,9 @@ RAM
 
 ***
 
-Gaming
+Gaming & Guides
+
+[(Tenforums)](https://www.tenforums.com/tutorials/1977-windows-10-tutorial-index.html)
 
 [(Ultimate bdo ryzen performance Guide)](https://www.reddit.com/r/blackdesertonline/comments/ciklxm/ultimate_bdo_performance_guide_july_2019_update/)
 
