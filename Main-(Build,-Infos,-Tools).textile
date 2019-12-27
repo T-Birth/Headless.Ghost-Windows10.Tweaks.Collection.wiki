@@ -146,7 +146,7 @@ Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
 * MSIInturruptEnabler "(Source)":https://github.com/TechtonicSoftware/MSIInturruptEnabler
 * MPV Player "(Source)":https://mpv.io
 * NVIDIA Clean Driver by Chef-Koch "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
-Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Store
+Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Store or install Windows Store on LTSC and use DCH "(Source)":https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Windows%20Store/Add%20Windows%20Store%20to%20LTSC
 * NVIDIA Profile Inspector "(Source)":https://www.softpedia.com/get/System/System-Info/NVIDIA-Inspector.shtml
 * NVIDIA driver slimming utility "(Source)":https://forums.guru3d.com/threads/nvidia-driver-slimming-utility.423072/
 * Visual C++ Redistributables AIO "(Source)":https://www.majorgeeks.com/files/details/visual_c_redistributable_runtimes_aio_repack.html
