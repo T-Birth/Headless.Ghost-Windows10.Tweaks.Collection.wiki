@@ -97,7 +97,8 @@ Performance Monitor (perfmon.exe) + Windows Memory Diagnostic (mdsched.exe) if s
 
 How to OC
 
-"(Index)":https://www.computerbase.de/2019-12/amd-ryzen-3000-oc-bios-guide/
+"(Index1)":https://www.computerbase.de/2019-12/amd-ryzen-3000-oc-bios-guide/
+"(Index2)":https://www.computerbase.de/thema/ram/rangliste/#abschnitt_leitfaden_zum_uebertakten_des_micron_edie
 "(PDF Guide)":https://www.computerbase.de/forum/attachments/ram_oc_anleitung_vers_2_10-pdf.826134/
 
 ***
