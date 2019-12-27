@@ -1,7 +1,7 @@
 CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 
 READ THIS FIRST ->
-[(GamingTweaks - Scroll down)](https://github.com/CHEF-KOCH/GamingTweaks)
+[(GamingTweaks)](https://github.com/CHEF-KOCH/GamingTweaks)
 
 [(RegTweaks)](https://github.com/CHEF-KOCH/regtweaks)
 
