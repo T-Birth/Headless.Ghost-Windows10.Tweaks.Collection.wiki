@@ -54,6 +54,10 @@ After Restore ->
 * Enable Primocache and Softperfect
 * Install Anydesk and Bluestacks with Tweaker
 
+AMD Driver/Nvidia Driver update procedure
+Download the latest driver from the official AMD page.
+Download/use DDU under Windows safe mode and then restart the PC after the cleaning is done.
+
 ***
 
 Windows & Mac Stuff ->
@@ -75,15 +79,6 @@ Create Bootable Windows Media on Mac OSX (Quick and Dirty) ->
 
 Future Projects ->
 Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-ram-10-mal-schneller-ssds-65158.html
-
-***
-
-
-
-AMD Driver/Nvidia Driver update procedure
-Download the latest driver from the official AMD page.
-Download/use DDU under Windows safe mode and then restart the PC after the cleaning is done.
-
 
 ***
 
