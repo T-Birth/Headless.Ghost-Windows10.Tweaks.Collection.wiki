@@ -1,13 +1,19 @@
 1. Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
 
-2. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA + latest Network Ethernet/Wifi Driver from your Mainboard Vendor
+2. Create the Folder Toolz on Desktop. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA Clean + latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
 
 3. Disable UAC (User Account Control) during configuration 
-(maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/). Install Geek Uninstaller Pro and install all NON-Portable Apps via Track&Trace function (Right Click) AND install ClassicStart
-(Windows 10 Start Menu is just a pain in the ass) 
+(maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/). Install Geek Uninstaller Pro and install all NON-Portable Apps via Track&Trace function (Right Click). Install Openshell.
+(Windows 10 Start Menu is just a pain in the ass)
 
-4. Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
+3. Unzip WuMgr and Update the System to the latest Version
+
+4.a Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
 If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder too as you will have zero use for it and it WILL increase DPC latency by a small amount. And run the Installer/Setup. Or use the "NVIDIA driver slimming utility" from Guru3D Forum.
+
+ALTERNATIVE ->
+
+4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66)
 
 5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor
 
