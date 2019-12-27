@@ -134,6 +134,7 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * Rufus "(Source)":https://rufus.akeo.ie
 * RTSS Rivatuner Statistics Server "(Source)":https://www.guru3d.com/files-details/rtss-rivatuner-statistics-server-download.html
 * Samsung Magican "(Source)":http://www.samsung.com/semiconductor/minisite/ssd/product/consumer/magician/
+* Sandboxie "(Source)":https://www.sandboxie.com/
 * SoftPerfect RAM Disk "(Source)":https://www.softperfect.com/products/ramdisk/
 * Snappy Driver Installer "(Source)":https://sdi-tool.org/download/
 * SMART Utility 2.0 /Please use BlackViperScript above for Windows 10 OS "(Source)":https://www.downloadcrew.com/article/3676-smart_utility
@@ -145,6 +146,7 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
+* VisualCppRedist AIO "(Source)":https://github.com/abbodi1406/vcredist
 * Windows Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
 Note: If Discord and the Timer utility is open at the same time, you will notice that Discord automatically "overwrites" the timings set by the running timing tool.
 * OLD WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
