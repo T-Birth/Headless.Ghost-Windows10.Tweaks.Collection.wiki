@@ -46,7 +46,7 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 
 ALTERNATIVE ->
 
-4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66). And install the Non-DCH Version because the DCH Version grabs the Nvidia Control Panel from Windows Store and an LTSB/LTSC Windows Version doesn't have Windows Store installed.
+4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66). And install the Non-DCH Version because the DCH Version grabs the Nvidia Control Panel from Windows Store and an LTSB/LTSC Windows Version doesn't have Windows Store installed or install Windows Store on LTSC and use DCH [(Store installer)](https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Windows%20Store/Add%20Windows%20Store%20to%20LTSC)
 
 5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
 
