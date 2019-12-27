@@ -100,6 +100,7 @@ How to OC
 "(Index1)":https://www.computerbase.de/2019-12/amd-ryzen-3000-oc-bios-guide/
 "(Index2)":https://www.computerbase.de/thema/ram/rangliste/#abschnitt_leitfaden_zum_uebertakten_des_micron_edie
 "(PDF OC Guide)":https://www.computerbase.de/forum/attachments/ram_oc_anleitung_vers_2_10-pdf.826134/
+"(Micron E-Die Basics von zerocoolriddler)":https://www.computerbase.de/forum/threads/amd-ryzen-ram-oc-community.1829356/page-678#post-23004580
 "(Forum OC Guide)":https://www.computerbase.de/forum/threads/cpu-und-bios-guide-fuer-ryzen-3000-und-aelter.1911429/
 "(Ryzen Master Guide)":https://www.amd.com/system/files/2017-03/AMD-Ryzen-Processor-and-AMD-Ryzen-Master-Overclocking-Users-Guide.pdf
 
