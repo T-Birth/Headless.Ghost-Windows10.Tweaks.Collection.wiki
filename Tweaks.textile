@@ -903,6 +903,11 @@ Windows Registry Editor Version 5.00
 ; "TrustLevel"=dword:00000000
 :::::::::::::::::::::::To Here:::::::::::::::::::::::
 
+ALTERNATIVE
+
+Disable GameBarPresenceWriter.exe process
+(Source)":https://github.com/CHEF-KOCH/GamingTweaks/tree/master/Tools/GameBarPresenceWriter
+
 ***
 Stuttering Fix BEFORE 1703
 EmptyStandbyList Creators Update 
