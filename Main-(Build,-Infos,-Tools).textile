@@ -100,7 +100,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * Brave Browser "(Source)":https://brave.com/de/
 * CCleaner "(Source)":https://www.ccleaner.com
 * CCenhancer "(Source)":https://singularlabs.com/software/ccenhancer/
-* Open-Shell "(Source)":https://github.com/Open-Shell/Open-Shell-Menu
+* CapFrameX "(Source)":https://github.com/DevTechProfile/CapFrameX
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
@@ -139,11 +139,12 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * SSD Fresh "(Source)":https://www.abelssoft.de/de/windows/System-Tools/SSD-Fresh
 * SSD Tweaker "(Source)":https://www.elpamsoft.com/?p=SSD%20Tweaker_German
 * SG TCP Optimizer "(Source)":https://www.speedguide.net/downloads.php
-* Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
-Note: If Discord and the Timer utility is open at the same time, you will notice that Discord automatically "overwrites" the timings set by the running timing tool.
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
-* WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
+* Windows Timer Tool v3 "(Source)":https://vvvv.org/contribution/windows-system-timer-tool
+Note: If Discord and the Timer utility is open at the same time, you will notice that Discord automatically "overwrites" the timings set by the running timing tool.
+* OLD WSUS Offline Update Tool "(Source)":http://www.wsusoffline.net
+* NEW WuMgr Update Manager for Windows "(Source)":https://github.com/DavidXanatos/wumgr
 * W10Privacy "(Source)":https://www.winprivacy.de
 * WD MyBook Driver&Tools "(Source)":https://support.wdc.com/product.aspx?ID=132#WD_downloads
