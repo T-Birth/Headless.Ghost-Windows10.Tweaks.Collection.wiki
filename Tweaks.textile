@@ -918,6 +918,11 @@ General Tab (give it a name).
 * Actions tab > Start A program > Point to the EmptyStandbyList.exe file.
 * Done! Standby memory is automatically cleared every 5mins.
 
+ALTERNATIVE
+
+Purge Memory Cache Service "(Source)":https://forums.guru3d.com/threads/fix-game-stutter-on-win-10-1703-1809.420251/
+* To set all up execute 'setup.bat' in elevated command prompt. To clean all up execute 'cleanup.bat' in elevated command prompt.
+
 ***
 
 Disable “This App is Preventing Shutdown or Restart” Screen
