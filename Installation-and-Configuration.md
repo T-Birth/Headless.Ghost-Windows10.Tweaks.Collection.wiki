@@ -6,7 +6,7 @@
 (maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/). Install Geek Uninstaller Pro and install all NON-Portable Apps via Track&Trace function (Right Click). Install Openshell.
 (Windows 10 Start Menu is just a pain in the ass)
 
-3. Unzip WuMgr and Update the System to the latest Version
+3. Unzip WuMgr (Windows Update Manager) and Update the System to the latest Version
 
 4.a Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
 If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-zip, then delete all folders except Display.Driver, NV12, and PhysX. HOWEVER, if you don't use any games that specifically use Nvidia PhysX, you should delete the PhysX folder too as you will have zero use for it and it WILL increase DPC latency by a small amount. And run the Installer/Setup. Or use the "NVIDIA driver slimming utility" from Guru3D Forum.
@@ -15,19 +15,17 @@ ALTERNATIVE ->
 
 4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66). And install the Non-DCH Version because the DCH Version grabs the Nvidia Control Panel from Windows Store and an LTSB/LTSC Windows Version doesn't have Windows Store installed.
 
-5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor
+5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
 
 6. Setup the Internet Connection
 
 7. Run Snappy Driver Installer (Update the Database and let it install the latest Driver for your System)
 
-8. Run WSUS Offline Update Tool and check for Updates
-
 9. Run O&O ShutUp10 -> Shut up EVERYTHING AND use Spybot Anti-Beacon to immunize EVERYTHING
 
 10. Run BlackViperScript -> save source code zip, extract it, run Win10-BlackViper as administrator, agree, interface will open, select all services, service configuration - tweaked, select skip edition/version/build check, select skip xbox services (if you use xbox) and click run script. It will optimize windows services so un-needed ones. You can also use this tool to set services to default.
 
-11. Install AIO Runtimes (Sereby), C++ Redistributables AIO, .NET Framework, 7-Zip, CCleaner+CCenhancer, Device Remover, Firefox (or Browser of your choice)
+11. Install AIO Runtimes (Sereby), C++ Redistributables AIO, .NET Framework, 7-Zip, CCleaner+CCenhancer, Device Remover, Brave Browser (or Browser of your choice)
 
 12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
 
@@ -91,4 +89,4 @@ Shutter:
 * Let it schedule your Tasks (ex. Force Close Bluestacks and reboot PC - paired with in System integrated Task Scheduler to fire up Scripts after reboot /insanely Powerful)
 
 Other Stuff:
-* Disable Windows Defender, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
+* Disable Windows Defender/Leave it Enabled if you don't want to use an AV Protection, Windows Firewall and the CCleaner Watchdog (I don't need that stuff, just adds DPC)
