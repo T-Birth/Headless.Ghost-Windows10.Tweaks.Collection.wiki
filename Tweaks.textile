@@ -955,19 +955,16 @@ Stuttering Fix for most Games (Gsync + 120hz+ Monitor)
 MADVR + LAVFilters + XySubFilter + Anime4k
 
 * Basic Configuration and Explanation ->
-* MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 1
-* "(Source)":https://www.youtube.com/watch?v=9ieVsaPGiP4
+* "(MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 1)":https://www.youtube.com/watch?v=9ieVsaPGiP4
 
-* MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 2
-* "(Source)":https://www.youtube.com/watch?v=tfkwJEI9QvE
+* "(MPC-HC, Lav Filter and MadVR Setup Step by Step Guide 2019 - Part 2)":https://www.youtube.com/watch?v=tfkwJEI9QvE
 
-* madVR+Anime4K 設定 [PS4 Pro/DVDアプコン/アニメ]2019年
-* "(Source)":https://www.youtube.com/watch?v=bG94rtf4RnY
+* "(madVR+Anime4K 設定 [PS4 Pro/DVDアプコン/アニメ]2019年)":https://www.youtube.com/watch?v=bG94rtf4RnY
 
 Links
 
-* "(Source)":https://github.com/bloc97/Anime4K
-* "(Source)":https://drive.google.com/file/d/1cQjoIjOcgzWZTqDYfv1705SJoq0EXQRa/view
-* "(Source)":https://www.reddit.com/r/anime/comments/74e5qg/what_media_player_addons_if_applicable_do_you_use/
-* "(Source)":https://anime.my/tutorials/madvr/
-* "(Source)":https://github.com/q66/dotfiles/tree/master/.config/mpv
+* "(Anime4K)":https://github.com/bloc97/Anime4K
+* "(Anime4K-drive.google.com)":https://drive.google.com/file/d/1cQjoIjOcgzWZTqDYfv1705SJoq0EXQRa/view
+* "(what_media_player_addons_if_applicable_do_you_use)":https://www.reddit.com/r/anime/comments/74e5qg/what_media_player_addons_if_applicable_do_you_use/
+* "(anime-tutorials-madvr)":https://anime.my/tutorials/madvr/
+* "(MPV Config)":https://github.com/q66/dotfiles/tree/master/.config/mpv
