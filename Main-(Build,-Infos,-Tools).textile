@@ -78,6 +78,15 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 
 ***
 
+
+
+AMD Driver/Nvidia Driver update procedure
+Download the latest driver from the official AMD page.
+Download/use DDU under Windows safe mode and then restart the PC after the cleaning is done.
+
+
+***
+
 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 
 * 7-Zip "(Source)":https://www.computerbase.de/downloads/systemtools/packprogramme/7-zip/
