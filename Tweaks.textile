@@ -904,8 +904,8 @@ Windows Registry Editor Version 5.00
 :::::::::::::::::::::::To Here:::::::::::::::::::::::
 
 ***
-
-EmptyStandbyList Creators Update Stuttering Fix
+Stuttering Fix BEFORE 1703
+EmptyStandbyList Creators Update 
 
 * Download EmptyStandbyList and put it somewhere where you won't move it "(Source)":https://wj32.org/wp/software/empty-standby-list/
 * Right click > Properties and select Run as Admin under compatibility.
@@ -919,6 +919,8 @@ General Tab (give it a name).
 * Done! Standby memory is automatically cleared every 5mins.
 
 ALTERNATIVE
+
+Stuttering Fix AFTER 1703
 
 Purge Memory Cache Service "(Source)":https://forums.guru3d.com/threads/fix-game-stutter-on-win-10-1703-1809.420251/
 * To set all up execute 'setup.bat' in elevated command prompt. To clean all up execute 'cleanup.bat' in elevated command prompt.
