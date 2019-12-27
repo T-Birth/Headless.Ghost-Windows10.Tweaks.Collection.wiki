@@ -82,3 +82,9 @@ RAM
 
 [(Hohe Arbeitsspeicher-/ RAM-Auslastung in Windows 10/ 8.x/ 7)](https://www.computerbase.de/forum/threads/hohe-arbeitsspeicher-ram-auslastung-in-windows-10-8-x-7.1374821/)
 
+***
+
+Gaming
+
+[(ultimate_bdo_ryzen_performance_guide_june_update)](https://www.reddit.com/r/blackdesertonline/comments/bzh9hq/ultimate_bdo_ryzen_performance_guide_june_update/)
+
