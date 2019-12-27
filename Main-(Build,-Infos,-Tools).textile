@@ -1,6 +1,3 @@
-Welcome to the Headless.Ghost-Windows10.Tweaks.Collection wiki!
-(Some sort of Collection for my Windows improvements to reduce DPC Latency and enhance responsiveness of my headless Ghost Windows)
-
 ***
 
 My Gaming/Streaming Build 2019/2020:
