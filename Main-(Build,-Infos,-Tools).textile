@@ -142,6 +142,8 @@ Note: CPU optimization utility for the AMD 2990wx and 2970wx processors
 * Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
 * Dropbox "(Source)":https://www.dropbox.com
 * Everything - Search Replacement "(Source)":https://www.voidtools.com/downloads/
+* Eset NOD ANTIVIRUS "(Source)":https://www.eset.com/de/home/antivirus/
+Note: War früher perfekt für Gamer weil einfach klein und leichtgewichtig. Wird heute aber bei gutem Windows Defender nicht mehr benötigt.
 Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
 * Firefox "(Source)":https://www.mozilla.org/de/firefox/new/?utm_medium=referral&utm_source=firefox-com
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
