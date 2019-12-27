@@ -1,8 +1,9 @@
 CHEF-KOCH -> Check out the Tweak Collection(!!! Really Awesome !!!)
 
-[(RegTweaks)](https://github.com/CHEF-KOCH/regtweaks)
-
+READ THIS FIRST ->
 [(GamingTweaks - Scroll down)](https://github.com/CHEF-KOCH/GamingTweaks)
+
+[(RegTweaks)](https://github.com/CHEF-KOCH/regtweaks)
 
 [(Performance)](https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Performance)
 
