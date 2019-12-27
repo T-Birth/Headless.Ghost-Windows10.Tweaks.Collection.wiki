@@ -84,6 +84,7 @@ Windows im RAM -> "Source":https://www.com-magazin.de/praxis/windows/windows-im-
 
 Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 
+* 1usmus Custom Power Plan for Ryzen 3000 Zen 2 Processors "(Source)":https://www.techpowerup.com/review/1usmus-custom-power-plan-for-ryzen-3000-zen-2-processors/2.html
 * 7-Zip "(Source)":https://www.computerbase.de/downloads/systemtools/packprogramme/7-zip/
 * Acronis Ultimate Boot DVD (Google for Iso)
 * Autohotkey "(Source)":https://autohotkey.com
@@ -104,6 +105,7 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * CompactGui /Windows10 only "(Source)":https://github.com/ImminentFate/CompactGUI
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * DDU "(Source)":https://www.wagnardsoft.com
+* Driver Store Explorer [RAPR] "(Source)":https://github.com/lostindark/DriverStoreExplorer
 * Defender Uninstaller "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
 * Device Remover "(Source)":http://www.majorgeeks.com/files/details/device_remover_543c.html
 * Dropbox "(Source)":https://www.dropbox.com
@@ -111,14 +113,15 @@ Tools: IF A PORTABLE VERSION IS AVAILABABLE -> GRAB IT ! ->
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
 * Karhu RAM Test "(Source)":https://www.karhusoftware.com/ramtest/
+* LatencyMon "(Source)"https://www.resplendence.com/latencymon
 * LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
 * MSI Util v2 "(Source)":https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/
 * MPV Player "(Source)":https://mpv.io
-* Nvidia Clean Driver by Chef-Koch "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
+* NVIDIA Clean Driver by Chef-Koch "(Source)":https://github.com/CHEF-KOCH/nVidia-modded-Inf
 Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Store
-* Nvidia Profile Inspector "(Source)":https://www.softpedia.com/get/System/System-Info/NVIDIA-Inspector.shtml
+* NVIDIA Profile Inspector "(Source)":https://www.softpedia.com/get/System/System-Info/NVIDIA-Inspector.shtml
 * NVIDIA driver slimming utility "(Source)":https://forums.guru3d.com/threads/nvidia-driver-slimming-utility.423072/
 * Visual C++ Redistributables AIO "(Source)":https://www.majorgeeks.com/files/details/visual_c_redistributable_runtimes_aio_repack.html
 * .NET Framework "(Source)":https://appnee.com/microsoft-net-framework-all-versions-in-one-package/
