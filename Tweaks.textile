@@ -911,6 +911,16 @@ Disable GameBarPresenceWriter.exe process
 (Source)":https://github.com/CHEF-KOCH/GamingTweaks/tree/master/Tools/GameBarPresenceWriter
 
 ***
+
+Stuttering Fix AFTER 1607 
+
+Purge Memory Cache Service by mbk1969 "(Source)":https://forums.guru3d.com/threads/fix-game-stutter-on-win-10-1703-1809.420251/
+* To set all up execute 'setup.bat' in elevated command prompt. To clean all up execute 'cleanup.bat' in elevated command prompt.
+
+or FreeStandbyMemory.bat by AveYo or Intelligent Standy List cleaner is recommended.
+
+ALTERNATIVE
+
 Stuttering Fix BEFORE 1607
 EmptyStandbyList Creators Update 
 
@@ -924,13 +934,6 @@ General Tab (give it a name).
 * Also choose 'for the duration of: indefinitely'
 * Actions tab > Start A program > Point to the EmptyStandbyList.exe file.
 * Done! Standby memory is automatically cleared every 5mins.
-
-ALTERNATIVE
-
-Stuttering Fix AFTER 1607
-
-Purge Memory Cache Service "(Source)":https://forums.guru3d.com/threads/fix-game-stutter-on-win-10-1703-1809.420251/
-* To set all up execute 'setup.bat' in elevated command prompt. To clean all up execute 'cleanup.bat' in elevated command prompt.
 
 ***
 
