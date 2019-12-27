@@ -33,4 +33,4 @@ Fix Dithering
 * It happens on any Monitor after calibrating and changing Gamma on Software Level such as sliding Gamma in Nvidia Control Panel or applying ICC Profile from Colorimeter
 
 * By adjusting Gamma on Hardware Level via OSD, you are immune to Color Branding 
-"(Source1)":https://www.youtube.com/watch?v=DOGVm1tjsT4&t=1s
+"(Source 1)":https://www.youtube.com/watch?v=DOGVm1tjsT4&t=1s
