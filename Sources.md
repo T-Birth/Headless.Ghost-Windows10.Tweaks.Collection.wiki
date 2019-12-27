@@ -86,5 +86,5 @@ RAM
 
 Gaming
 
-[(ultimate_bdo_ryzen_performance_guide_june_update)](https://www.reddit.com/r/blackdesertonline/comments/bzh9hq/ultimate_bdo_ryzen_performance_guide_june_update/)
+[(ultimate_bdo_ryzen_performance_guide_june_update)](https://www.reddit.com/r/blackdesertonline/comments/ciklxm/ultimate_bdo_performance_guide_july_2019_update/)
 
