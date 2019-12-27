@@ -60,7 +60,7 @@ ALTERNATIVE ->
 
 11. Install AIO Runtimes (Sereby), VisualCppRedist AIO, 7-Zip, CCleaner+CCenhancer, Device Remover, Brave Browser (or Browser of your choice)
 
-12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2.
+12. Create a Tools folder on your Drive and copy the following portable tools into it: ADWCleaner, Autoruns (Sysinternals), CompactGui, DDU, Geek Uninstaller, LargePage Utility, Little System Cleaner, MSI Util v2, MSIInturruptEnabler.
 
 13. Install and Setup a Ramdisk + HardlinkShellExtension
 
@@ -102,6 +102,11 @@ LargePage Utility:
 MSI Util v2:
 * Switches from Line-Based to Message Signaled-Based Interrupts. Can lead to a better overall performance.
 [(Source)](https://forums.guru3d.com/threads/windows-line-based-vs-message-signaled-based-interrupts.378044/)
+
+MSIInturruptEnabler
+
+* A tool to help automatically enable Message Signal Interrupts on graphics devices on Windows.
+[(Source)](https://github.com/TechtonicSoftware/MSIInturruptEnabler)
 
 Ultra Performance Power Profile
 * This is a custom made Power Plan created by robintson [(Source)](https://forums.guru3d.com/threads/ultra-performance-for-laptop-and-desktop-tweaks.404402/)
