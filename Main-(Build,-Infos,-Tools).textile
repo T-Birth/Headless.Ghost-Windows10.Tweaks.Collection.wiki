@@ -141,6 +141,7 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * O&O ShutUp10 "(Source)":https://www.oo-software.com/de/shutup10
 * OpenShell "(Source)":https://github.com/Open-Shell/Open-Shell-Menu/releases
 * Process Priority Saver "(Source)":https://www.prnwatch.com/prio/
+* Process Hacker "(Source)":https://processhacker.sourceforge.io/downloads.php
 * Pulover's Macro Creator "(Source)":http://www.macrocreator.com/download/ 
 * Putty "(Source)":https://www.putty.org
 * Phoronix Test Suite "(Source)":https://www.phoronix-test-suite.com/
@@ -157,6 +158,7 @@ Note: Use Non-DCH because Nvidia Control Panel can only be installed via MS Stor
 * SSD Fresh "(Source)":https://www.abelssoft.de/de/windows/System-Tools/SSD-Fresh
 * SSD Tweaker "(Source)":https://www.elpamsoft.com/?p=SSD%20Tweaker_German
 * SG TCP Optimizer "(Source)":https://www.speedguide.net/downloads.php
+* Steam Mover "(Source)":https://www.mikemartin.co/gaming_guides/steam_client_guides
 * TeamViewer QuickSupport "(Source)":https://www.teamviewer.com/de/download
 * True IP "(Source)":https://www.haztek-software.com/applications/network/trueip/
 * Tronskript "(Source)":https://www.reddit.com/r/TronScript/ "Wiki":https://github.com/bmrf/tron
