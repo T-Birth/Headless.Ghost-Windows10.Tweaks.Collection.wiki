@@ -136,6 +136,7 @@ Note: HPET muss eingeschaltet sein, HPET.bat aus dem Installationspfad ausführe
 * Core Parking Manager "(Source)":http://coderbag.com/Programming-C/CPU-core-parking-manager-v3
 * Coreprio "(Source)":https://bitsum.com/portfolio/coreprio/
 Note: CPU optimization utility for the AMD 2990wx and 2970wx processors
+* Cinebench "(Source)":https://www.computerbase.de/downloads/benchmarks/cinebench/
 * DDU "(Source)":https://www.wagnardsoft.com
 * Driver Store Explorer [RAPR] "(Source)":https://github.com/lostindark/DriverStoreExplorer
 * Defender Uninstaller "(Source)":https://www.raymond.cc/blog/how-to-disable-uninstall-or-remove-windows-defender-in-vista/
