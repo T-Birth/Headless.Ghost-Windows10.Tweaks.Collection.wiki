@@ -146,7 +146,7 @@ Note: CPU optimization utility for the AMD 2990wx and 2970wx processors
 * Eset NOD ANTIVIRUS "(Source)":https://www.eset.com/de/home/antivirus/
 Note: War früher perfekt für Gamer weil einfach klein und leichtgewichtig. Wird heute aber bei gutem Windows Defender nicht mehr benötigt.
 Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
-* Filmora "(Source)"https://filmora.wondershare.com/de/screen-recorder/
+* Filmora "(Source)":https://filmora.wondershare.com/de/screen-recorder/
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
 * Handbrake "(Source)":https://handbrake.fr/
