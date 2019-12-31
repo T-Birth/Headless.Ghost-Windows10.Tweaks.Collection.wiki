@@ -151,6 +151,7 @@ Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
 * Geek Uninstaller "(Source)":https://geekuninstaller.com
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
 * Handbrake "(Source)":https://handbrake.fr/
+* Intelligent standby list cleaner "(Source)":https://www.wagnardsoft.com/forums/viewtopic.php?f=18&t=1256
 * Karhu RAM Test "(Source)":https://www.karhusoftware.com/ramtest/
 * LatencyMon "(Source)":https://www.resplendence.com/latencymon
 * LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
