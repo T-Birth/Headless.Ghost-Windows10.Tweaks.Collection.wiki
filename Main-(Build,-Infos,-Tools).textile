@@ -116,8 +116,9 @@ Note: Das Bios unterstützt Bios Flashback "(Source)":https://www.asus.com/de/su
 * AMD Clean Uninstall Utility "(Source)":https://support.amd.com/en-us/kb-articles/Pages/AMD-Clean-Uninstall-Utility.aspx
 * AMD Ryzen Master "(Source)":https://www.computerbase.de/downloads/systemtools/amd-ryzen-master/
 Note: HPET muss eingeschaltet sein, HPET.bat aus dem Installationspfad ausführen
-* AMD Ryzen Timing Checker "(Source)"https://www.techpowerup.com/download/ryzen-timing-checker/
+* AMD Ryzen Timing Checker "(Source)":https://www.techpowerup.com/download/ryzen-timing-checker/
 * Acronis Ultimate Boot DVD (Google for Iso)
+* Actual Multiple Monitors "(Source)":https://www.actualtools.com/multiplemonitors/download/
 * Autohotkey "(Source)":https://autohotkey.com
 * ADWCleaner "(Source)":https://de.malwarebytes.com/adwcleaner/
 * AIO Runtimes (Sereby) "(Source)":https://www.sereby.org/site/downloads/All%20in%20One%20Runtimes
@@ -151,7 +152,7 @@ Note: "(Everything Guide)":https://www.youtube.com/watch?v=GYfYsrEW9JU
 * HardLinkShellExtension "(Source)":http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html
 * Handbrake "(Source)":https://handbrake.fr/
 * Karhu RAM Test "(Source)":https://www.karhusoftware.com/ramtest/
-* LatencyMon "(Source)"https://www.resplendence.com/latencymon
+* LatencyMon "(Source)":https://www.resplendence.com/latencymon
 * LargePage Utility "(Source)":https://forums.guru3d.com/threads/performance-boost-for-most-games.389072/
 * Leatrix Latency Fix "(Source)":http://www.leatrix.com/leatrix-latency-fix
 * Little System Cleaner "(Source)":https://www.little-apps.com/downloads/
