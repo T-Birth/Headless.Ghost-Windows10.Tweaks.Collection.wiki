@@ -31,7 +31,13 @@ Disable all integrated audio devices (e.g. nVidia/AMD audio drivers) e.g. if you
 
 WINDOWS
 
-1. Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
+1.a Install Windows 10 x64 LTSB or X64 LTSC (Example via Rufus from USB-Stick) -> [Windows 10 LTSB/LTSC vs. regular Windows 10 in Games](https://forums.guru3d.com/threads/windows-10-enterprise-2016-ltsb-1607-vs-windows-10-1903-tested-in-10-games.428605/) and [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/)
+
+ALTERNATIVE ->
+
+1.b Install an tweaked and trusted Version from [teamos-hkrg Windows Builds](https://www.teamos-hkrg.com/) - currently testing the Version from Ghostery
+
+
 
 2. Create the Folder Toolz on Desktop. Prepare an USB-Stick with all/most of the Tools provided on Page 1 AND the latest Display Driver AMD/NVIDIA Clean + latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
 
@@ -39,6 +45,7 @@ WINDOWS
 (maybe reactivate it later /but I leave it always disabled [(HowTo)](https://winaero.com/blog/how-to-turn-off-and-disable-uac-in-windows-10/). Install Geek Uninstaller Pro and install all NON-Portable Apps via Track&Trace function (Right Click). Install Openshell.
 (Windows 10 Start Menu is just a pain in the ass)
 
+!! WuMgr - not maintained anymore) ?
 3. Unzip WuMgr (Windows Update Manager) and Update the System to the latest Version
 
 4.a Install latest Display Driver (try to avoid unneeded stuff during the installation: Game Demos or stuff like that)
@@ -47,6 +54,10 @@ If you have an Nvidia Card (Use this trick) -----> Extract the installer with 7-
 ALTERNATIVE ->
 
 4.b Download the latest (In)official driver of the [(Nvidia Clean Driver)](https://github.com/CHEF-KOCH/nVidia-modded-Inf/releases/tag/441.66). And install the Non-DCH Version because the DCH Version grabs the Nvidia Control Panel from Windows Store and an LTSB/LTSC Windows Version doesn't have Windows Store installed or install Windows Store on LTSC and use DCH [(Store installer)](https://github.com/CHEF-KOCH/regtweaks/tree/master/Win%2010/All%20Versions/Windows%20Store/Add%20Windows%20Store%20to%20LTSC)
+
+ALTERNATIVE ->
+
+4.c Try TinyNvidiaUpdateChecker and install the Driver via Tool (minimalistic way)
 
 5. Install the latest Network Ethernet/Wifi Driver from your Mainboard Vendor.
 
